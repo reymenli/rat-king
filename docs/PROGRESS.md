@@ -95,8 +95,7 @@ The player plays the clips from `player.gd` `_animate()` (Walk, Jump, Idle; the 
 Bugs and what to check while playing are tracked in `docs/BUGS.md`.
 
 - Bridge costs rats (team decision, 11/28/26): it needs 6 from the bank, which are tied up until Follow releases it. Stack needs 4 the same way. The wiki GDD still says both are free. The tutorial gives exactly 6 rats.
-- **Not enough rats to finish normally:** the areas hold only 22 unique recruitable rats before the final zone (tutorial 6, left 8, right 8), but its first wall needs Giant Fist (30). The GDD calls for 100 rats on the map, 99 before the scientist.
-- **Bug, rats respawn:** areas reload from scratch on every visit, so wild and caged rats can be recruited again and again. This is currently the only way past 22 without the skip button.
+- **Farming rats is expected for now:** the areas hold only 22 unique recruitable rats before the final zone (tutorial 6, left 8, right 8) and Giant Fist needs 30. Areas reload on every visit, so rats can be recruited again until the team updates the levels. The GDD calls for 100 rats on the map, 99 before the scientist.
 - Sprint was removed (user call, the maps are small). A walking jump clears about 4.6 m, pits are 6 m (3 cells) wide and Bridge is 6.6 m (`RAT_LENGTH` 1.1 per rat), so Bridge is the only way over. The old low ceilings over pits are gone.
 - Commands go to: the rat under the crosshair, else the rats tagged with left click (yellow arrow, HUD shows the count), else every rat out. Tags clear after each command.
 - While the wheel hovers Bridge or Stack, a see-through box shows where it will be built (green ok, red not enough rats or in the air). Structures are built the way the camera looks.

@@ -17,12 +17,14 @@ Tick "Seen in game" once you have checked a fix by playing. Add anything new you
 |---|---|---|---|
 | [ ] | 11/28/26 | Levers use an `Area3D` trigger (professor's advice) | The "Pull lever" prompt shows only while you stand in front of the lever, including the ledge lever in the left zone |
 
-## Open
+## Expected for now
 
-| Bug | Notes |
+Not bugs to fix yet. Revisit when the team updates the levels.
+
+| Behaviour | Notes |
 |---|---|
-| Rats respawn every time an area is revisited | Areas reload from scratch. Left for the teammate doing rat placement |
-| Only 22 unique rats before the final zone, Giant Fist needs 30 | Fix together with the respawn bug, or the game cannot be finished without "Skip to the cheese" |
+| Rats respawn every time an area is revisited | Farming them is assumed until the levels hold enough rats |
+| Only 22 unique rats before the final zone, Giant Fist needs 30 | Farm, or use "Skip to the cheese". When more rats are placed, stop the respawn too |
 
 ## Found while playing
 
