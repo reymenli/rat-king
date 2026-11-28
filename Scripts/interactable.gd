@@ -8,6 +8,9 @@ signal hover_ended
 @export var interact_distance := 3.0  # how close the player has to be
 @export var prompt_text := "Use"  # shown in the HUD as "E  <prompt_text>"
 
+## Optional. When set, the player can only interact while standing inside this area.
+@export var trigger: Area3D
+
 @export_group("Highlight")
 @export var highlight_enabled := true
 @export var highlight_material: Material  # leave empty for a default glow

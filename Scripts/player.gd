@@ -170,14 +170,14 @@ func aimed_rat() -> Rat:
 # The interactable under the crosshair, or failing that the closest one in reach.
 func _update_hover() -> void:
 	var target := _interactable_of(aim_collider as Node) if is_instance_valid(aim_collider) else null
-	if target and global_position.distance_to(aim_point) > target.interact_distance:
+	if target and not _in_range(target, global_position.distance_to(aim_point), target.interact_distance):
 		target = null
 	if target == null:
-		var best := reach
+		var best := INF
 		for node in get_tree().get_nodes_in_group("interactables"):
 			var other := node as Interactable
 			var distance := global_position.distance_to(other.global_position)
-			if other.can_interact and distance < best:
+			if other.can_interact and distance < best and _in_range(other, distance, reach):
 				best = distance
 				target = other
 	if target == hovered:
@@ -189,6 +189,10 @@ func _update_hover() -> void:
 		hovered.set_hovered(true)
 	hover_changed.emit(hovered)
 
+# Interactables with a trigger area use that. The rest use plain distance.
+func _in_range(target: Interactable, distance: float, limit: float) -> bool:
+	return target.trigger.overlaps_body(self) if target.trigger else distance <= limit
+
 func _interactable_of(node: Node) -> Interactable:
 	while node:
 		if node is Interactable:
@@ -197,6 +201,9 @@ func _interactable_of(node: Node) -> Interactable:
 	return null
 
 func _update_safe_spot(delta: float) -> void:
+	if in_vehicle:
+		_safe_timer = 0.0  # the Rat Car rides over hazards, so none of that ground counts as safe
+		return
 	_safe_timer += delta
 	if _safe_timer < 0.3 or not is_on_floor():
 		return

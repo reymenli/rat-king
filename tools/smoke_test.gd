@@ -44,7 +44,14 @@ func _initialize() -> void:
 
 	# lever opens the first door
 	var door1 := things.get_node("SlidingDoor")
-	things.get_node("Lever").interact(player)
+	var lever := things.get_node("Lever") as Lever
+	move_player(lever.global_position + Vector3(0, 0, 1.0))
+	await wait(0.3)
+	check(player.hovered == lever, "standing in the lever's trigger area offers the lever")
+	move_player(lever.global_position + Vector3(0, 0, 3.0))
+	await wait(0.3)
+	check(player.hovered != lever, "outside the trigger area the lever is not offered")
+	lever.interact(player)
 	check(door1.is_open, "lever opens the door")
 
 	# Go To puts two rats on the plate, which opens the second door
@@ -68,6 +75,7 @@ func _initialize() -> void:
 	await wait(3.0)
 	check(player.keys == 0 and rat_manager.rat_total == 6, "cage uses the key and frees four rats")
 	check(rat_manager.rats_out.size() == 5, "only five rats are out at once")
+	check(rat_manager.rats_out.all(func(r: Rat) -> bool: return r.can_process()), "caged rats wake up when freed")
 
 	# stack lifts the player
 	move_player(Vector3(25, 1, 3))
@@ -98,6 +106,14 @@ func _initialize() -> void:
 	move_player(Vector3(24, 1, 9.5))
 	player.camera_pivot.rotation.y = PI  # look +Z, towards the pit (structures follow the camera)
 	await wait(0.5)
+	var stayer: Rat = rat_manager.rats_out[-1]
+	stayer.stay()
+	var wheel := player.command_wheel as Command_Wheel
+	rat_manager.command(Rat_Manager.COMMAND.BRIDGE)
+	check(not wheel._is_enabled(2) and rat_manager.structures.is_empty() and is_instance_valid(stayer), "a rat on Stay is not used for a Bridge, and the wheel greys it out")
+	rat_manager.command(Rat_Manager.COMMAND.FOLLOW)
+	await wait(0.2)
+	check(wheel._is_enabled(2), "Follow frees the rat and Bridge is available again")
 	rat_manager.command(Rat_Manager.COMMAND.BRIDGE)
 	check(rat_manager.structures.size() == 1, "Bridge builds with six rats")
 	move_player(Vector3(24, 1, 12), false)
@@ -148,6 +164,11 @@ func _initialize() -> void:
 		manager.go_to("res://Scenes/levels/%s.tscn" % zone[0])
 		await wait(1.0)
 		check(player.is_on_floor(), "%s loads and the player stands in it" % zone[0])
+		var zone_lever := manager._level.get_node("Interactables/Lever") as Lever
+		var front := zone_lever.global_position + zone_lever.global_basis.z
+		move_player(Vector3(front.x, 2.4 if zone[2] == "left" else 0.9, front.z))
+		await wait(0.5)
+		check(player.hovered == zone_lever, "%s lever is usable from in front of it" % zone[0])
 		move_player(zone[1])
 		await wait(1.0)
 		check(manager._level.name == "Hideout" and manager.zones_done.has(zone[2]), "%s exit pipe returns to the hideout and marks the zone done" % zone[0])
@@ -199,6 +220,10 @@ func _initialize() -> void:
 	move_player(Vector3(3, 1, -5), false)
 	await wait(0.5)
 	check(hurts[0] == hurt_count, "the Vehicle crosses the live floor")
+	rat_manager.command(Rat_Manager.COMMAND.FOLLOW)  # get off in the middle of the live floor
+	await wait(1.0)
+	check(hurts[0] - hurt_count <= 2 and player.global_position.z > -2.0, "getting off on live floor sends the player back off it, not into a loop")
+	rat_manager.command(Rat_Manager.COMMAND.VEHICLE)
 	move_player(Vector3(3, 1, -10.5))
 	rat_manager.command(Rat_Manager.COMMAND.FOLLOW)
 	await punch(cracked[1])

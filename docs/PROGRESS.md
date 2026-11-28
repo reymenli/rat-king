@@ -1,4 +1,4 @@
-# PoC demo progress log (branch `Maximus`)
+# PoC demo progress log (branch `feature/playable-demo`, formerly `Maximus`)
 
 Running notes so a later session can pick up where this one stopped. Newest status is at the top of "Status". Target: proof of concept due 11/20/26, tutorial to hideout playable (wiki Schedule, week 3).
 
@@ -41,7 +41,7 @@ Branches: `origin/feature/plate-lever` and `origin/rat-development` are both alr
 3. Rat King model and animations made in Blender, exported to `assets/models/characters/rat_king/`.
 4. Polish and zone content.
 
-## What exists now (all on branch `Maximus`)
+## What exists now (all on branch `feature/playable-demo`)
 
 **Run the game:** main scene is `Scenes/main_menu.tscn` (Play, Settings with volume and controls, Exit). Play loads `Scenes/level_manager.tscn`. It holds the player, Rat_Manager and HUD, and loads areas from `Scenes/levels/` into itself (`Level_Manager.go_to`).
 
@@ -49,7 +49,7 @@ Branches: `origin/feature/plate-lever` and `origin/rat-development` are both alr
 
 **Command wheel** (`Scripts/command_wheel.gd`): drawn in code at the screen centre. Hold Q, move the mouse onto a slice, let go to pick. Letting go in the middle or right clicking cancels. The game is paused while it is open. Slices are greyed out when the bank is too small. Vehicle (20), Fist (30) and Ratazord (100) unlock once the bank is big enough.
 
-**Collision layers:** 1 world, 2 player, 3 rats, 4 camera blockers (invisible lids over pipe mouths, only the camera spring arm hits them), 5 the scientist's guard box (only the player hits it). Rats do not collide with each other (mask 1), so they cannot jam on plates. Trigger areas are on no layer and mask the player (2) and/or rats (4). Interactables are found by the aim ray through an Area3D or body on layer 1.
+**Collision layers:** 1 world, 2 player, 3 rats, 4 camera blockers (invisible lids over pipe mouths, only the camera spring arm hits them), 5 the scientist's guard box (only the player hits it). Rats do not collide with each other (mask 1), so they cannot jam on plates. Trigger areas are on no layer and mask the player (2) and/or rats (4). Interactables are found by the aim ray through an Area3D or body on layer 1. An interactable with a `trigger` area (levers) can only be used while the player stands inside it.
 
 **Scripts added:** `level_manager`, `hud`, `timed_button`, `cage`, `key`, `hazard`, `pipe`, `dialogue_trigger`, `main_menu`, `point_modifier`, `cheese_pickup`, `trophy_cheese`, `final_encounter`, `win_screen`. **Changed:** `player` (camera, aim, interact, hurt), `command_wheel`, `rat_manager` (targeting, recruiting, `gather`), `rats` (faint and rejoin, arrival, unstuck), `rat_structure` (rats fill the bridge and stack), `interactable` (shared highlight and prompt), `lever`, `pressure_plate` (label, mask fix), `gate` (buttons), `sliding_door` (now extends gate).
 
@@ -67,7 +67,7 @@ Regenerating overwrites the scenes, so once a level is edited by hand, take its 
 | `right_zone.tscn` | timed button with spike slalom, key on a ledge, cage (6 rats), plate and lever door |
 | `final_zone.tscn` | cracked wall (Giant Fist), live floor hall (Vehicle), second cracked wall, scientist encounter with the 100th rat, Ratazord, cheese |
 
-**Test:** `tools/smoke_test.gd` plays the tutorial, zone pipes, final zone and win screen by script and prints PASS / FAIL (52 checks, all passed on 11/28/26). It reaches the final zone with the "Skip to the cheese" shortcut. Run it after gameplay changes:
+**Test:** `tools/smoke_test.gd` plays the tutorial, zone pipes, final zone and win screen by script and prints PASS / FAIL (60 checks, all passed on 11/28/26). It reaches the final zone with the "Skip to the cheese" shortcut. Run it after gameplay changes:
 
     <godot_console> --headless --path . --script tools/smoke_test.gd
 
@@ -91,6 +91,8 @@ The player plays the clips from `player.gd` `_animate()` (Walk, Jump, Idle; the 
 - **Modeling rules** (research notes): build each body part separately (`blender/fused_mesh.py`), never fuse arms into the torso, exaggerated proportions first (no stacked primitives poking through each other), clear silhouette, detail only on the face, expressive eyes, limited palette with light/dark gradients, an attitude in the rest pose.
 
 ## Known gaps and decisions
+
+Bugs and what to check while playing are tracked in `docs/BUGS.md`.
 
 - Bridge costs rats (team decision, 11/28/26): it needs 6 from the bank, which are tied up until Follow releases it. Stack needs 4 the same way. The wiki GDD still says both are free. The tutorial gives exactly 6 rats.
 - **Not enough rats to finish normally:** the areas hold only 22 unique recruitable rats before the final zone (tutorial 6, left 8, right 8), but its first wall needs Giant Fist (30). The GDD calls for 100 rats on the map, 99 before the scientist.

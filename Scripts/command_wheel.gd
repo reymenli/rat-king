@@ -24,6 +24,7 @@ const SLICES := [
 ]
 
 var rat_total := 0  # kept up to date by the Rat_Manager, used to grey out slices
+var free_rats: Callable  # set by the Rat_Manager, rats Bridge and Stack can use right now
 
 var _open := false
 var _cursor := Vector2.ZERO  # virtual cursor, measured from the centre of the wheel
@@ -73,7 +74,10 @@ func _update_hover() -> void:
 
 
 func _is_enabled(slice: int) -> bool:
-	return SLICES[slice][1] >= 0 and rat_total >= SLICES[slice][2]
+	var have := rat_total
+	if SLICES[slice][1] in [Rat_Manager.COMMAND.BRIDGE, Rat_Manager.COMMAND.STACK]:
+		have = free_rats.call()
+	return SLICES[slice][1] >= 0 and have >= SLICES[slice][2]
 
 
 # Which slice the cursor is on, or -1 while it is still in the middle.

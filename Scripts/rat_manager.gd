@@ -54,6 +54,7 @@ func _ready() -> void:
 	var wheel := player.command_wheel as Command_Wheel
 	wheel.ability_chosen.connect(_on_ability_chosen)
 	wheel.hover_changed.connect(_show_ghost)
+	wheel.free_rats = free_rats
 	_ghost = _make_ghost()
 	count_changed.connect(func(total: int) -> void: wheel.rat_total = total)
 
@@ -268,6 +269,7 @@ func _recruit_nearby(target: Rat) -> void:
 
 func recruit(rat: Rat) -> void:
 	rat.remove_from_group("wild_rats")
+	rat.process_mode = Node.PROCESS_MODE_INHERIT  # caged rats are placed switched off
 	rat_total += 1
 	rat_available += 1
 	if rats_out.size() < MAX_FOLLOWING: # If the rat out size is less than 5
@@ -286,10 +288,17 @@ func gather() -> void:
 		rat.global_position = _beside_player()
 		_follow_in_line(rat)
 
+# Rats a Bridge or Stack can use: the bank, minus rats out on Stay or Go To.
+func free_rats() -> int:
+	return rat_available - rats_out.filter(_is_busy).size()
+
+func _is_busy(rat: Rat) -> bool:
+	return rat.state == Rat.State.STAY or rat.state == Rat.State.MOVE_TO
+
 # Builds only from real ground (not from on top of rats, or Stack could be spammed through
 # the ceiling), and a Stack also needs headroom for itself plus the Rat King.
 func _can_build(structure: Rat_Structure.Structure, count: int) -> bool:
-	if not player.is_on_floor() or count > rat_available or _standing_on_rats():
+	if not player.is_on_floor() or count > free_rats() or _standing_on_rats():
 		return false
 	if structure == Rat_Structure.Structure.STACK:
 		var feet := _player_feet()
@@ -308,8 +317,12 @@ func _build(structure: Rat_Structure.Structure, count: int) -> void:
 	if not _can_build(structure, count):
 		return
 
-	for i in mini(count, rats_out.size()):
-		rats_out.pop_back().queue_free()
+	var used := 0
+	for i in range(rats_out.size() - 1, -1, -1):
+		if used < count and not _is_busy(rats_out[i]):
+			rats_out[i].queue_free()
+			rats_out.remove_at(i)
+			used += 1
 	rat_available -= count
 
 	var struct := structure_scene.instantiate() as Rat_Structure
