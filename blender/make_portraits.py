@@ -1,6 +1,6 @@
 # Renders the dialogue box headshots to assets/ui/portraits/ (rat_king.png, scientist.png).
 #   "C:/Program Files/Blender Foundation/Blender 5.2/blender.exe" -b -P blender/make_portraits.py
-# Run make_rat_king.py and make_scientist.py first: this renders their saved .blend files.
+# Renders from rat-king-character.blend and scientist-character.blend. Adjust SHOTS if a model moves.
 import os
 
 import bpy

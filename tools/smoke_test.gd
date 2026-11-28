@@ -1,6 +1,9 @@
 extends SceneTree
 # Plays through the tutorial by script and checks each mechanic still works.
 #
+# NOTE: this depends on the current level layouts (hardcoded positions and node names). It will
+# break once the levels are changed. Update or remove it then.
+#
 #   <godot> --headless --path . --script tools/smoke_test.gd
 #
 # Prints PASS / FAIL per step and exits with the number of failures.
