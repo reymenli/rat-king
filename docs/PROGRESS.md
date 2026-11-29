@@ -1,4 +1,4 @@
-# PoC demo progress log (branch `feature/playable-demo`, formerly `Maximus`)
+# PoC demo progress log (`main`)
 
 Running notes so a later session can pick up where this one stopped. Newest status is at the top of "Status". Target: proof of concept due 11/20/26, tutorial to hideout playable (wiki Schedule, week 3).
 
@@ -41,7 +41,7 @@ Branches: `origin/feature/plate-lever` and `origin/rat-development` are both alr
 3. Rat King model and animations made in Blender, exported to `assets/models/characters/rat_king/`.
 4. Polish and zone content.
 
-## What exists now (all on branch `feature/playable-demo`)
+## What exists now (all on `main`)
 
 **Run the game:** main scene is `Scenes/main_menu.tscn` (Play, Settings with volume and controls, Exit). Play loads `Scenes/level_manager.tscn`. It holds the player, Rat_Manager and HUD, and loads areas from `Scenes/levels/` into itself (`Level_Manager.go_to`).
 
