@@ -15,7 +15,7 @@ Tick "Seen in game" once you have checked a fix by playing. Add anything new you
 
 | Seen in game | Date | Change | How to check |
 |---|---|---|---|
-| [ ] | 11/28/26 | Levers use an `Area3D` trigger (professor's advice) | The "Pull lever" prompt shows only while you stand in front of the lever, including the ledge lever in the left zone |
+| [x] | 11/28/26 | Levers use an `Area3D` trigger (professor's advice) | The "Pull lever" prompt shows only while you stand in front of the lever, including the ledge lever in the left zone |
 
 ## Expected for now
 
