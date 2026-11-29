@@ -79,6 +79,11 @@ custom_minimum_size = Vector2(520, 32)
 layout_mode = 2
 value = 100.0
 
+[node name="Fullscreen" type="CheckBox" parent="Center/Rows/Settings"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "Fullscreen (F11)"
+
 [node name="Controls" type="Label" parent="Center/Rows/Settings"]
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 0.8)

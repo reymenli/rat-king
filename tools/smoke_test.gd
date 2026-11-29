@@ -33,6 +33,14 @@ func _initialize() -> void:
 	var pause := manager.get_node("PauseLayer/PauseMenu") as Control
 	await press_esc()
 	check(pause.visible and paused, "Esc opens the pause menu and pauses")
+	var f11 := InputEventKey.new()
+	f11.keycode = KEY_F11
+	f11.pressed = true
+	Input.parse_input_event(f11)
+	await process_frame
+	await process_frame
+	# only checks the key reached the menu, a headless run cannot show the window really changed
+	check(pause.fullscreen.button_pressed, "F11 turns fullscreen on and ticks the checkbox")
 	pause._show_settings(true)
 	await press_esc()
 	check(pause.visible and not pause.settings.visible, "Esc in Settings goes back to the pause buttons")

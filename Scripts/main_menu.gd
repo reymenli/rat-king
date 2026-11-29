@@ -11,7 +11,7 @@ E  interact        V  first person
 Hold Q  command wheel: move onto a slice and let go to pick it.
 Let go in the middle, or right click, to cancel.
 Aim at one rat to command only that rat, or left click rats to tag a group.
-Esc  pause menu"""
+Esc  pause menu        F11  fullscreen"""
 
 @export var pause_menu := false
 
@@ -20,12 +20,14 @@ Esc  pause menu"""
 @onready var volume: HSlider = $Center/Rows/Settings/Volume
 @onready var play: Button = $Center/Rows/Main/Play
 @onready var to_title: Button = $Center/Rows/Main/MainMenu
+@onready var fullscreen: CheckBox = $Center/Rows/Settings/Fullscreen
 
 
 func _ready() -> void:
 	$Center/Rows/Settings/Controls.text = CONTROLS
 	volume.value = db_to_linear(AudioServer.get_bus_volume_db(0)) * 100.0
 	volume.value_changed.connect(func(v: float) -> void: AudioServer.set_bus_volume_db(0, linear_to_db(v / 100.0)))
+	fullscreen.toggled.connect(_set_fullscreen)
 	$Center/Rows/Main/Settings.pressed.connect(_show_settings.bind(true))
 	$Center/Rows/Main/Exit.pressed.connect(get_tree().quit)
 	$Center/Rows/Settings/Back.pressed.connect(_show_settings.bind(false))
@@ -44,6 +46,23 @@ func _ready() -> void:
 		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 		play.pressed.connect(func() -> void: get_tree().change_scene_to_file(GAME))
 		_show_settings(false)
+
+
+# F11 works on the title screen and, through the pause menu instance, anywhere in the game.
+func _input(event: InputEvent) -> void:
+	if event is InputEventKey and event.pressed and not event.echo and event.keycode == KEY_F11:
+		get_viewport().set_input_as_handled()
+		_set_fullscreen(not _is_fullscreen())
+
+
+func _is_fullscreen() -> bool:
+	return get_window().mode in [Window.MODE_FULLSCREEN, Window.MODE_EXCLUSIVE_FULLSCREEN]
+
+
+func _set_fullscreen(value: bool) -> void:
+	if value != _is_fullscreen():
+		get_window().mode = Window.MODE_FULLSCREEN if value else Window.MODE_WINDOWED
+	fullscreen.set_pressed_no_signal(value)
 
 
 func _unhandled_input(event: InputEvent) -> void:
@@ -77,6 +96,7 @@ func _go_to_title() -> void:
 
 
 func _show_settings(value: bool) -> void:
+	fullscreen.set_pressed_no_signal(_is_fullscreen())  # may have changed from another menu
 	settings.visible = value
 	main_buttons.visible = not value
 	$Center/Rows/Title.visible = not value  # the controls list needs the room

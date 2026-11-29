@@ -45,7 +45,7 @@ Branches: `origin/feature/plate-lever` and `origin/rat-development` are both alr
 
 **Run the game:** main scene is `Scenes/main_menu.tscn` (Play, Settings with volume and controls, Exit). Play loads `Scenes/level_manager.tscn`. It holds the player, Rat_Manager and HUD, and loads areas from `Scenes/levels/` into itself (`Level_Manager.go_to`).
 
-**Controls:** WASD move, Space jump (no sprint, so a jump clears about 4.6 m and the 6 m pits need Bridge), mouse look, hold right click to aim (zoom), scroll to zoom, V first person, E interact, hold Q for the command wheel, Esc opens the pause menu (Resume, Settings with volume and controls, Main Menu, Quit). The pause menu is `main_menu.tscn` with `pause_menu = true`, under `PauseLayer` in `level_manager.tscn`.
+**Controls:** WASD move, Space jump (no sprint, so a jump clears about 4.6 m and the 6 m pits need Bridge), mouse look, hold right click to aim (zoom), scroll to zoom, V first person, E interact, F11 fullscreen (also a checkbox in Settings), hold Q for the command wheel, Esc opens the pause menu (Resume, Settings with volume and controls, Main Menu, Quit). The pause menu is `main_menu.tscn` with `pause_menu = true`, under `PauseLayer` in `level_manager.tscn`.
 
 **Command wheel** (`Scripts/command_wheel.gd`): drawn in code at the screen centre. Hold Q, move the mouse onto a slice, let go to pick. Letting go in the middle or right clicking cancels. The game is paused while it is open. Slices are greyed out when the bank is too small. Vehicle (20), Fist (30) and Ratazord (100) unlock once the bank is big enough.
 
@@ -63,7 +63,7 @@ Branches: `origin/feature/plate-lever` and `origin/rat-development` are both alr
 | `right_zone.tscn` | timed button with spike slalom, key on a ledge, cage (6 rats), plate and lever door |
 | `final_zone.tscn` | cracked wall (Giant Fist), live floor hall (Vehicle), second cracked wall, scientist encounter with the 100th rat, Ratazord, cheese |
 
-**Test:** `tools/smoke_test.gd` plays the tutorial, zone pipes, final zone and win screen by script and prints PASS / FAIL (60 checks, all passed on 11/28/26). It reaches the final zone with the "Skip to the cheese" shortcut. It depends on the current level layouts and node names, so it will break once the levels are changed. Run it after gameplay changes:
+**Test:** `tools/smoke_test.gd` plays the tutorial, zone pipes, final zone and win screen by script and prints PASS / FAIL (61 checks, all passed on 11/28/26). It reaches the final zone with the "Skip to the cheese" shortcut. It depends on the current level layouts and node names, so it will break once the levels are changed. Run it after gameplay changes:
 
     <godot_console> --headless --path . --script tools/smoke_test.gd
 
