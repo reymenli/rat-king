@@ -16,6 +16,7 @@ extends Node3D
 var is_open := false
 
 func _ready() -> void:
+	animation_player.play(close_animation)
 	if plates.is_empty() and levers.is_empty() and buttons.is_empty():
 		push_warning("Gate '%s' has nothing wired to it." % name)
 		return
