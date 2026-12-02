@@ -1,19 +1,21 @@
-[gd_scene format=3 uid="uid://drl4f1tk5deht"]
+[gd_scene format=3 uid="uid://by2bmlsa4rusf"]
 
 [ext_resource type="PackedScene" uid="uid://w3nksc8snd25" path="res://assets/models/environment/hideout/architecture/floors/SM_Floor_2x2_Hideout.glb" id="1_ipqpq"]
-[ext_resource type="PackedScene" path="res://Scenes/props/brick_wall_2x3.tscn" id="2_v2ugw"]
-[ext_resource type="PackedScene" path="res://Scenes/props/brick_tube_wall.tscn" id="3_poj4i"]
+[ext_resource type="PackedScene" uid="uid://nq20c6v8fbvx" path="res://Scenes/props/brick_wall_2x3.tscn" id="2_v2ugw"]
+[ext_resource type="PackedScene" uid="uid://dwrkww2efnwlv" path="res://Scenes/props/brick_tube_wall.tscn" id="3_poj4i"]
 [ext_resource type="PackedScene" uid="uid://c0hrlw5jxhh16" path="res://assets/models/environment/hideout/architecture/tubes/SM_Hide_Tube_Tutorial.glb" id="4_amidt"]
 [ext_resource type="PackedScene" uid="uid://ccvyrwi2ht38n" path="res://assets/models/environment/hideout/architecture/tubes/SM_Hide_Tube_Left.glb" id="5_7ggk3"]
 [ext_resource type="PackedScene" uid="uid://b5duoyo24yqd0" path="res://assets/models/environment/hideout/architecture/tubes/SM_Hide_Tube_Right.glb" id="6_kpri3"]
 [ext_resource type="PackedScene" uid="uid://byxbfd8bf5632" path="res://assets/models/environment/hideout/architecture/tubes/SM_Hide_Tube_Final_Sealed.glb" id="7_u2vnl"]
-[ext_resource type="PackedScene" path="res://Scenes/props/cheese_table.tscn" id="8_dp400"]
+[ext_resource type="PackedScene" uid="uid://bbcf2e6waqxyu" path="res://Scenes/props/cheese_table.tscn" id="8_dp400"]
 [ext_resource type="PackedScene" uid="uid://ktgkt83k6aw2" path="res://assets/models/environment/hideout/furniture/SM_Hide_TV_Stack.glb" id="9_plrr6"]
 [ext_resource type="PackedScene" uid="uid://0anxedhskipj" path="res://assets/models/environment/hideout/furniture/SM_Hide_Couch_Sectional_Brown.glb" id="10_a6ren"]
 [ext_resource type="PackedScene" uid="uid://bugx4ts5gencn" path="res://assets/models/environment/hideout/furniture/SM_Hide_Crate_Stack.glb" id="15_yjve0"]
 [ext_resource type="PackedScene" uid="uid://dttg4ptqufdbm" path="res://assets/models/environment/hideout/furniture/SM_Hide_Crate.glb" id="16_uo2rt"]
 [ext_resource type="PackedScene" uid="uid://cpca3go05h8dq" path="res://assets/models/environment/hideout/furniture/SM_Hide_Barrel.glb" id="17_dvms3"]
 [ext_resource type="PackedScene" uid="uid://dhqcdjvn1hll0" path="res://assets/models/environment/hideout/architecture/ceilings/SM_Ceiling_2x2_Hideout.glb" id="20_up16t"]
+[ext_resource type="Material" uid="uid://l2sx10pwgyyq" path="res://assets/materials/pipe.tres" id="22_hk0je"]
+[ext_resource type="Material" uid="uid://cd4x5vqrvhbq3" path="res://assets/materials/wood_recolor.tres" id="23_nttpz"]
 [ext_resource type="PackedScene" uid="uid://eos0hgxmrd0" path="res://assets/models/cheese.glb" id="25_8vuba"]
 [ext_resource type="PackedScene" uid="uid://qpr767ijtdi1" path="res://Scenes/rats.tscn" id="26_sojr2"]
 [ext_resource type="Script" uid="uid://dtjdq3lifksnl" path="res://Scripts/pipe.gd" id="27_amlsq"]
@@ -21,8 +23,6 @@
 [ext_resource type="Script" uid="uid://cyjixu3401aky" path="res://Scripts/dialogue_trigger.gd" id="29_dyhvr"]
 [ext_resource type="PackedScene" uid="uid://5jkmw4vg4ayd" path="res://assets/models/environment/hideout/lighting/SM_HLight_Lantern_Hanging.glb" id="30_fmvdk"]
 [ext_resource type="Script" uid="uid://de60g3i2bfmgs" path="res://Scripts/zone_sign.gd" id="32_zsign"]
-[ext_resource type="Material" uid="uid://l2sx10pwgyyq" path="res://assets/materials/pipe.tres" id="22_hk0je"]
-[ext_resource type="Material" path="res://assets/materials/wood_recolor.tres" id="23_nttpz"]
 
 [sub_resource type="NavigationMesh" id="NavigationMesh_eihpf"]
 vertices = PackedVector3Array(5.95, 3.03, -1.55, 5.95, 3.03, -0.79999995, 8.2, 3.03, -0.79999995, 8.2, 3.03, -1.55, 7.075, 3.28, -1.55, 7.075, 3.28, -0.79999995, 6.2, 1.28, -0.29999995, 6.2, 1.28, 0.45000005, 7.7, 1.03, 0.45000005, 7.7, 1.03, -1.3, 6.45, 1.03, -1.3, 1.6999999, 0.28, 8.45, 0.6999999, 0.28, 8.45, 0.6999999, 0.28, 10.2, 2.1999998, 0.28, 10.45, 2.4499998, 0.28, 2.2, 1.1999999, 0.28, 5.2, 1.6999999, 0.28, 5.7, 1.9499999, 0.28, 11.95, 0.44999993, 0.28, 11.7, 0.44999993, 0.28, 13.45, 2.9499998, 0.28, 13.45, 2.9499998, 0.28, 12.45, 4.7, 0.28, 9.95, 5.95, 0.28, 7.7, 5.95, 0.28, 6.2, 5.7, 0.28, 1.7, 5.2, 0.28, 1.2, 2.9499998, 0.28, 1.45, 3.6999998, 0.28, 12.2, 3.6999998, 0.28, 10.2, 7.2, 0.28, 5.95, 7.2, 0.28, 1.7, 0.44999993, 0.28, 1.7, 0.6999999, 0.28, 5.45, 5.45, 0.28, 0.70000005, 1.6999999, 0.28, 0.45000005, 12.45, 0.28, 5.45, 13.2, 0.28, 5.45, 13.45, 0.28, 3.95, 8.45, 0.28, 1.7, 7.95, 0.28, 6.2, 13.45, 0.28, 0.45000005, 7.95, 0.28, 6.95, 12.45, 0.28, 6.95, 8.45, 0.28, 0.70000005, 5.7, 3.03, 0.70000005, 5.95, 3.53, 1.2, 8.2, 3.28, 0.95000005, 6.95, 3.53, 0.82500005, 7.075, 3.53, 1.075, 0.9499999, 1.28, 0.95000005, 0.9499999, 1.28, 1.45, 1.6999999, 1.28, 1.45, 2.4499998, 1.28, 1.7, 2.1999998, 1.28, 1.2, 0.6999999, 3.28, 5.95, 0.6999999, 3.03, 8.2, 1.1999999, 3.03, 8.45, 1.1999999, 3.28, 5.7, 0.6999999, 3.53, 7.075, 1.1999999, 3.53, 7.075, -1.5500001, 3.28, 6.45, -1.5500001, 3.03, 8.2, -0.8000001, 3.03, 8.2, -0.8000001, 3.28, 6.2, -1.3000001, 1.03, 6.45, -1.3000001, 1.03, 7.7, 1.1999999, 1.03, 7.7, 1.1999999, 1.28, 6.2, 12.95, 1.03, 6.45, 12.95, 1.03, 7.7, 15.45, 1.03, 7.7, 15.45, 1.03, 6.45, 14.7, 3.03, 8.2, 15.45, 3.03, 8.2, 15.45, 3.28, 6.45, 14.7, 3.28, 6.2, 6.45, 1.28, 6.45, 6.45, 1.28, 7.45, 7.45, 1.28, 7.45, 7.45, 1.28, 6.45, 6.7, 0.28, 6.7, 6.7, 0.28, 7.2, 7.2, 0.28, 7.2, 7.2, 0.28, 6.7, 8.45, 0.28, 13.2, 9.95, 0.28, 13.2, 9.7, 0.28, 12.45, 8.45, 0.28, 12.45, 7.7, 0.28, 7.95, 5.2, 0.28, 10.2, 5.2, 0.28, 12.7, 10.95, 0.28, 11.95, 11.45, 0.28, 10.95, 13.45, 0.28, 11.7, 13.2, 0.28, 8.45, 12.45, 0.28, 8.45, 4.2, 0.78, 12.45, 3.4499998, 0.78, 12.7, 3.4499998, 1.03, 13.2, 4.7, 1.03, 13.2, 4.7, 1.03, 10.45, 4.2, 1.03, 10.45, 11.95, 2.28, 12.45, 12.7, 2.28, 12.7, 12.7, 2.28, 11.95, 11.95, 2.28, 11.7, 10.45, 1.28, 12.45, 10.45, 1.28, 13.45, 11.45, 1.28, 12.7, 11.45, 1.28, 12.2, 6.2, 1.28, 13.2, 6.45, 1.03, 15.45, 7.7, 1.03, 15.45, 7.7, 1.03, 12.95, 11.7, 0.28, 12.95, 11.7, 0.28, 13.45, 12.95, 0.28, 13.45, 6.2, 3.28, 14.7, 6.2, 3.28, 15.45, 8.2, 3.03, 15.45, 8.2, 3.03, 14.7)
@@ -361,7 +361,7 @@ transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 7, 0
 [node name="SM_Hide_Tube_Tutorial" parent="Geometry" unique_id=1479495635 instance=ExtResource("4_amidt")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 7, 0, 14)
 
-[node name="SM_Hide_Tube_Tutorial" parent="Geometry/SM_Hide_Tube_Tutorial" index="0" unique_id=562494908]
+[node name="SM_Hide_Tube_Tutorial" parent="Geometry/SM_Hide_Tube_Tutorial" index="0" unique_id=1465837052]
 material_override = ExtResource("22_hk0je")
 
 [node name="SM_Hide_TubeWall_6x5" parent="Geometry" unique_id=1311899334 instance=ExtResource("3_poj4i")]
@@ -370,7 +370,7 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0
 [node name="SM_Hide_Tube_Left" parent="Geometry" unique_id=1030109458 instance=ExtResource("5_7ggk3")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 7)
 
-[node name="SM_Hide_Tube_Left" parent="Geometry/SM_Hide_Tube_Left" index="0" unique_id=1650712623]
+[node name="SM_Hide_Tube_Left" parent="Geometry/SM_Hide_Tube_Left" index="0" unique_id=1165532939]
 material_override = ExtResource("22_hk0je")
 
 [node name="SM_Hide_TubeWall_6x6" parent="Geometry" unique_id=1627815585 instance=ExtResource("3_poj4i")]
@@ -379,7 +379,7 @@ transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 14, 
 [node name="SM_Hide_Tube_Right" parent="Geometry" unique_id=206078164 instance=ExtResource("6_kpri3")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 14, 0, 7)
 
-[node name="SM_Hide_Tube_Right" parent="Geometry/SM_Hide_Tube_Right" index="0" unique_id=191302761]
+[node name="SM_Hide_Tube_Right" parent="Geometry/SM_Hide_Tube_Right" index="0" unique_id=1493558474]
 material_override = ExtResource("22_hk0je")
 
 [node name="SM_Hide_TubeWall_6x7" parent="Geometry" unique_id=2021889000 instance=ExtResource("3_poj4i")]
@@ -388,7 +388,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, 0)
 [node name="SM_Hide_Tube_Final_Sealed" parent="Geometry" unique_id=109561200 instance=ExtResource("7_u2vnl")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, 0)
 
-[node name="SM_Hide_Tube_Final_Sealed" parent="Geometry/SM_Hide_Tube_Final_Sealed" index="0" unique_id=1321889706]
+[node name="SM_Hide_Tube_Final_Sealed" parent="Geometry/SM_Hide_Tube_Final_Sealed" index="0" unique_id=1502218647]
 material_override = ExtResource("22_hk0je")
 
 [node name="SM_Hide_Cheese_Table" parent="Geometry" unique_id=364381751 instance=ExtResource("8_dp400")]
@@ -397,7 +397,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, 7)
 [node name="SM_Hide_TV_Stack" parent="Geometry" unique_id=1228119684 instance=ExtResource("9_plrr6")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 1.2, 0, 11)
 
-[node name="SM_Hide_TV_Stack" parent="Geometry/SM_Hide_TV_Stack" index="0" unique_id=1106214725]
+[node name="SM_Hide_TV_Stack" parent="Geometry/SM_Hide_TV_Stack" index="0" unique_id=190835464]
 surface_material_override/0 = ExtResource("23_nttpz")
 
 [node name="SM_Hide_Couch_Sectional_Brown" parent="Geometry" unique_id=1646844914 instance=ExtResource("10_a6ren")]
@@ -406,25 +406,25 @@ transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 4.4,
 [node name="SM_Hide_Crate_Stack" parent="Geometry" unique_id=387124426 instance=ExtResource("15_yjve0")]
 transform = Transform3D(0.9396926, 0, -0.34202012, 0, 1, 0, 0.34202012, 0, 0.9396926, 12.4, 0, 12.2)
 
-[node name="SM_Hide_Crate_Stack" parent="Geometry/SM_Hide_Crate_Stack" index="0" unique_id=1413254527]
+[node name="SM_Hide_Crate_Stack" parent="Geometry/SM_Hide_Crate_Stack" index="0" unique_id=1104709774]
 surface_material_override/0 = ExtResource("23_nttpz")
 
 [node name="SM_Hide_Crate" parent="Geometry" unique_id=1980144398 instance=ExtResource("16_uo2rt")]
 transform = Transform3D(0.9659258, 0, 0.25881904, 0, 1, 0, -0.25881904, 0, 0.9659258, 10.8, 0, 12.9)
 
-[node name="SM_Hide_Crate" parent="Geometry/SM_Hide_Crate" index="0" unique_id=1253028614]
+[node name="SM_Hide_Crate" parent="Geometry/SM_Hide_Crate" index="0" unique_id=1812997260]
 surface_material_override/0 = ExtResource("23_nttpz")
 
 [node name="SM_Hide_Barrel" parent="Geometry" unique_id=2138559043 instance=ExtResource("17_dvms3")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2, 0, 1.2)
 
-[node name="SM_Hide_Barrel" parent="Geometry/SM_Hide_Barrel" index="0" unique_id=929582258]
+[node name="SM_Hide_Barrel" parent="Geometry/SM_Hide_Barrel" index="0" unique_id=2135512287]
 surface_material_override/0 = ExtResource("23_nttpz")
 
 [node name="SM_Hide_Barrel2" parent="Geometry" unique_id=1536944492 instance=ExtResource("17_dvms3")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.1, 0, 1.5)
 
-[node name="SM_Hide_Barrel" parent="Geometry/SM_Hide_Barrel2" index="0" unique_id=929582258]
+[node name="SM_Hide_Barrel" parent="Geometry/SM_Hide_Barrel2" index="0" unique_id=2135512287]
 surface_material_override/0 = ExtResource("23_nttpz")
 
 [node name="Ceilings" type="Node3D" parent="." unique_id=862781562]

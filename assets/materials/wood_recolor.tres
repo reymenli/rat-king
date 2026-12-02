@@ -19,4 +19,4 @@ void fragment() {
 [resource]
 render_priority = 0
 shader = SubResource("Shader_bzikb")
-shader_parameter/wood = null
+shader_parameter/wood = Color(0.55, 0.36, 0.2, 1)

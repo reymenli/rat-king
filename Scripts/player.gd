@@ -69,6 +69,12 @@ var _vehicle: Node3D  # the rats carrying the player
 
 const RAT_MODEL := preload("res://assets/models/characters/rats/SK_Rat_E.glb")
 
+@onready var jump_sfx: AudioStreamPlayer3D = $JumpSFX
+@onready var walk_sfx: AudioStreamPlayer3D = $WalkSFX
+var _step_cooldown := 0.0
+@export var step_interval := 0.45
+@onready var ow_sfx: AudioStreamPlayer3D = $OwSFX
+
 func _ready() -> void:
 	add_to_group("player")
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
@@ -99,6 +105,7 @@ func _physics_process(delta: float) -> void:
 		velocity += get_gravity() * delta
 	elif Input.is_action_just_pressed("jump") and not in_vehicle:  # the Rat Car can't jump
 		velocity.y = jump_velocity
+		jump_sfx.play()
 
 	#walking relative to camera
 	var input_dir := Input.get_vector("left", "right", "forward", "backward")
@@ -231,6 +238,7 @@ func hurt() -> void:
 	_safe_now = _safe_before
 	velocity = Vector3(0, 3.0, 0)
 	_play("Ow")
+	ow_sfx.play(0.6)
 	got_hurt.emit()
 
 # Handles mouse input
@@ -275,6 +283,10 @@ func _animate(direction: Vector3) -> void:
 		_play("Idle")
 	else:
 		_play("Walk")
+		_step_cooldown -= get_physics_process_delta_time()
+		if _step_cooldown <= 0.0:
+			walk_sfx.play()
+			_step_cooldown = step_interval
 
 # The pointing animation, played when a command is given.
 # Vehicle ability: a pack of rats under the player's feet. Faster, no jumping, floor hazards don't hurt.

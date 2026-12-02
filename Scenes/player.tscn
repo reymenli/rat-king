@@ -3,6 +3,9 @@
 [ext_resource type="Script" uid="uid://dw8dvf06wafq0" path="res://Scripts/player.gd" id="1_v0iea"]
 [ext_resource type="PackedScene" uid="uid://brvb28dkcxewj" path="res://Scenes/command_wheel.tscn" id="2_cvnsp"]
 [ext_resource type="PackedScene" uid="uid://dop0xdtd2j7m1" path="res://assets/models/characters/rat_king/SK_RatKing.glb" id="3_fm0gv"]
+[ext_resource type="AudioStream" uid="uid://bc1wl2vo3usnv" path="res://assets/sfx/PlayerSFX/JumpSFX.mp3" id="3_x3wgy"]
+[ext_resource type="AudioStream" uid="uid://censv1bih2oec" path="res://assets/sfx/PlayerSFX/WalkSFX.mp3" id="4_3smsa"]
+[ext_resource type="AudioStream" uid="uid://c164dxmgvl5em" path="res://assets/sfx/PlayerSFX/OwSFX.mp3" id="5_8erm5"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_3uw58"]
 radius = 0.35
@@ -46,6 +49,18 @@ fov = 70.0
 
 [node name="AimRay" type="RayCast3D" parent="." unique_id=1744479770]
 
-[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=384327185]
+[node name="JumpSFX" type="AudioStreamPlayer3D" parent="." unique_id=384327185]
+stream = ExtResource("3_x3wgy")
+volume_db = -20.0
+
+[node name="WalkSFX" type="AudioStreamPlayer3D" parent="." unique_id=1227297968]
+stream = ExtResource("4_3smsa")
+volume_db = -20.0
+pitch_scale = 4.0
+
+[node name="OwSFX" type="AudioStreamPlayer3D" parent="." unique_id=1090990565]
+stream = ExtResource("5_8erm5")
+volume_db = -4.604
+pitch_scale = 0.5
 
 [node name="Command_Wheel" parent="." unique_id=1619462906 instance=ExtResource("2_cvnsp")]

@@ -7,9 +7,9 @@
 [ext_resource type="PackedScene" uid="uid://b5duoyo24yqd0" path="res://assets/models/environment/hideout/architecture/tubes/SM_Hide_Tube_Right.glb" id="5_7s0ic"]
 [ext_resource type="PackedScene" uid="uid://5iddsuaflilr" path="res://assets/models/environment/lab/architecture/ceilings/SM_Ceiling_2x2.glb" id="6_vkmgp"]
 [ext_resource type="PackedScene" uid="uid://ylocwwflus5x" path="res://Scenes/sliding_door.tscn" id="7_4my04"]
-[ext_resource type="PackedScene" uid="uid://28mruee7qepd" path="res://Scenes/spikes.tscn" id="9_5m0g4"]
+[ext_resource type="PackedScene" path="res://Scenes/spikes.tscn" id="9_5m0g4"]
 [ext_resource type="PackedScene" uid="uid://ch6tjuu8cgs5b" path="res://Scenes/button.tscn" id="10_s31g3"]
-[ext_resource type="PackedScene" uid="uid://240312mmvxpd" path="res://Scenes/key.tscn" id="12_cjjg0"]
+[ext_resource type="PackedScene" path="res://Scenes/key.tscn" id="12_cjjg0"]
 [ext_resource type="PackedScene" uid="uid://dnxp5nkga6tk7" path="res://Scenes/cage.tscn" id="13_y0dpa"]
 [ext_resource type="PackedScene" uid="uid://qpr767ijtdi1" path="res://Scenes/rats.tscn" id="14_y6vqh"]
 [ext_resource type="PackedScene" uid="uid://bnvju1w343a8u" path="res://Scenes/pressure_plate.tscn" id="15_4pg0o"]
@@ -20,8 +20,8 @@
 [ext_resource type="PackedScene" uid="uid://bdke4lvrejdke" path="res://assets/models/environment/lab/lighting/SM_Light_Fluorescent_1.2m.glb" id="19_syoey"]
 
 [sub_resource type="NavigationMesh" id="NavigationMesh_55fxh"]
-vertices = PackedVector3Array(0.37999997, 2, -19.62, 0.37999997, 2, -18.12, 5.63, 2, -18.12, 5.63, 2, -19.62, 2.8799999, 0.5, -12.120001, 3.1299999, 0.5, -12.120001, 3.3799999, 0.5, -12.620001, 2.6299999, 0.5, -12.620001, 5.38, 0.5, -14.620001, 5.88, 0.5, -14.870001, 5.88, 0.5, -15.120001, 5.38, 0.5, -15.370001, 5.63, 0.5, -17.62, 0.37999997, 0.5, -17.62, 0.37999997, 0.5, -12.370001, 5.63, 0.5, -12.370001, 6.38, 0.5, -14.620001, 6.38, 0.5, -15.370001, 10.38, 0.5, -15.620001, 10.38, 0.5, -16.62, 6.38, 0.5, -17.62, 11.38, 0.5, -12.370001, 11.38, 0.5, -13.370001, 10.38, 0.5, -13.370001, 6.38, 0.5, -12.370001, 11.38, 0.5, -16.62, 11.38, 0.5, -17.62, 10.38, 0.5, -14.370001, 13.38, 1, -14.370001, 13.38, 1, -15.620001, 11.38, 1, -14.370001, 10.88, 3.5, -15.620001, 10.88, 3.5, -14.120001, 11.38, 3.25, -14.120001, 11.38, 3.25, -15.620001, 11.38, 3.5, -14.870001, 12.63, 3.25, -15.620001, 12.63, 3, -13.870001, 13.63, 3, -13.870001, 13.63, 3.25, -15.620001, 2.6299999, 0.5, -11.620001, 2.3799999, 0.5, 4.379999, 3.6299999, 0.5, 4.379999, 3.3799999, 0.5, -11.620001, 4.63, 0.5, 4.379999, 5.63, 0.5, -11.620001, 0.37999997, 0.5, 5.379999, 1.38, 0.5, 5.379999, 1.13, 0.5, 4.629999, 4.63, 0.5, 5.379999, 5.63, 0.5, 5.379999, 2.3799999, 1, 7.379999, 3.8799999, 1.25, 7.379999, 0.37999997, 0.5, -11.620001, 2.1299999, 3.25, 5.379999, 3.8799999, 3.25, 5.379999, 3.6299999, 3.5, 4.879999, 2.1299999, 3.5, 4.879999, 3.0049999, 3.5, 5.379999, 1.88, 3, 6.629999, 1.88, 3, 7.629999, 4.13, 3, 7.629999, 4.13, 3, 6.629999, 3.0049999, 3.25, 6.629999, 3.0049999, 3.25, 7.629999)
-polygons = [PackedInt32Array(3, 2, 0), PackedInt32Array(0, 2, 1), PackedInt32Array(4, 7, 5), PackedInt32Array(5, 7, 6), PackedInt32Array(9, 8, 10), PackedInt32Array(10, 8, 11), PackedInt32Array(6, 7, 8), PackedInt32Array(8, 7, 11), PackedInt32Array(7, 14, 11), PackedInt32Array(11, 14, 12), PackedInt32Array(12, 14, 13), PackedInt32Array(8, 15, 6), PackedInt32Array(10, 17, 9), PackedInt32Array(9, 17, 16), PackedInt32Array(18, 17, 19), PackedInt32Array(19, 17, 20), PackedInt32Array(22, 21, 23), PackedInt32Array(23, 21, 24), PackedInt32Array(25, 19, 26), PackedInt32Array(26, 19, 20), PackedInt32Array(28, 30, 29), PackedInt32Array(29, 30, 27), PackedInt32Array(29, 27, 18), PackedInt32Array(18, 27, 16), PackedInt32Array(18, 16, 17), PackedInt32Array(27, 23, 16), PackedInt32Array(16, 23, 24), PackedInt32Array(34, 35, 31), PackedInt32Array(31, 35, 33), PackedInt32Array(31, 33, 32), PackedInt32Array(39, 38, 36), PackedInt32Array(36, 38, 37), PackedInt32Array(5, 43, 4), PackedInt32Array(4, 43, 40), PackedInt32Array(40, 43, 42), PackedInt32Array(40, 42, 41), PackedInt32Array(42, 43, 44), PackedInt32Array(44, 43, 45), PackedInt32Array(48, 47, 46), PackedInt32Array(49, 44, 50), PackedInt32Array(50, 44, 45), PackedInt32Array(41, 42, 51), PackedInt32Array(51, 42, 52), PackedInt32Array(41, 48, 40), PackedInt32Array(40, 48, 53), PackedInt32Array(48, 46, 53), PackedInt32Array(55, 58, 56), PackedInt32Array(56, 58, 54), PackedInt32Array(56, 54, 57), PackedInt32Array(62, 61, 63), PackedInt32Array(63, 61, 64), PackedInt32Array(63, 64, 60), PackedInt32Array(63, 60, 59)]
+vertices = PackedVector3Array(7.63, -4.5623255, -20.767761, 7.63, -4.5623255, -20.267761, 11.38, -4.5623255, -20.517761, 12.13, 4.9376745, -20.767761, 12.13, 5.1876745, -20.017761, 13.88, 5.1876745, -20.017761, 13.88, -4.5623255, -20.767761, 17.38, -4.5623255, -19.517761, 17.38, -4.5623255, -20.767761, 11.63, -2.0623255, -19.767761, 11.63, -2.0623255, -17.767761, 13.38, -2.0623255, -17.767761, 13.38, -2.0623255, -19.767761, 5.63, 1.9376745, -18.017761, 5.63, 1.9376745, -19.517761, 2.1299999, 1.9376745, -19.517761, 1.88, 1.9376745, -18.267761, 2.8799999, 0.43767452, -12.017761, 3.1299999, 0.43767452, -12.017761, 3.3799999, 0.43767452, -12.517761, 2.6299999, 0.43767452, -12.517761, 6.13, 0.43767452, -15.267761, 3.8799999, 0.43767452, -16.017761, 5.63, 0.43767452, -14.767761, 6.38, 0.43767452, -14.517761, 3.8799999, 0.43767452, -17.517761, 2.1299999, 0.43767452, -17.517761, 1.88, 0.43767452, -15.767761, 6.38, 0.43767452, -12.517761, 7.88, 0.43767452, -12.517761, 5.63, 0.43767452, -12.517761, 0.37999997, 0.43767452, -15.767761, 0.37999997, 0.43767452, -12.517761, 7.88, 0.43767452, -19.517761, 6.38, 0.43767452, -19.517761, 20.88, -4.5623255, -13.517761, 20.88, -4.5623255, -14.517761, 20.13, -4.5623255, -14.517761, 17.38, -4.5623255, -13.517761, 20.13, -4.5623255, -17.517761, 20.88, -4.5623255, -17.517761, 20.88, -4.5623255, -18.517761, 17.13, -4.5623255, -18.267761, 14.63, -4.5623255, -12.517761, 14.38, -4.5623255, -19.517761, 8.38, -4.5623255, -19.517761, 8.38, -4.5623255, -12.517761, 4.13, 3.9376745, -17.767761, 4.13, 3.9376745, -16.017761, 5.63, 3.9376745, -16.017761, 5.63, 3.9376745, -17.767761, 22.38, -1.8123255, -17.017761, 22.38, -1.8123255, -15.017761, 23.13, -1.8123255, -15.017761, 23.13, -1.8123255, -17.017761, 22.38, -1.5623255, -16.017761, 23.13, -1.5623255, -16.017761, 20.88, -3.5623255, -15.267761, 23.13, -3.8123255, -15.517761, 23.13, -3.5623255, -16.767761, 20.63, -3.5623255, -16.767761, 20.755, -4.0623255, -16.017761, 15.63, 1.9376745, -15.267761, 15.63, 1.9376745, -13.517761, 17.13, 1.9376745, -13.517761, 17.13, 1.9376745, -15.267761, 0.62999994, 5.1876745, -14.017761, 0.62999994, 5.1876745, -12.517761, 1.88, 5.1876745, -12.517761, 1.88, 5.1876745, -14.017761, 12.88, -4.5623255, -11.267761, 17.63, -4.5623255, -11.017761, 17.63, -4.5623255, -12.517761, 3.3799999, 0.43767452, -11.517761, 2.6299999, 0.43767452, -11.517761, 2.1299999, 0.43767452, -7.767761, 0.37999997, 0.43767452, -11.517761, 0.37999997, 0.43767452, -8.017761, 1.88, 0.43767452, -2.0177612, 2.1299999, 0.43767452, -1.5177612, 4.13, 0.43767452, -1.7677612, 3.8799999, 0.43767452, -3.7677612, 2.1299999, 0.43767452, -6.017761, 5.63, 0.43767452, -4.017761, 5.63, 0.43767452, -11.517761, 0.37999997, 0.43767452, -2.0177612, 0.37999997, 0.43767452, -5.767761, 12.13, 4.9376745, -12.017761, 12.38, 4.9376745, -11.517761, 13.88, 4.9376745, -11.767761, 7.63, -4.5623255, -11.017761, 12.13, -4.5623255, -11.017761, 11.88, -4.5623255, -11.517761, 7.63, -4.5623255, -11.767761, 4.13, -2.8123255, -3.7677612, 4.13, -2.8123255, -2.0177612, 5.88, -2.8123255, -2.0177612, 5.88, -2.8123255, -3.7677612, 0.37999997, 0.43767452, 5.232239, 1.38, 0.43767452, 5.232239, 1.38, 0.43767452, 4.482239, 4.63, 0.43767452, 4.482239, 4.63, 0.43767452, 5.232239, 5.63, 0.43767452, 5.232239, 2.3799999, 0.9376745, 7.232239, 3.6299999, 0.9376745, 7.232239, 3.3799999, 0.43767452, 4.482239, 2.3799999, 0.43767452, 4.482239, 1.88, 0.43767452, 0.23223877, 5.63, 0.43767452, -1.7677612, 0.37999997, 0.43767452, 0.23223877, 1.88, 2.9376745, 6.732239, 1.88, 2.9376745, 7.482239, 4.13, 2.9376745, 7.482239, 4.13, 2.9376745, 6.732239, 3.0049999, 3.4376745, 6.732239, 3.0049999, 3.4376745, 7.482239)
+polygons = [PackedInt32Array(2, 1, 0), PackedInt32Array(5, 4, 3), PackedInt32Array(8, 7, 6), PackedInt32Array(12, 11, 9), PackedInt32Array(9, 11, 10), PackedInt32Array(15, 14, 16), PackedInt32Array(16, 14, 13), PackedInt32Array(17, 20, 18), PackedInt32Array(18, 20, 19), PackedInt32Array(24, 23, 21), PackedInt32Array(21, 23, 22), PackedInt32Array(25, 22, 26), PackedInt32Array(26, 22, 27), PackedInt32Array(20, 27, 19), PackedInt32Array(19, 27, 22), PackedInt32Array(19, 22, 23), PackedInt32Array(29, 28, 24), PackedInt32Array(23, 30, 19), PackedInt32Array(31, 27, 32), PackedInt32Array(32, 27, 20), PackedInt32Array(24, 21, 29), PackedInt32Array(29, 21, 34), PackedInt32Array(29, 34, 33), PackedInt32Array(36, 35, 37), PackedInt32Array(37, 35, 38), PackedInt32Array(40, 39, 41), PackedInt32Array(41, 39, 42), PackedInt32Array(38, 43, 42), PackedInt32Array(42, 43, 44), PackedInt32Array(44, 43, 45), PackedInt32Array(45, 43, 46), PackedInt32Array(37, 38, 39), PackedInt32Array(39, 38, 42), PackedInt32Array(50, 49, 47), PackedInt32Array(47, 49, 48), PackedInt32Array(54, 56, 51), PackedInt32Array(51, 56, 55), PackedInt32Array(55, 56, 53), PackedInt32Array(55, 53, 52), PackedInt32Array(57, 61, 58), PackedInt32Array(58, 61, 60), PackedInt32Array(58, 60, 59), PackedInt32Array(65, 64, 62), PackedInt32Array(62, 64, 63), PackedInt32Array(69, 68, 66), PackedInt32Array(66, 68, 67), PackedInt32Array(72, 71, 70), PackedInt32Array(18, 73, 17), PackedInt32Array(17, 73, 74), PackedInt32Array(74, 73, 75), PackedInt32Array(77, 76, 75), PackedInt32Array(75, 76, 74), PackedInt32Array(79, 78, 80), PackedInt32Array(80, 78, 81), PackedInt32Array(81, 82, 83), PackedInt32Array(83, 82, 75), PackedInt32Array(83, 75, 73), PackedInt32Array(83, 73, 84), PackedInt32Array(78, 85, 81), PackedInt32Array(81, 85, 82), PackedInt32Array(82, 85, 86), PackedInt32Array(89, 88, 87), PackedInt32Array(93, 92, 90), PackedInt32Array(90, 92, 91), PackedInt32Array(97, 96, 94), PackedInt32Array(94, 96, 95), PackedInt32Array(100, 99, 98), PackedInt32Array(103, 102, 101), PackedInt32Array(107, 106, 104), PackedInt32Array(104, 106, 105), PackedInt32Array(107, 100, 108), PackedInt32Array(79, 80, 108), PackedInt32Array(108, 80, 109), PackedInt32Array(108, 109, 101), PackedInt32Array(101, 109, 103), PackedInt32Array(106, 107, 108), PackedInt32Array(108, 100, 110), PackedInt32Array(110, 100, 98), PackedInt32Array(101, 106, 108), PackedInt32Array(114, 113, 115), PackedInt32Array(115, 113, 116), PackedInt32Array(115, 116, 112), PackedInt32Array(115, 112, 111)]
 geometry_parsed_geometry_type = 1
 geometry_collision_mask = 1
 agent_height = 0.5
@@ -65,9 +65,94 @@ size = Vector3(3.6, 3.6, 0.2)
 [node name="RightZone" type="Node3D" unique_id=2132071089]
 
 [node name="Navigation" type="NavigationRegion3D" parent="." unique_id=183359624]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00021338463, 0.0012732744, 0.0024995804)
 navigation_mesh = SubResource("NavigationMesh_55fxh")
 
 [node name="Walls" type="Node3D" parent="Navigation" unique_id=1608389864]
+
+[node name="Rotated Wall4" type="Node3D" parent="Navigation/Walls" unique_id=479604450]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 7.336809, -7.259785, -17.81192)
+
+[node name="Rotated Wall3" type="Node3D" parent="Navigation/Walls" unique_id=1866434793]
+transform = Transform3D(-4.3711385e-08, 0, 0.99999994, 0, 1, 0, -0.99999994, 0, -4.3711385e-08, 17.159456, 2.6349373, -18.664902)
+
+[node name="SM_Wall_2x94" parent="Navigation/Walls/Rotated Wall3" unique_id=1210041967 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-0.9999997, 0, -2.1456876e-07, 0, 1, 0, 2.1456876e-07, 0, -0.9999997, -0.67791176, -0.9050298, 28.465187)
+
+[node name="SM_Wall_2x95" parent="Navigation/Walls/Rotated Wall3" unique_id=2040735022 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-0.9999997, 0, -2.1456876e-07, 0, 1, 0, 2.1456876e-07, 0, -0.9999997, -2.6779137, -0.9050298, 28.465195)
+
+[node name="SM_Wall_2x96" parent="Navigation/Walls/Rotated Wall3" unique_id=1643662189 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-0.9999997, 0, -2.1456876e-07, 0, 1, 0, 2.1456876e-07, 0, -0.9999997, -4.6779118, -0.9050298, 28.465187)
+
+[node name="SM_Wall_2x97" parent="Navigation/Walls/Rotated Wall3" unique_id=1751448727 instance=ExtResource("2_ctv06")]
+transform = Transform3D(0.9999997, 0, 2.384185e-07, 0, 1, 0, -2.384185e-07, 0, 0.9999997, -0.6949444, -3.00349, 28.465187)
+
+[node name="SM_Wall_2x98" parent="Navigation/Walls/Rotated Wall3" unique_id=1413624334 instance=ExtResource("2_ctv06")]
+transform = Transform3D(0.9999997, 0, 2.384185e-07, 0, 1, 0, -2.384185e-07, 0, 0.9999997, -2.6949463, -3.00349, 28.465195)
+
+[node name="SM_Wall_2x99" parent="Navigation/Walls/Rotated Wall3" unique_id=280556914 instance=ExtResource("2_ctv06")]
+transform = Transform3D(0.9999997, 0, 2.384185e-07, 0, 1, 0, -2.384185e-07, 0, 0.9999997, -4.6949444, -3.00349, 28.465187)
+
+[node name="Rotated Wall2" type="Node3D" parent="Navigation/Walls" unique_id=506843196]
+transform = Transform3D(-0.9396926, 0, 0.34202015, 0, 1, 0, -0.34202015, 0, -0.9396926, 11.975451, -2.5338554, -20.090218)
+
+[node name="SM_Wall_2x95" parent="Navigation/Walls/Rotated Wall2" unique_id=2022705561 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-0.9999999, 0, -2.682209e-07, 0, 1, 0, 2.682209e-07, 0, -0.9999999, -28.99789, -0.9050298, 10.238045)
+
+[node name="SM_Wall_2x96" parent="Navigation/Walls/Rotated Wall2" unique_id=2146614681 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-0.9999999, 0, -2.682209e-07, 0, 1, 0, 2.682209e-07, 0, -0.9999999, -30.99789, -0.9050298, 10.238041)
+
+[node name="SM_Wall_2x98" parent="Navigation/Walls/Rotated Wall2" unique_id=1709338750 instance=ExtResource("2_ctv06")]
+transform = Transform3D(0.99999994, 0, 3.2782555e-07, 0, 1, 0, -3.2782555e-07, 0, 0.99999994, -29.014927, -3.00349, 10.238041)
+
+[node name="SM_Wall_2x99" parent="Navigation/Walls/Rotated Wall2" unique_id=207332630 instance=ExtResource("2_ctv06")]
+transform = Transform3D(0.99999994, 0, 3.2782555e-07, 0, 1, 0, -3.2782555e-07, 0, 0.99999994, -31.014927, -3.00349, 10.238041)
+
+[node name="SM_Wall_2x88" parent="Navigation/Walls/Rotated Wall2" unique_id=1540745708 instance=ExtResource("2_ctv06")]
+transform = Transform3D(0.9999999, 0, 2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, 0.9999999, -31.01133, 4.214992, 10.238037)
+
+[node name="SM_Wall_2x89" parent="Navigation/Walls/Rotated Wall2" unique_id=1964742652 instance=ExtResource("2_ctv06")]
+transform = Transform3D(0.9999999, 0, 2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, 0.9999999, -29.011326, 4.214992, 10.238041)
+
+[node name="SM_Wall_2x91" parent="Navigation/Walls/Rotated Wall2" unique_id=753561964 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-0.9999999, 0, -2.682209e-07, 0, 1, 0, 2.682209e-07, 0, -0.9999999, -30.9943, 2.1165316, 10.238037)
+
+[node name="SM_Wall_2x92" parent="Navigation/Walls/Rotated Wall2" unique_id=1403581985 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-0.9999999, 0, -2.682209e-07, 0, 1, 0, 2.682209e-07, 0, -0.9999999, -28.994297, 2.1165316, 10.238037)
+
+[node name="Rotated Wall" type="Node3D" parent="Navigation/Walls" unique_id=1662247537]
+transform = Transform3D(-0.9659258, 0, -0.25881913, 0, 1, 0, 0.25881913, 0, -0.9659258, 12.652135, -2.5505147, -10.942171)
+
+[node name="SM_Wall_2x95" parent="Navigation/Walls/Rotated Wall" unique_id=1733536079 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.0861626e-07, 0, 1, 0, 2.0861626e-07, 0, -1, -29.530489, -0.9050298, -6.5367813)
+
+[node name="SM_Wall_2x96" parent="Navigation/Walls/Rotated Wall" unique_id=790142488 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.0861626e-07, 0, 1, 0, 2.0861626e-07, 0, -1, -31.530489, -0.9050298, -6.5367804)
+
+[node name="SM_Wall_2x98" parent="Navigation/Walls/Rotated Wall" unique_id=1827123133 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 2.3841858e-07, 0, 1, 0, -2.3841858e-07, 0, 1, -29.54753, -3.00349, -6.5367765)
+
+[node name="SM_Wall_2x99" parent="Navigation/Walls/Rotated Wall" unique_id=2081222633 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 2.3841858e-07, 0, 1, 0, -2.3841858e-07, 0, 1, -31.547525, -3.00349, -6.5367804)
+
+[node name="SM_Wall_2x88" parent="Navigation/Walls/Rotated Wall" unique_id=279960711 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 5.9604645e-08, 0, 1, 0, -5.9604645e-08, 0, 1, -31.543932, 4.214992, -6.5367804)
+
+[node name="SM_Wall_2x89" parent="Navigation/Walls/Rotated Wall" unique_id=276640450 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 5.9604645e-08, 0, 1, 0, -5.9604645e-08, 0, 1, -29.543924, 4.214992, -6.5367794)
+
+[node name="SM_Wall_2x91" parent="Navigation/Walls/Rotated Wall" unique_id=619758078 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.0861626e-07, 0, 1, 0, 2.0861626e-07, 0, -1, -31.526903, 2.1165316, -6.5367785)
+
+[node name="SM_Wall_2x92" parent="Navigation/Walls/Rotated Wall" unique_id=1548880990 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.0861626e-07, 0, 1, 0, 2.0861626e-07, 0, -1, -29.526892, 2.1165316, -6.5367775)
+
+[node name="SM_Wall_2x107" parent="Navigation/Walls" unique_id=141358148 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 8.985846, 1.6898764, -20.124733)
+
+[node name="SM_Wall_2x88" parent="Navigation/Walls" unique_id=1573914281 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.984584, 1.6561567, -12)
 
 [node name="SM_Wall_2x3" parent="Navigation/Walls" unique_id=925737566 instance=ExtResource("2_ctv06")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 1)
@@ -130,7 +215,7 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -12)
 
 [node name="SM_Wall_2x25" parent="Navigation/Walls" unique_id=1862981523 instance=ExtResource("2_ctv06")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 3, -12)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 4.505164, -12)
 
 [node name="SM_Wall_2x26" parent="Navigation/Walls" unique_id=2134468925 instance=ExtResource("2_ctv06")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, -9)
@@ -151,7 +236,7 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -12)
 
 [node name="SM_Wall_2x31" parent="Navigation/Walls" unique_id=547897551 instance=ExtResource("2_ctv06")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 3, -12)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 4.505164, -12)
 
 [node name="SM_Wall_2x32" parent="Navigation/Walls" unique_id=595634164 instance=ExtResource("2_ctv06")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 0, -11)
@@ -160,7 +245,7 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 0
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -12)
 
 [node name="SM_Wall_2x34" parent="Navigation/Walls" unique_id=356345738 instance=ExtResource("2_ctv06")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 3, -12)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 4.505164, -12)
 
 [node name="SM_Wall_2x35" parent="Navigation/Walls" unique_id=1858009779 instance=ExtResource("2_ctv06")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 0, -9)
@@ -196,19 +281,19 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 4.5, -20)
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, -17)
 
 [node name="SM_Wall_2x46" parent="Navigation/Walls" unique_id=2061037665 instance=ExtResource("2_ctv06")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 3, -17)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 4.505164, -17)
 
 [node name="SM_Wall_2x47" parent="Navigation/Walls" unique_id=1894641769 instance=ExtResource("2_ctv06")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, -15)
 
 [node name="SM_Wall_2x48" parent="Navigation/Walls" unique_id=730101127 instance=ExtResource("2_ctv06")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 3, -15)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 4.505164, -15)
 
 [node name="SM_Wall_2x49" parent="Navigation/Walls" unique_id=582075893 instance=ExtResource("2_ctv06")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, -13)
 
 [node name="SM_Wall_2x50" parent="Navigation/Walls" unique_id=284201764 instance=ExtResource("2_ctv06")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 3, -13)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 4.505164, -13)
 
 [node name="SM_Wall_2x51" parent="Navigation/Walls" unique_id=1936638464 instance=ExtResource("2_ctv06")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, -1.5, -18)
@@ -220,7 +305,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 1.5, -20)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 4.5, -20)
 
 [node name="SM_Wall_2x54" parent="Navigation/Walls" unique_id=1311717417 instance=ExtResource("2_ctv06")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 1.5, -19)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 2.409267, -19)
 
 [node name="SM_Wall_2x55" parent="Navigation/Walls" unique_id=862428855 instance=ExtResource("2_ctv06")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 4.5, -19)
@@ -234,29 +319,59 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 1.5, -20)
 [node name="SM_Wall_2x58" parent="Navigation/Walls" unique_id=876840600 instance=ExtResource("2_ctv06")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 4.5, -20)
 
+[node name="SM_Wall_2x100" parent="Navigation/Walls" unique_id=811961801 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 0, -19)
+
 [node name="SM_Wall_2x59" parent="Navigation/Walls" unique_id=192271544 instance=ExtResource("2_ctv06")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 0, -17)
 
 [node name="SM_Wall_2x60" parent="Navigation/Walls" unique_id=1285989995 instance=ExtResource("2_ctv06")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 3, -17)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 4.505164, -17)
+
+[node name="SM_Wall_2x79" parent="Navigation/Walls" unique_id=1430392572 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6.0170326, 2.406704, -13.078987)
+
+[node name="SM_Wall_2x80" parent="Navigation/Walls" unique_id=1528772176 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6.0170326, 2.406704, -15.078987)
+
+[node name="SM_Wall_2x81" parent="Navigation/Walls" unique_id=1949310822 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6.0170345, 2.406704, -17.078987)
+
+[node name="SM_Wall_2x82" parent="Navigation/Walls" unique_id=188602174 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 1.0170324, 2.406704, -12.078987)
+
+[node name="SM_Wall_2x83" parent="Navigation/Walls" unique_id=376421939 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 3.0170333, 2.406704, -12.078987)
+
+[node name="SM_Wall_2x84" parent="Navigation/Walls" unique_id=1876637769 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 5.0170345, 2.406704, -12.078987)
+
+[node name="SM_Wall_2x85" parent="Navigation/Walls" unique_id=854237902 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 0.024331331, 2.406704, -13.076019)
+
+[node name="SM_Wall_2x86" parent="Navigation/Walls" unique_id=360748405 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 0.02780652, 2.406704, -15.045792)
+
+[node name="SM_Wall_2x87" parent="Navigation/Walls" unique_id=1342439894 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 0.020965815, 2.406704, -16.997921)
 
 [node name="SM_Wall_Door_2x5" parent="Navigation/Walls" unique_id=352082379 instance=ExtResource("3_cq8ee")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 0, -15)
 
 [node name="SM_Wall_2x61" parent="Navigation/Walls" unique_id=1336367086 instance=ExtResource("2_ctv06")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 3, -15)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 4.505164, -15)
 
 [node name="SM_Wall_2x62" parent="Navigation/Walls" unique_id=1082511675 instance=ExtResource("2_ctv06")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 0, -13)
 
 [node name="SM_Wall_2x63" parent="Navigation/Walls" unique_id=382568774 instance=ExtResource("2_ctv06")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 3, -13)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 4.505164, -13)
 
 [node name="SM_Wall_2x64" parent="Navigation/Walls" unique_id=978581763 instance=ExtResource("2_ctv06")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, -18)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, -20.108631)
 
 [node name="SM_Wall_2x65" parent="Navigation/Walls" unique_id=848512854 instance=ExtResource("2_ctv06")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 3, -18)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 3, -20.108631)
 
 [node name="SM_Wall_2x66" parent="Navigation/Walls" unique_id=945960163 instance=ExtResource("2_ctv06")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, -12)
@@ -265,37 +380,37 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, -12)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 3, -12)
 
 [node name="SM_Wall_2x68" parent="Navigation/Walls" unique_id=1014313437 instance=ExtResource("2_ctv06")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, -18)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 46.665222, -4.831319, -19.006996)
 
 [node name="SM_Wall_2x69" parent="Navigation/Walls" unique_id=1133759888 instance=ExtResource("2_ctv06")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 3, -18)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 46.665222, -1.831319, -19.006996)
 
 [node name="SM_Wall_2x70" parent="Navigation/Walls" unique_id=2098302791 instance=ExtResource("2_ctv06")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, -12)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 46.665222, -4.831319, -13.006997)
 
 [node name="SM_Wall_2x71" parent="Navigation/Walls" unique_id=585407596 instance=ExtResource("2_ctv06")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 3, -12)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 46.665222, -1.831319, -13.006997)
 
 [node name="SM_Wall_2x72" parent="Navigation/Walls" unique_id=1823555000 instance=ExtResource("2_ctv06")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 12, 3, -17)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 49.665222, -1.831319, -18.006996)
 
 [node name="SM_Wall_2x73" parent="Navigation/Walls" unique_id=1763116046 instance=ExtResource("2_ctv06")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, -18)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 48.665222, -4.831319, -19.006996)
 
 [node name="SM_Wall_2x74" parent="Navigation/Walls" unique_id=668517868 instance=ExtResource("2_ctv06")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 3, -18)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 48.665222, -1.831319, -19.006996)
 
 [node name="SM_Wall_2x75" parent="Navigation/Walls" unique_id=1534573312 instance=ExtResource("2_ctv06")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 12, 3, -15)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 49.665222, -1.831319, -16.006996)
 
 [node name="SM_Wall_2x76" parent="Navigation/Walls" unique_id=995548045 instance=ExtResource("2_ctv06")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 12, 3, -13)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 49.665222, -1.831319, -14.006997)
 
 [node name="SM_Wall_2x77" parent="Navigation/Walls" unique_id=231789858 instance=ExtResource("2_ctv06")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, -12)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 48.665222, -4.831319, -13.006997)
 
 [node name="SM_Wall_2x78" parent="Navigation/Walls" unique_id=1752173027 instance=ExtResource("2_ctv06")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 3, -12)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 48.665222, -1.831319, -13.006997)
 
 [node name="Lintel" type="MeshInstance3D" parent="Navigation/Walls" unique_id=1540057769]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 3, 0)
@@ -308,6 +423,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 1)
 
 [node name="SM_Floor_2x3" parent="Navigation/Floors" unique_id=1404944125 instance=ExtResource("1_h1500")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 3)
+
+[node name="SM_Floor_2x3" parent="Navigation/Floors/SM_Floor_2x3" unique_id=1900943465 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.895539, 3.4802423, -19.912197)
 
 [node name="SM_Floor_2x4" parent="Navigation/Floors" unique_id=1990612192 instance=ExtResource("1_h1500")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 5)
@@ -336,17 +454,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -11)
 [node name="SM_Floor_2x12" parent="Navigation/Floors" unique_id=479611698 instance=ExtResource("1_h1500")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -9)
 
-[node name="SM_Floor_2x13" parent="Navigation/Floors" unique_id=1328700258 instance=ExtResource("1_h1500")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -7)
-
 [node name="SM_Floor_2x14" parent="Navigation/Floors" unique_id=1828268691 instance=ExtResource("1_h1500")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -5)
 
 [node name="SM_Floor_2x15" parent="Navigation/Floors" unique_id=507490314 instance=ExtResource("1_h1500")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -3)
-
-[node name="SM_Floor_2x16" parent="Navigation/Floors" unique_id=1939761046 instance=ExtResource("1_h1500")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -1)
 
 [node name="SM_Floor_2x17" parent="Navigation/Floors" unique_id=1757042597 instance=ExtResource("1_h1500")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -11)
@@ -379,16 +491,13 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -7)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -5)
 
 [node name="SM_Floor_2x27" parent="Navigation/Floors" unique_id=1455068507 instance=ExtResource("1_h1500")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -3)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -3.19951, -3)
 
 [node name="SM_Floor_2x28" parent="Navigation/Floors" unique_id=145569628 instance=ExtResource("1_h1500")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -1)
 
 [node name="SM_Floor_2x29" parent="Navigation/Floors" unique_id=539587997 instance=ExtResource("1_h1500")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1.5, -19)
-
-[node name="SM_Floor_2x30" parent="Navigation/Floors" unique_id=383480304 instance=ExtResource("1_h1500")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -17)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 4.913247, -13.1805105)
 
 [node name="SM_Floor_2x31" parent="Navigation/Floors" unique_id=1736318500 instance=ExtResource("1_h1500")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -15)
@@ -411,9 +520,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -13)
 [node name="SM_Floor_2x37" parent="Navigation/Floors" unique_id=1146441357 instance=ExtResource("1_h1500")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 1.5, -19)
 
-[node name="SM_Floor_2x38" parent="Navigation/Floors" unique_id=1534499350 instance=ExtResource("1_h1500")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -17)
-
 [node name="SM_Floor_2x39" parent="Navigation/Floors" unique_id=1029114322 instance=ExtResource("1_h1500")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -15)
 
@@ -423,29 +529,74 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -13)
 [node name="SM_Floor_2x41" parent="Navigation/Floors" unique_id=1368809100 instance=ExtResource("1_h1500")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, -17)
 
+[node name="SM_Floor_2x50" parent="Navigation/Floors" unique_id=1574172518 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, -19)
+
 [node name="SM_Floor_2x42" parent="Navigation/Floors" unique_id=933002203 instance=ExtResource("1_h1500")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, -15)
 
 [node name="SM_Floor_2x43" parent="Navigation/Floors" unique_id=836494523 instance=ExtResource("1_h1500")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, -13)
 
-[node name="SM_Floor_2x44" parent="Navigation/Floors" unique_id=1965499011 instance=ExtResource("1_h1500")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, -17)
+[node name="FinalFloor" type="Node3D" parent="Navigation/Floors" unique_id=1011221426]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, -13)
 
-[node name="SM_Floor_2x45" parent="Navigation/Floors" unique_id=76024992 instance=ExtResource("1_h1500")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, -15)
+[node name="SM_Floor_2x64" parent="Navigation/Floors/FinalFloor" unique_id=1944422779 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.620224, -4.831, -7.017762)
 
-[node name="SM_Floor_2x46" parent="Navigation/Floors" unique_id=790677540 instance=ExtResource("1_h1500")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, -13)
+[node name="SM_Floor_2x69" parent="Navigation/Floors/FinalFloor" unique_id=2070564401 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.620216, -4.831, -7.017762)
 
-[node name="SM_Floor_2x47" parent="Navigation/Floors" unique_id=1696176097 instance=ExtResource("1_h1500")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, -17)
+[node name="SM_Floor_2x44" parent="Navigation/Floors/FinalFloor" unique_id=1965499011 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 39.665222, -4.831319, -5.006995)
 
-[node name="SM_Floor_2x48" parent="Navigation/Floors" unique_id=1497021906 instance=ExtResource("1_h1500")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, -15)
+[node name="SM_Floor_2x45" parent="Navigation/Floors/FinalFloor" unique_id=76024992 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 39.665222, -4.831319, -3.0069952)
 
-[node name="SM_Floor_2x49" parent="Navigation/Floors" unique_id=1634711238 instance=ExtResource("1_h1500")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, -13)
+[node name="SM_Floor_2x46" parent="Navigation/Floors/FinalFloor" unique_id=790677540 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 39.665222, -4.831319, -1.0069971)
+
+[node name="SM_Floor_2x47" parent="Navigation/Floors/FinalFloor" unique_id=1696176097 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 41.665222, -4.831319, -5.006995)
+
+[node name="SM_Floor_2x48" parent="Navigation/Floors/FinalFloor" unique_id=1497021906 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 41.665222, -4.831319, -3.0069952)
+
+[node name="SM_Floor_2x49" parent="Navigation/Floors/FinalFloor" unique_id=1634711238 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 41.665222, -4.831319, -1.0069971)
+
+[node name="SM_Floor_2x50" parent="Navigation/Floors/FinalFloor" unique_id=584454173 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.655075, -4.831, -4.9987593)
+
+[node name="SM_Floor_2x51" parent="Navigation/Floors/FinalFloor" unique_id=1283491764 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.655075, -4.831, -2.9987583)
+
+[node name="SM_Floor_2x52" parent="Navigation/Floors/FinalFloor" unique_id=1485123800 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.655075, -4.831, -0.9987583)
+
+[node name="SM_Floor_2x53" parent="Navigation/Floors/FinalFloor" unique_id=821335026 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.655075, -4.831, -4.9987593)
+
+[node name="SM_Floor_2x54" parent="Navigation/Floors/FinalFloor" unique_id=1126363087 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.655075, -4.831, -2.9987583)
+
+[node name="SM_Floor_2x55" parent="Navigation/Floors/FinalFloor" unique_id=936291389 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.655075, -4.831, -0.9987583)
+
+[node name="SM_Floor_2x73" parent="Navigation/Floors/FinalFloor" unique_id=193071536 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.620224, -4.831, -7.017762)
+
+[node name="SM_Floor_2x74" parent="Navigation/Floors/FinalFloor" unique_id=1675071198 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.620216, -4.831, -7.017762)
+
+[node name="SM_Floor_2x78" parent="Navigation/Floors/FinalFloor" unique_id=1819776150 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.65473, -4.831, 1.0008469)
+
+[node name="SM_Floor_2x79" parent="Navigation/Floors/FinalFloor" unique_id=861133704 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.65473, -4.831, 1.0008469)
+
+[node name="SM_Floor_2x80" parent="Navigation/Floors/FinalFloor" unique_id=968862800 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.497032, 1.4486548, -1.267849)
 
 [node name="Tube" type="Node3D" parent="Navigation" unique_id=1467269327]
 
@@ -455,17 +606,1448 @@ transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 3, 0
 [node name="SM_Hide_Tube_Right" parent="Navigation/Tube" unique_id=206078164 instance=ExtResource("5_7s0ic")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 3, 0, 6)
 
-[node name="SM_Hide_Tube_Right" parent="Navigation/Tube/SM_Hide_Tube_Right" index="0" unique_id=191302761]
+[node name="SM_Hide_Tube_Right" parent="Navigation/Tube/SM_Hide_Tube_Right" index="0" unique_id=1493558474]
 material_override = ExtResource("19_mfx3c")
 
 [node name="SM_Hide_TubeWall_6x5" parent="Navigation/Tube" unique_id=1184638060 instance=ExtResource("4_82yic")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 12, 0, -15)
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 49.665222, -4.831319, -16.006996)
 
 [node name="SM_Hide_Tube_Right2" parent="Navigation/Tube" unique_id=241249416 instance=ExtResource("5_7s0ic")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 12, 0, -15)
 
-[node name="SM_Hide_Tube_Right" parent="Navigation/Tube/SM_Hide_Tube_Right2" index="0" unique_id=191302761]
+[node name="SM_Hide_Tube_Right" parent="Navigation/Tube/SM_Hide_Tube_Right2" index="0" unique_id=1493558474]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0069962, -4.831319, -37.665234)
 material_override = ExtResource("19_mfx3c")
+
+[node name="FinalRoomExtension" type="Node3D" parent="Navigation" unique_id=1802017584]
+
+[node name="SM_Wall_2x94" parent="Navigation/FinalRoomExtension" unique_id=2065290489 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 12.998023, -3.4638648, -12)
+
+[node name="SM_Wall_2x96" parent="Navigation/FinalRoomExtension" unique_id=1136773683 instance=ExtResource("2_ctv06")]
+transform = Transform3D(2.582802e-07, 0, -1, 0, 1, 0, 1, 0, 2.582802e-07, 7.99516, -3.020864, -19.03543)
+
+[node name="SM_Wall_2x99" parent="Navigation/FinalRoomExtension" unique_id=1903270153 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-2.8212995e-07, 0, 1, 0, 1, 0, -1, 0, -2.8212995e-07, 7.99516, -5.119324, -19.018398)
+
+[node name="SM_Wall_2x88" parent="Navigation/FinalRoomExtension" unique_id=1739339243 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1.07284414e-07, 0, 1, 0, 1, 0, -1, 0, -1.07284414e-07, 7.99516, -3.0447931, -13.12057)
+
+[node name="SM_Wall_2x89" parent="Navigation/FinalRoomExtension" unique_id=273848127 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1.07284414e-07, 0, 1, 0, 1, 0, -1, 0, -1.07284414e-07, 7.995162, -3.0447931, -15.120572)
+
+[node name="SM_Wall_2x90" parent="Navigation/FinalRoomExtension" unique_id=216447017 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1.07284414e-07, 0, 1, 0, 1, 0, -1, 0, -1.07284414e-07, 7.995161, -3.0447931, -17.120571)
+
+[node name="SM_Wall_2x91" parent="Navigation/FinalRoomExtension" unique_id=1231198874 instance=ExtResource("2_ctv06")]
+transform = Transform3D(2.582802e-07, 0, -1, 0, 1, 0, 1, 0, 2.582802e-07, 7.99516, -5.1432533, -13.137603)
+
+[node name="SM_Wall_2x92" parent="Navigation/FinalRoomExtension" unique_id=223378258 instance=ExtResource("2_ctv06")]
+transform = Transform3D(2.582802e-07, 0, -1, 0, 1, 0, 1, 0, 2.582802e-07, 7.995162, -5.1432533, -15.137606)
+
+[node name="SM_Wall_2x93" parent="Navigation/FinalRoomExtension" unique_id=923691277 instance=ExtResource("2_ctv06")]
+transform = Transform3D(2.582802e-07, 0, -1, 0, 1, 0, 1, 0, 2.582802e-07, 7.995161, -5.1432533, -17.137608)
+
+[node name="SM_Wall_2x95" parent="Navigation/FinalRoomExtension" unique_id=1292616448 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 10.998023, -3.4638648, -12)
+
+[node name="SM_Wall_2x97" parent="Navigation/FinalRoomExtension" unique_id=1753051069 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 8.998023, -3.4638648, -12)
+
+[node name="SM_Wall_2x101" parent="Navigation/FinalRoomExtension" unique_id=2129799331 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 12.999287, -3.4301443, -20.124733)
+
+[node name="SM_Wall_2x102" parent="Navigation/FinalRoomExtension" unique_id=1323187226 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 10.999285, -3.4301443, -20.124733)
+
+[node name="SM_Wall_2x103" parent="Navigation/FinalRoomExtension" unique_id=318806746 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 8.999285, -3.4301443, -20.124733)
+
+[node name="SM_Wall_2x104" parent="Navigation/FinalRoomExtension" unique_id=853952231 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 3.496911e-07, 0, 1, 0, -3.496911e-07, 0, 1, 12.982254, -5.5286055, -20.124733)
+
+[node name="SM_Wall_2x105" parent="Navigation/FinalRoomExtension" unique_id=563093820 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 3.496911e-07, 0, 1, 0, -3.496911e-07, 0, 1, 10.98225, -5.5286055, -20.124733)
+
+[node name="SM_Wall_2x106" parent="Navigation/FinalRoomExtension" unique_id=2088116325 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 3.496911e-07, 0, 1, 0, -3.496911e-07, 0, 1, 8.98225, -5.5286055, -20.124733)
+
+[node name="SM_Wall_2x108" parent="Navigation/FinalRoomExtension" unique_id=1860700834 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 10.985846, 1.6898764, -20.124733)
+
+[node name="SM_Wall_2x109" parent="Navigation/FinalRoomExtension" unique_id=850122722 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 12.985847, 1.6898764, -20.124733)
+
+[node name="SM_Wall_2x110" parent="Navigation/FinalRoomExtension" unique_id=787833335 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 9.002878, -0.40858376, -20.124733)
+
+[node name="SM_Wall_2x111" parent="Navigation/FinalRoomExtension" unique_id=538715603 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 11.00288, -0.40858376, -20.124733)
+
+[node name="SM_Wall_2x112" parent="Navigation/FinalRoomExtension" unique_id=1477295092 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 13.002882, -0.40858376, -20.124733)
+
+[node name="SM_Wall_2x98" parent="Navigation/FinalRoomExtension" unique_id=1601622994 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 12.98099, -5.5623255, -12)
+
+[node name="SM_Wall_2x100" parent="Navigation/FinalRoomExtension" unique_id=1784524679 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 10.980989, -5.5623255, -12)
+
+[node name="SM_Wall_2x107" parent="Navigation/FinalRoomExtension" unique_id=1603913477 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 8.9809885, -5.5623255, -12)
+
+[node name="SM_Wall_2x113" parent="Navigation/FinalRoomExtension" unique_id=1279010339 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.984584, 1.6561567, -12)
+
+[node name="SM_Wall_2x114" parent="Navigation/FinalRoomExtension" unique_id=686683336 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.984584, 1.6561567, -12)
+
+[node name="SM_Wall_2x115" parent="Navigation/FinalRoomExtension" unique_id=286132114 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 9.0016165, -0.44230354, -12)
+
+[node name="SM_Wall_2x116" parent="Navigation/FinalRoomExtension" unique_id=61324211 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 11.001617, -0.44230354, -12)
+
+[node name="SM_Wall_2x117" parent="Navigation/FinalRoomExtension" unique_id=911652529 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 13.001618, -0.44230354, -12)
+
+[node name="SM_Floor_2x56" parent="Navigation/FinalRoomExtension" unique_id=1428942928 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.624324, -4.831, -17.996307)
+
+[node name="SM_Floor_2x57" parent="Navigation/FinalRoomExtension" unique_id=691882346 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.624324, -4.831, -15.996309)
+
+[node name="SM_Floor_2x58" parent="Navigation/FinalRoomExtension" unique_id=1591107853 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.624324, -4.831, -13.996311)
+
+[node name="SM_Floor_2x59" parent="Navigation/FinalRoomExtension" unique_id=1426852074 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.624324, -4.831, -17.996307)
+
+[node name="SM_Floor_2x60" parent="Navigation/FinalRoomExtension" unique_id=1843855475 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.624324, -4.831, -15.996309)
+
+[node name="SM_Floor_2x61" parent="Navigation/FinalRoomExtension" unique_id=857131569 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.624324, -4.831, -13.996311)
+
+[node name="SM_Floor_2x62" parent="Navigation/FinalRoomExtension" unique_id=656099104 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.589468, -4.831, -20.015308)
+
+[node name="SM_Floor_2x63" parent="Navigation/FinalRoomExtension" unique_id=886541163 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.589468, -4.831, -20.015308)
+
+[node name="SM_Floor_2x68" parent="Navigation/FinalRoomExtension" unique_id=466540333 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.579323, -4.831, -20.007072)
+
+[node name="SM_Floor_2x65" parent="Navigation/FinalRoomExtension" unique_id=1383144486 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.614179, -4.831, -17.988071)
+
+[node name="SM_Floor_2x66" parent="Navigation/FinalRoomExtension" unique_id=1850833603 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.614179, -4.831, -15.988071)
+
+[node name="SM_Floor_2x67" parent="Navigation/FinalRoomExtension" unique_id=2016990602 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.614179, -4.831, -13.988072)
+
+[node name="SM_Floor_2x70" parent="Navigation/FinalRoomExtension" unique_id=1925241775 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.589468, -4.831, -20.015308)
+
+[node name="SM_Floor_2x71" parent="Navigation/FinalRoomExtension" unique_id=873212197 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.589468, -4.831, -20.015308)
+
+[node name="SM_Floor_2x72" parent="Navigation/FinalRoomExtension" unique_id=1527805870 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.579323, -4.831, -20.007072)
+
+[node name="SM_Floor_2x75" parent="Navigation/FinalRoomExtension" unique_id=667503021 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.623982, -4.831, -11.9967)
+
+[node name="SM_Floor_2x76" parent="Navigation/FinalRoomExtension" unique_id=18253274 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.623982, -4.831, -11.9967)
+
+[node name="SM_Floor_2x77" parent="Navigation/FinalRoomExtension" unique_id=998788420 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.613837, -4.831, -11.988464)
+
+[node name="SM_Floor_2x81" parent="Navigation/FinalRoomExtension" unique_id=29405311 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.390213, -2.4214635, -18.747375)
+
+[node name="SM_Ceiling_2x44" parent="Navigation/FinalRoomExtension" unique_id=1426806750 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.986719, 4.4985275, -17.054222)
+
+[node name="SM_Ceiling_2x55" parent="Navigation/FinalRoomExtension" unique_id=491683024 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.977372, 4.500411, -17.049072)
+
+[node name="SM_Ceiling_2x56" parent="Navigation/FinalRoomExtension" unique_id=211423030 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.977372, 4.500411, -19.049072)
+
+[node name="SM_Ceiling_2x57" parent="Navigation/FinalRoomExtension" unique_id=1386142131 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.977372, 4.500411, -15.049071)
+
+[node name="SM_Ceiling_2x58" parent="Navigation/FinalRoomExtension" unique_id=1485196625 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.977372, 4.500411, -13.049071)
+
+[node name="SM_Ceiling_2x59" parent="Navigation/FinalRoomExtension" unique_id=1641718143 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.986719, 4.4985275, -19.054222)
+
+[node name="SM_Ceiling_2x45" parent="Navigation/FinalRoomExtension" unique_id=2059999440 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.986719, 4.4985275, -15.05422)
+
+[node name="SM_Ceiling_2x46" parent="Navigation/FinalRoomExtension" unique_id=678895003 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.986719, 4.4985275, -13.05422)
+
+[node name="Spikes13" parent="Navigation/FinalRoomExtension" unique_id=1812975436 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-0.9999998, 3.5527135e-15, 8.742275e-08, -8.742273e-08, -4.371137e-08, -0.99999964, 2.6865683e-16, -0.99999946, 4.3711378e-08, 12.926112, -2.2755423, -12.149362)
+
+[node name="Spikes8" parent="Navigation/FinalRoomExtension" unique_id=719339817 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371138e-08, 0, -1, 0.99999964, -4.3711378e-08, -4.3711363e-08, -4.3711378e-08, -0.99999964, 1.9106844e-15, 9.694356, -1.6970869, -12.121284)
+
+[node name="Spikes9" parent="Navigation/FinalRoomExtension" unique_id=755535751 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371138e-08, 0, -1, 0.9999999, -4.3711385e-08, -4.3711378e-08, -4.3711385e-08, -0.9999999, 1.910685e-15, 9.801129, 1.8235034, -12.141782)
+
+[node name="Spikes12" parent="Navigation/FinalRoomExtension" unique_id=1381867805 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371138e-08, 0, -1, 0.9999997, -4.371138e-08, -4.3711367e-08, -4.371138e-08, -0.9999997, 1.9106846e-15, 12.067961, 0.4674443, -12.156778)
+
+[node name="Spikes14" parent="Navigation/FinalRoomExtension" unique_id=342614936 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-0.9999998, 3.5527135e-15, 8.742275e-08, 8.742273e-08, -4.3711363e-08, 0.9999997, 7.374081e-15, 0.9999995, 4.371137e-08, 12.7828245, 2.3077383, -19.926147)
+
+[node name="Spikes10" parent="Navigation/FinalRoomExtension" unique_id=2045767969 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371138e-08, 0, -1, -0.9999997, -4.371137e-08, 4.3711363e-08, -4.371137e-08, 0.9999997, 1.9106844e-15, 9.551068, 1.7292827, -19.976173)
+
+[node name="Spikes11" parent="Navigation/FinalRoomExtension" unique_id=1350612566 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371138e-08, 0, -1, -0.99999994, -4.3711385e-08, 4.3711378e-08, -4.3711385e-08, 0.99999994, 1.910685e-15, 10.332524, -1.791308, -19.976173)
+
+[node name="Spikes15" parent="Navigation/FinalRoomExtension" unique_id=1856331505 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371138e-08, 0, -1, -0.99999976, -4.3711374e-08, 4.3711367e-08, -4.3711374e-08, 0.99999976, 1.9106846e-15, 12.793011, -0.43524897, -19.956173)
+
+[node name="Spikes21" parent="Navigation/FinalRoomExtension" unique_id=59452282 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 12.165712, -4.744569, -13.167525)
+
+[node name="Spikes22" parent="Navigation/FinalRoomExtension" unique_id=1708477540 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 11.930988, -4.744569, -15.972249)
+
+[node name="Spikes23" parent="Navigation/FinalRoomExtension" unique_id=1028387706 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 12.694139, -4.724569, -18.4127)
+
+[node name="Spikes24" parent="Navigation/FinalRoomExtension" unique_id=1198597240 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 9.450851, -4.684569, -14.562188)
+
+[node name="Spikes25" parent="Navigation/FinalRoomExtension" unique_id=563699313 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 9.201331, -4.604569, -18.176292)
+
+[node name="FinalRoomExtension2" type="Node3D" parent="Navigation/FinalRoomExtension" unique_id=1754862848]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.308838, 0, 0)
+
+[node name="SM_Wall_2x94" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=1266471537 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 12.998023, -3.4638648, -12)
+
+[node name="SM_Wall_2x95" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=1390724405 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 10.998023, -3.4638648, -12)
+
+[node name="SM_Wall_2x97" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=769530629 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 8.998023, -3.4638648, -12)
+
+[node name="SM_Wall_2x101" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=1108460117 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 12.999287, -3.4301443, -20.124733)
+
+[node name="SM_Wall_2x102" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=18340295 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 10.999285, -3.4301443, -20.124733)
+
+[node name="SM_Wall_2x103" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=949019491 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 8.999285, -3.4301443, -20.124733)
+
+[node name="SM_Wall_2x104" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=1641168223 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 3.496911e-07, 0, 1, 0, -3.496911e-07, 0, 1, 12.982254, -5.5286055, -20.124733)
+
+[node name="SM_Wall_2x105" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=658605800 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 3.496911e-07, 0, 1, 0, -3.496911e-07, 0, 1, 10.98225, -5.5286055, -20.124733)
+
+[node name="SM_Wall_2x106" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=1198342942 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 3.496911e-07, 0, 1, 0, -3.496911e-07, 0, 1, 8.98225, -5.5286055, -20.124733)
+
+[node name="SM_Wall_2x108" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=1328712328 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 10.985846, 1.6898764, -20.124733)
+
+[node name="SM_Wall_2x109" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=1257908705 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 12.985847, 1.6898764, -20.124733)
+
+[node name="SM_Wall_2x118" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=2063626535 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 3.496911e-07, 0, 1, 0, -3.496911e-07, 0, 1, 9.352074, 1.6862413, -20.12793)
+
+[node name="SM_Wall_2x118" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/SM_Wall_2x118" unique_id=1467164243 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 3.496911e-07, 0, 1, 0, -3.496911e-07, 0, 1, -0.3283968, -0.035727024, 8.148515)
+
+[node name="SM_Wall_2x110" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=1584639418 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 9.002878, -0.40858376, -20.124733)
+
+[node name="SM_Wall_2x111" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=1592430094 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 11.00288, -0.40858376, -20.124733)
+
+[node name="SM_Wall_2x112" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=1278357999 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 13.002882, -0.40858376, -20.124733)
+
+[node name="SM_Wall_2x98" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=1404201074 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 12.98099, -5.5623255, -12)
+
+[node name="SM_Wall_2x100" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=435830235 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 10.980989, -5.5623255, -12)
+
+[node name="SM_Wall_2x107" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=1264724447 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 8.9809885, -5.5623255, -12)
+
+[node name="SM_Wall_2x113" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=317842684 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.984584, 1.6561567, -12)
+
+[node name="SM_Wall_2x114" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=917790166 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.984584, 1.6561567, -12)
+
+[node name="SM_Wall_2x115" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=1106390744 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 9.0016165, -0.44230354, -12)
+
+[node name="SM_Wall_2x116" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=228542463 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 11.001617, -0.44230354, -12)
+
+[node name="SM_Wall_2x117" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=1455396437 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 13.001618, -0.44230354, -12)
+
+[node name="SM_Floor_2x56" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=300819551 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.624324, -4.831, -17.996307)
+
+[node name="SM_Floor_2x57" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=1168806867 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.624324, -4.831, -15.996309)
+
+[node name="SM_Floor_2x58" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=2057886903 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.624324, -4.831, -13.996311)
+
+[node name="SM_Floor_2x59" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=1314229590 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.624324, -4.831, -17.996307)
+
+[node name="SM_Floor_2x60" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=1570310762 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.624324, -4.831, -15.996309)
+
+[node name="SM_Floor_2x61" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=1829968635 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.624324, -4.831, -13.996311)
+
+[node name="SM_Floor_2x62" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=1163657683 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.589468, -4.831, -20.015308)
+
+[node name="SM_Floor_2x63" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=1299933368 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.589468, -4.831, -20.015308)
+
+[node name="SM_Floor_2x68" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=1470384180 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.579323, -4.831, -20.007072)
+
+[node name="SM_Floor_2x65" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=1036224305 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.614179, -4.831, -17.988071)
+
+[node name="SM_Floor_2x66" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=1628725464 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.614179, -4.831, -15.988071)
+
+[node name="SM_Floor_2x67" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=209484432 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.614179, -4.831, -13.988072)
+
+[node name="SM_Floor_2x70" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=322164968 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.589468, -4.831, -20.015308)
+
+[node name="SM_Floor_2x71" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=420560531 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.589468, -4.831, -20.015308)
+
+[node name="SM_Floor_2x72" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=1732513919 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.579323, -4.831, -20.007072)
+
+[node name="SM_Floor_2x75" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=1275115710 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.623982, -4.831, -11.9967)
+
+[node name="SM_Floor_2x76" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=1740481786 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.623982, -4.831, -11.9967)
+
+[node name="SM_Floor_2x77" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=1848222538 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.613837, -4.831, -11.988464)
+
+[node name="SM_Floor_2x81" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=1833679688 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.390213, -2.4214635, -15.4536085)
+
+[node name="SM_Ceiling_2x47" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=1450050960 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.516573, 4.4684606, -17.096134)
+
+[node name="SM_Ceiling_2x60" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=240426177 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.516573, 4.4684606, -19.096134)
+
+[node name="SM_Ceiling_2x48" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=1411375691 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.516573, 4.4684606, -15.096132)
+
+[node name="SM_Ceiling_2x49" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=183235955 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.516573, 4.4684606, -13.096132)
+
+[node name="SM_Ceiling_2x44" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=2003867028 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.986719, 4.4985275, -17.054222)
+
+[node name="SM_Ceiling_2x55" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=1096021419 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.977372, 4.500411, -17.049072)
+
+[node name="SM_Ceiling_2x56" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=954791704 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.977372, 4.500411, -19.049072)
+
+[node name="SM_Ceiling_2x57" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=561284254 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.977372, 4.500411, -15.049071)
+
+[node name="SM_Ceiling_2x58" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=1386772935 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.977372, 4.500411, -13.049071)
+
+[node name="SM_Ceiling_2x59" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=1635480650 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.986719, 4.4985275, -19.054222)
+
+[node name="SM_Ceiling_2x45" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=1612390936 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.986719, 4.4985275, -15.05422)
+
+[node name="SM_Ceiling_2x46" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=1157545877 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.986719, 4.4985275, -13.05422)
+
+[node name="Spikes13" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=156445551 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-0.9999998, 3.5527135e-15, 8.742275e-08, -8.742273e-08, -4.371137e-08, -0.99999964, 2.6865683e-16, -0.99999946, 4.3711378e-08, 12.926112, -2.2755423, -12.149362)
+
+[node name="Spikes8" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=2128693594 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371138e-08, 0, -1, 0.99999964, -4.3711378e-08, -4.3711363e-08, -4.3711378e-08, -0.99999964, 1.9106844e-15, 9.960971, -1.6970869, -12.268689)
+
+[node name="Spikes9" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=1895739827 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371138e-08, 0, -1, 0.9999999, -4.3711385e-08, -4.3711378e-08, -4.3711385e-08, -0.9999999, 1.910685e-15, 9.607474, 1.8235034, -12.136779)
+
+[node name="Spikes12" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=267547835 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371138e-08, 0, -1, 0.9999997, -4.371138e-08, -4.3711367e-08, -4.371138e-08, -0.9999997, 1.9106846e-15, 12.067961, 0.4674443, -12.156778)
+
+[node name="Spikes14" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=1718271992 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-0.9999998, 3.5527135e-15, 8.742275e-08, 8.742273e-08, -4.3711363e-08, 0.9999997, 7.374081e-15, 0.9999995, 4.371137e-08, 12.7828245, 2.3077383, -19.926147)
+
+[node name="Spikes10" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=154044514 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371138e-08, 0, -1, -0.9999997, -4.371137e-08, 4.3711363e-08, -4.371137e-08, 0.9999997, 1.9106844e-15, 9.551068, 1.7292827, -19.976173)
+
+[node name="Spikes11" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=1101890227 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371138e-08, 0, -1, -0.99999994, -4.3711385e-08, 4.3711378e-08, -4.3711385e-08, 0.99999994, 1.910685e-15, 10.332524, -1.791308, -19.976173)
+
+[node name="Spikes15" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=1048580876 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371138e-08, 0, -1, -0.99999976, -4.3711374e-08, 4.3711367e-08, -4.3711374e-08, 0.99999976, 1.9106846e-15, 12.793011, -0.43524897, -19.956173)
+
+[node name="Spikes21" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=1200305355 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 12.165712, -4.744569, -13.167525)
+
+[node name="Spikes22" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=1664204400 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 11.930988, -4.744569, -15.972249)
+
+[node name="Spikes23" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=2029805253 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 12.694139, -4.724569, -18.4127)
+
+[node name="Spikes24" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=909841771 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 9.450851, -4.684569, -14.562188)
+
+[node name="Spikes25" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=1068179902 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 9.201331, -4.604569, -18.176292)
+
+[node name="FinalRoomExtension2" type="Node3D" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25" unique_id=180275314]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -18.173912, 4.6030965, -4.0040274)
+
+[node name="SM_Wall_2x94" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1015663955 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 12.998023, -3.4638648, -12)
+
+[node name="SM_Wall_2x95" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=110482262 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 10.998023, -3.4638648, -12)
+
+[node name="SM_Wall_2x97" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=245948544 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 8.998023, -3.4638648, -12)
+
+[node name="SM_Wall_2x101" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=914026590 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 12.999287, -3.4301443, -20.124733)
+
+[node name="SM_Wall_2x102" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1852548482 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 10.999285, -3.4301443, -20.124733)
+
+[node name="SM_Wall_2x103" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=671174527 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 8.999285, -3.4301443, -20.124733)
+
+[node name="SM_Wall_2x104" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1038244368 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 3.496911e-07, 0, 1, 0, -3.496911e-07, 0, 1, 12.982254, -5.5286055, -20.124733)
+
+[node name="SM_Wall_2x105" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=156410602 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 3.496911e-07, 0, 1, 0, -3.496911e-07, 0, 1, 10.98225, -5.5286055, -20.124733)
+
+[node name="SM_Wall_2x106" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1873317251 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 3.496911e-07, 0, 1, 0, -3.496911e-07, 0, 1, 8.98225, -5.5286055, -20.124733)
+
+[node name="SM_Wall_2x108" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=149275214 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 10.985846, 1.6898764, -20.124733)
+
+[node name="SM_Wall_2x109" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=2078276250 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 12.985847, 1.6898764, -20.124733)
+
+[node name="SM_Wall_2x118" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=2141065270 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 3.496911e-07, 0, 1, 0, -3.496911e-07, 0, 1, 9.352074, 1.6862413, -20.12793)
+
+[node name="SM_Wall_2x118" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2/SM_Wall_2x118" unique_id=1459092810 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 3.496911e-07, 0, 1, 0, -3.496911e-07, 0, 1, -0.3283968, -0.035727024, 8.148515)
+
+[node name="SM_Wall_2x110" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1277226829 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 9.002878, -0.40858376, -20.124733)
+
+[node name="SM_Wall_2x111" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=163784609 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 11.00288, -0.40858376, -20.124733)
+
+[node name="SM_Wall_2x112" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=672645876 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 13.002882, -0.40858376, -20.124733)
+
+[node name="SM_Wall_2x98" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1496186424 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 12.98099, -5.5623255, -12)
+
+[node name="SM_Wall_2x100" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=2096911592 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 10.980989, -5.5623255, -12)
+
+[node name="SM_Wall_2x107" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=337044576 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 8.9809885, -5.5623255, -12)
+
+[node name="SM_Wall_2x113" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1566249713 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.984584, 1.6561567, -12)
+
+[node name="SM_Wall_2x114" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1429674755 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.984584, 1.6561567, -12)
+
+[node name="SM_Wall_2x115" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=990635078 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 9.0016165, -0.44230354, -12)
+
+[node name="SM_Wall_2x116" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1663794613 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 11.001617, -0.44230354, -12)
+
+[node name="SM_Wall_2x117" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=2009333314 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 13.001618, -0.44230354, -12)
+
+[node name="SM_Floor_2x56" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1400978704 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.624324, -4.831, -17.996307)
+
+[node name="SM_Floor_2x57" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=938280690 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.624324, -4.831, -15.996309)
+
+[node name="SM_Floor_2x58" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=149048250 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.624324, -4.831, -13.996311)
+
+[node name="SM_Floor_2x59" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=2085975216 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.624324, -4.831, -17.996307)
+
+[node name="SM_Floor_2x60" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=601145299 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.624324, -4.831, -15.996309)
+
+[node name="SM_Floor_2x61" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1864370840 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.624324, -4.831, -13.996311)
+
+[node name="SM_Floor_2x62" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=489270993 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.589468, -4.831, -20.015308)
+
+[node name="SM_Floor_2x63" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=776045295 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.589468, -4.831, -20.015308)
+
+[node name="SM_Floor_2x68" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1837735098 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.579323, -4.831, -20.007072)
+
+[node name="SM_Floor_2x65" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1656008443 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.614179, -4.831, -17.988071)
+
+[node name="SM_Floor_2x66" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=125209983 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.614179, -4.831, -15.988071)
+
+[node name="SM_Floor_2x67" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=415572527 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.614179, -4.831, -13.988072)
+
+[node name="SM_Floor_2x70" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1146100230 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.589468, -4.831, -20.015308)
+
+[node name="SM_Floor_2x71" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=300873833 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.589468, -4.831, -20.015308)
+
+[node name="SM_Floor_2x72" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1150986908 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.579323, -4.831, -20.007072)
+
+[node name="SM_Floor_2x75" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=2112847131 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.623982, -4.831, -11.9967)
+
+[node name="SM_Floor_2x76" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=151597897 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.623982, -4.831, -11.9967)
+
+[node name="SM_Floor_2x77" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1293052639 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.613837, -4.831, -11.988464)
+
+[node name="SM_Floor_2x81" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1313109083 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.390213, -2.4214635, -15.001968)
+
+[node name="SM_Ceiling_2x47" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=59966435 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.516573, 4.4684606, -17.096134)
+
+[node name="SM_Ceiling_2x60" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=861877680 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.516573, 4.4684606, -19.096134)
+
+[node name="SM_Ceiling_2x48" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1287631005 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.516573, 4.4684606, -15.096132)
+
+[node name="SM_Ceiling_2x49" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1446784217 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.516573, 4.4684606, -13.096132)
+
+[node name="SM_Ceiling_2x44" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=545260323 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.986719, 4.4985275, -17.054222)
+
+[node name="SM_Ceiling_2x55" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=493555630 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.977372, 4.500411, -17.049072)
+
+[node name="SM_Ceiling_2x56" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1263783467 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.977372, 4.500411, -19.049072)
+
+[node name="SM_Ceiling_2x57" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=225313752 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.977372, 4.500411, -15.049071)
+
+[node name="SM_Ceiling_2x58" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1207158068 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.977372, 4.500411, -13.049071)
+
+[node name="SM_Ceiling_2x59" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1832529312 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.986719, 4.4985275, -19.054222)
+
+[node name="SM_Ceiling_2x45" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=419495331 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.986719, 4.4985275, -15.05422)
+
+[node name="SM_Ceiling_2x46" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=692791026 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.986719, 4.4985275, -13.05422)
+
+[node name="Spikes13" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1720549641 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-0.9999998, 3.5527135e-15, 8.742275e-08, -8.742273e-08, -4.371137e-08, -0.99999964, 2.6865683e-16, -0.99999946, 4.3711378e-08, 12.926112, -2.2755423, -12.149362)
+
+[node name="Spikes8" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=835103576 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371138e-08, 0, -1, 0.99999964, -4.3711378e-08, -4.3711363e-08, -4.3711378e-08, -0.99999964, 1.9106844e-15, 9.960971, -1.6970869, -12.268689)
+
+[node name="Spikes9" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=2026166642 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371138e-08, 0, -1, 0.9999999, -4.3711385e-08, -4.3711378e-08, -4.3711385e-08, -0.9999999, 1.910685e-15, 9.607474, 1.8235034, -12.136779)
+
+[node name="Spikes12" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1939162202 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371138e-08, 0, -1, 0.9999997, -4.371138e-08, -4.3711367e-08, -4.371138e-08, -0.9999997, 1.9106846e-15, 12.067961, 0.4674443, -12.156778)
+
+[node name="Spikes14" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=420608411 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-0.9999998, 3.5527135e-15, 8.742275e-08, 8.742273e-08, -4.3711363e-08, 0.9999997, 7.374081e-15, 0.9999995, 4.371137e-08, 12.7828245, 2.3077383, -19.926147)
+
+[node name="Spikes10" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1403444289 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371138e-08, 0, -1, -0.9999997, -4.371137e-08, 4.3711363e-08, -4.371137e-08, 0.9999997, 1.9106844e-15, 9.551068, 1.7292827, -19.976173)
+
+[node name="Spikes11" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=688719506 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371138e-08, 0, -1, -0.99999994, -4.3711385e-08, 4.3711378e-08, -4.3711385e-08, 0.99999994, 1.910685e-15, 10.332524, -1.791308, -19.976173)
+
+[node name="Spikes15" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=810195470 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371138e-08, 0, -1, -0.99999976, -4.3711374e-08, 4.3711367e-08, -4.3711374e-08, 0.99999976, 1.9106846e-15, 12.793011, -0.43524897, -19.956173)
+
+[node name="Spikes21" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=569220597 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 12.165712, -4.744569, -13.167525)
+
+[node name="Spikes22" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1623347993 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 11.930988, -4.744569, -15.972249)
+
+[node name="Spikes23" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1335299064 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 12.694139, -4.724569, -18.4127)
+
+[node name="Spikes24" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=882919631 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 9.450851, -4.684569, -14.562188)
+
+[node name="Spikes25" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=612129520 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 9.201331, -4.604569, -18.176292)
+
+[node name="FinalRoomExtension2" type="Node3D" parent="Navigation/FinalRoomExtension/FinalRoomExtension2" unique_id=835421475]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.758545, 0, 0)
+
+[node name="SM_Wall_2x94" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=2080957996 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 12.998023, -3.4638648, -12)
+
+[node name="SM_Wall_2x95" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=241805177 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 10.998023, -3.4638648, -12)
+
+[node name="SM_Wall_2x97" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=984741150 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 8.998023, -3.4638648, -12)
+
+[node name="SM_Wall_2x101" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=2091963248 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 12.999287, -3.4301443, -20.124733)
+
+[node name="SM_Wall_2x102" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=609063797 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 10.999285, -3.4301443, -20.124733)
+
+[node name="SM_Wall_2x103" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=2123419221 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 8.999285, -3.4301443, -20.124733)
+
+[node name="SM_Wall_2x104" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=2098394171 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 3.496911e-07, 0, 1, 0, -3.496911e-07, 0, 1, 12.982254, -5.5286055, -20.124733)
+
+[node name="SM_Wall_2x105" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=1575565842 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 3.496911e-07, 0, 1, 0, -3.496911e-07, 0, 1, 10.98225, -5.5286055, -20.124733)
+
+[node name="SM_Wall_2x106" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=1973460061 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 3.496911e-07, 0, 1, 0, -3.496911e-07, 0, 1, 8.98225, -5.5286055, -20.124733)
+
+[node name="SM_Wall_2x108" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=1438878332 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 10.985846, 1.6898764, -20.124733)
+
+[node name="SM_Wall_2x109" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=126132724 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 12.985847, 1.6898764, -20.124733)
+
+[node name="SM_Wall_2x118" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=305778127 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 3.496911e-07, 0, 1, 0, -3.496911e-07, 0, 1, 9.352074, 1.6862413, -20.12793)
+
+[node name="SM_Wall_2x118" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/SM_Wall_2x118" unique_id=197485187 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 3.496911e-07, 0, 1, 0, -3.496911e-07, 0, 1, -0.3283968, -0.035727024, 8.148515)
+
+[node name="SM_Wall_2x110" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=1874820190 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 9.002878, -0.40858376, -20.124733)
+
+[node name="SM_Wall_2x111" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=321835046 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 11.00288, -0.40858376, -20.124733)
+
+[node name="SM_Wall_2x112" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=357953831 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 13.002882, -0.40858376, -20.124733)
+
+[node name="SM_Wall_2x98" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=2064619701 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 12.98099, -5.5623255, -12)
+
+[node name="SM_Wall_2x100" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=1466543290 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 10.980989, -5.5623255, -12)
+
+[node name="SM_Wall_2x107" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=1387264690 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 8.9809885, -5.5623255, -12)
+
+[node name="SM_Wall_2x113" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=1060787785 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.984584, 1.6561567, -12)
+
+[node name="SM_Wall_2x114" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=632596889 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.984584, 1.6561567, -12)
+
+[node name="SM_Wall_2x115" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=1166889212 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 9.0016165, -0.44230354, -12)
+
+[node name="SM_Wall_2x116" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=455066972 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 11.001617, -0.44230354, -12)
+
+[node name="SM_Wall_2x117" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=1364379621 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 13.001618, -0.44230354, -12)
+
+[node name="SM_Floor_2x56" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=95271016 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.624324, -4.831, -17.996307)
+
+[node name="SM_Floor_2x57" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=1712957895 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.624324, -4.831, -15.996309)
+
+[node name="SM_Floor_2x58" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=46857407 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.624324, -4.831, -13.996311)
+
+[node name="SM_Floor_2x59" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=1064530952 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.624324, -4.831, -17.996307)
+
+[node name="SM_Floor_2x60" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=1449828896 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.624324, -4.831, -15.996309)
+
+[node name="SM_Floor_2x61" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=1804373174 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.624324, -4.831, -13.996311)
+
+[node name="SM_Floor_2x62" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=2090538261 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.589468, -4.831, -20.015308)
+
+[node name="SM_Floor_2x63" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=1921728397 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.589468, -4.831, -20.015308)
+
+[node name="SM_Floor_2x68" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=22312285 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.579323, -4.831, -20.007072)
+
+[node name="SM_Floor_2x65" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=103826858 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.614179, -4.831, -17.988071)
+
+[node name="SM_Floor_2x66" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=578578694 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.614179, -4.831, -15.988071)
+
+[node name="SM_Floor_2x67" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=774219559 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.614179, -4.831, -13.988072)
+
+[node name="SM_Floor_2x70" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=1579750321 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.589468, -4.831, -20.015308)
+
+[node name="SM_Floor_2x71" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=1660509176 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.589468, -4.831, -20.015308)
+
+[node name="SM_Floor_2x72" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=1454271724 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.579323, -4.831, -20.007072)
+
+[node name="SM_Floor_2x75" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=1824259392 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.623982, -4.831, -11.9967)
+
+[node name="SM_Floor_2x76" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=821083179 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.623982, -4.831, -11.9967)
+
+[node name="SM_Floor_2x77" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=353126760 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.613837, -4.831, -11.988464)
+
+[node name="SM_Floor_2x81" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=1601398557 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.390213, -0.9645654, -16.938251)
+
+[node name="SM_Ceiling_2x47" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=1676411639 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.516573, 4.4684606, -17.096134)
+
+[node name="SM_Ceiling_2x60" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=754471597 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.516573, 4.4684606, -19.096134)
+
+[node name="SM_Ceiling_2x48" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=255156078 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.516573, 4.4684606, -15.096132)
+
+[node name="SM_Ceiling_2x49" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=322996470 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.516573, 4.4684606, -13.096132)
+
+[node name="SM_Ceiling_2x44" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=1193389510 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.986719, 4.4985275, -17.054222)
+
+[node name="SM_Ceiling_2x55" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=1295823416 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.977372, 4.500411, -17.049072)
+
+[node name="SM_Ceiling_2x56" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=690338088 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.977372, 4.500411, -19.049072)
+
+[node name="SM_Ceiling_2x57" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=1638211133 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.977372, 4.500411, -15.049071)
+
+[node name="SM_Ceiling_2x58" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=117427738 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.977372, 4.500411, -13.049071)
+
+[node name="SM_Ceiling_2x59" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=1023778147 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.986719, 4.4985275, -19.054222)
+
+[node name="SM_Ceiling_2x45" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=374950013 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.986719, 4.4985275, -15.05422)
+
+[node name="SM_Ceiling_2x46" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=607514818 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.986719, 4.4985275, -13.05422)
+
+[node name="Spikes9" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=1526036845 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371138e-08, 0, -1, 0.9999999, -4.3711385e-08, -4.3711378e-08, -4.3711385e-08, -0.9999999, 1.910685e-15, 9.607474, 1.8235034, -12.136779)
+
+[node name="Spikes12" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=506330273 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371138e-08, 0, -1, 0.9999997, -4.371138e-08, -4.3711367e-08, -4.371138e-08, -0.9999997, 1.9106846e-15, 12.067961, 0.4674443, -12.156778)
+
+[node name="Spikes14" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=368428904 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-0.9999998, 3.5527135e-15, 8.742275e-08, 8.742273e-08, -4.3711363e-08, 0.9999997, 7.374081e-15, 0.9999995, 4.371137e-08, 12.7828245, 2.3077383, -19.926147)
+
+[node name="Spikes10" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=2026191580 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371138e-08, 0, -1, -0.9999997, -4.371137e-08, 4.3711363e-08, -4.371137e-08, 0.9999997, 1.9106844e-15, 9.551068, 1.7292827, -19.976173)
+
+[node name="Spikes11" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=1509311748 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371138e-08, 0, -1, -0.99999994, -4.3711385e-08, 4.3711378e-08, -4.3711385e-08, 0.99999994, 1.910685e-15, 10.332524, -1.791308, -19.976173)
+
+[node name="Spikes15" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=1274660422 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371138e-08, 0, -1, -0.99999976, -4.3711374e-08, 4.3711367e-08, -4.3711374e-08, 0.99999976, 1.9106846e-15, 12.793011, -0.43524897, -19.956173)
+
+[node name="Spikes21" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=928605239 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 12.165712, -4.744569, -13.167525)
+
+[node name="Spikes22" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=2062622229 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 11.930988, -4.744569, -15.972249)
+
+[node name="Spikes23" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=1067861129 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 12.694139, -4.724569, -18.4127)
+
+[node name="Spikes24" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=1576769501 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 9.450851, -4.684569, -14.562188)
+
+[node name="Spikes25" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=933562552 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 9.201331, -4.604569, -18.176292)
+
+[node name="FinalRoomExtension2" type="Node3D" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25" unique_id=1488620845]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -18.173912, 4.6030965, -4.0040274)
+
+[node name="SM_Wall_2x94" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=960283179 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 12.998023, -3.4638648, -12)
+
+[node name="SM_Wall_2x95" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1375723584 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 10.998023, -3.4638648, -12)
+
+[node name="SM_Wall_2x97" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=360869625 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 8.998023, -3.4638648, -12)
+
+[node name="SM_Wall_2x101" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1088498782 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 12.999287, -3.4301443, -20.124733)
+
+[node name="SM_Wall_2x102" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1440868531 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 10.999285, -3.4301443, -20.124733)
+
+[node name="SM_Wall_2x103" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=863261708 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 8.999285, -3.4301443, -20.124733)
+
+[node name="SM_Wall_2x104" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1457180911 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 3.496911e-07, 0, 1, 0, -3.496911e-07, 0, 1, 12.982254, -5.5286055, -20.124733)
+
+[node name="SM_Wall_2x105" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=754343405 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 3.496911e-07, 0, 1, 0, -3.496911e-07, 0, 1, 10.98225, -5.5286055, -20.124733)
+
+[node name="SM_Wall_2x106" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1297626845 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 3.496911e-07, 0, 1, 0, -3.496911e-07, 0, 1, 8.98225, -5.5286055, -20.124733)
+
+[node name="SM_Wall_2x108" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=494858500 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 10.985846, 1.6898764, -20.124733)
+
+[node name="SM_Wall_2x109" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1502302493 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 12.985847, 1.6898764, -20.124733)
+
+[node name="SM_Wall_2x118" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=854112911 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 3.496911e-07, 0, 1, 0, -3.496911e-07, 0, 1, 9.352074, 1.6862413, -20.12793)
+
+[node name="SM_Wall_2x118" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2/SM_Wall_2x118" unique_id=627309791 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 3.496911e-07, 0, 1, 0, -3.496911e-07, 0, 1, -0.3283968, -0.035727024, 8.148515)
+
+[node name="SM_Wall_2x110" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=195388199 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 9.002878, -0.40858376, -20.124733)
+
+[node name="SM_Wall_2x111" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1253734354 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 11.00288, -0.40858376, -20.124733)
+
+[node name="SM_Wall_2x112" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1281133866 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 13.002882, -0.40858376, -20.124733)
+
+[node name="SM_Wall_2x98" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1926423260 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 12.98099, -5.5623255, -12)
+
+[node name="SM_Wall_2x100" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1561259340 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 10.980989, -5.5623255, -12)
+
+[node name="SM_Wall_2x107" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=451496738 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 8.9809885, -5.5623255, -12)
+
+[node name="SM_Wall_2x113" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=72376841 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.984584, 1.6561567, -12)
+
+[node name="SM_Wall_2x114" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1296502269 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.984584, 1.6561567, -12)
+
+[node name="SM_Wall_2x115" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1194688942 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 9.0016165, -0.44230354, -12)
+
+[node name="SM_Wall_2x116" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=528438368 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 11.001617, -0.44230354, -12)
+
+[node name="SM_Wall_2x117" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=198699213 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 13.001618, -0.44230354, -12)
+
+[node name="SM_Floor_2x56" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1489481278 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.624324, -4.831, -17.996307)
+
+[node name="SM_Floor_2x57" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=537945 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.624324, -4.831, -15.996309)
+
+[node name="SM_Floor_2x58" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1592095640 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.624324, -4.831, -13.996311)
+
+[node name="SM_Floor_2x59" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=962684660 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.624324, -4.831, -17.996307)
+
+[node name="SM_Floor_2x60" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=685173470 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.624324, -4.831, -15.996309)
+
+[node name="SM_Floor_2x61" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=469979483 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.624324, -4.831, -13.996311)
+
+[node name="SM_Floor_2x62" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=105546465 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.589468, -4.831, -20.015308)
+
+[node name="SM_Floor_2x63" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1601574117 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.589468, -4.831, -20.015308)
+
+[node name="SM_Floor_2x68" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1864405321 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.579323, -4.831, -20.007072)
+
+[node name="SM_Floor_2x65" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=392174602 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.614179, -4.831, -17.988071)
+
+[node name="SM_Floor_2x66" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=872780759 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.614179, -4.831, -15.988071)
+
+[node name="SM_Floor_2x67" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1982903683 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.614179, -4.831, -13.988072)
+
+[node name="SM_Floor_2x70" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1039934111 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.589468, -4.831, -20.015308)
+
+[node name="SM_Floor_2x71" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1501866830 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.589468, -4.831, -20.015308)
+
+[node name="SM_Floor_2x72" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1619258664 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.579323, -4.831, -20.007072)
+
+[node name="SM_Floor_2x75" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1520102747 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.623982, -4.831, -11.9967)
+
+[node name="SM_Floor_2x76" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=83695746 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.623982, -4.831, -11.9967)
+
+[node name="SM_Floor_2x77" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=68737632 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.613837, -4.831, -11.988464)
+
+[node name="SM_Floor_2x81" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1661586441 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.040335, -3.6184042, -14.705257)
+
+[node name="SM_Ceiling_2x47" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1737366963 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.516573, 4.4684606, -17.096134)
+
+[node name="SM_Ceiling_2x60" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1299218318 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.516573, 4.4684606, -19.096134)
+
+[node name="SM_Ceiling_2x48" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=433133154 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.516573, 4.4684606, -15.096132)
+
+[node name="SM_Ceiling_2x49" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1987246152 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.516573, 4.4684606, -13.096132)
+
+[node name="SM_Ceiling_2x44" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=355366193 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.986719, 4.4985275, -17.054222)
+
+[node name="SM_Ceiling_2x55" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1869071916 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.977372, 4.500411, -17.049072)
+
+[node name="SM_Ceiling_2x56" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1116578479 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.977372, 4.500411, -19.049072)
+
+[node name="SM_Ceiling_2x57" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=995107087 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.977372, 4.500411, -15.049071)
+
+[node name="SM_Ceiling_2x58" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1579075668 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.977372, 4.500411, -13.049071)
+
+[node name="SM_Ceiling_2x59" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=2052149896 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.986719, 4.4985275, -19.054222)
+
+[node name="SM_Ceiling_2x45" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=173670531 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.986719, 4.4985275, -15.05422)
+
+[node name="SM_Ceiling_2x46" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1059471795 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.986719, 4.4985275, -13.05422)
+
+[node name="Spikes8" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=840357302 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371138e-08, 0, -1, 0.99999964, -4.3711378e-08, -4.3711363e-08, -4.3711378e-08, -0.99999964, 1.9106844e-15, 9.960971, -1.6970869, -12.268689)
+
+[node name="Spikes9" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1934315907 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371138e-08, 0, -1, 0.9999999, -4.3711385e-08, -4.3711378e-08, -4.3711385e-08, -0.9999999, 1.910685e-15, 9.607474, 1.8235034, -12.136779)
+
+[node name="Spikes12" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=8688351 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371138e-08, 0, -1, 0.9999997, -4.371138e-08, -4.3711367e-08, -4.371138e-08, -0.9999997, 1.9106846e-15, 14.353617, 3.739904, -12.156778)
+
+[node name="Spikes10" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1827806646 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371138e-08, 0, -1, -0.9999997, -4.371137e-08, 4.3711363e-08, -4.371137e-08, 0.9999997, 1.9106844e-15, 9.551068, 1.7292827, -19.976173)
+
+[node name="Spikes11" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=936004780 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371138e-08, 0, -1, -0.99999994, -4.3711385e-08, 4.3711378e-08, -4.3711385e-08, 0.99999994, 1.910685e-15, 10.332524, -1.791308, -19.976173)
+
+[node name="Spikes21" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1947381268 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 12.165712, -4.744569, -13.167525)
+
+[node name="Spikes22" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1200252681 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 11.930988, -4.744569, -15.972249)
+
+[node name="Spikes23" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=1888085832 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 12.694139, -4.724569, -18.4127)
+
+[node name="Spikes24" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/Spikes25/FinalRoomExtension2" unique_id=2041902956 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 9.450851, -4.684569, -14.562188)
+
+[node name="FinalRoomExtension2" type="Node3D" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2" unique_id=1505367262]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.8079987, 0, 0)
+
+[node name="SM_Wall_2x94" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1446104241 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 12.998023, -3.4638648, -12)
+
+[node name="SM_Wall_2x95" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1724834930 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 10.998023, -3.4638648, -12)
+
+[node name="SM_Wall_2x97" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=245069516 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 8.998023, -3.4638648, -12)
+
+[node name="SM_Wall_2x101" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=988320213 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 12.999287, -3.4301443, -20.124733)
+
+[node name="SM_Wall_2x102" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=715466449 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 10.999285, -3.4301443, -20.124733)
+
+[node name="SM_Wall_2x103" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=295028506 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 8.999285, -3.4301443, -20.124733)
+
+[node name="SM_Wall_2x104" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=786250929 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 3.496911e-07, 0, 1, 0, -3.496911e-07, 0, 1, 12.982254, -5.5286055, -20.124733)
+
+[node name="SM_Wall_2x105" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=2143622139 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 3.496911e-07, 0, 1, 0, -3.496911e-07, 0, 1, 10.98225, -5.5286055, -20.124733)
+
+[node name="SM_Wall_2x106" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1419190325 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 3.496911e-07, 0, 1, 0, -3.496911e-07, 0, 1, 8.98225, -5.5286055, -20.124733)
+
+[node name="SM_Wall_2x108" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1596011341 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 10.985846, 1.6898764, -20.124733)
+
+[node name="SM_Wall_2x109" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1593238882 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 12.985847, 1.6898764, -20.124733)
+
+[node name="SM_Wall_2x118" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1670014441 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 3.496911e-07, 0, 1, 0, -3.496911e-07, 0, 1, 9.352074, 1.6862413, -20.12793)
+
+[node name="SM_Wall_2x118" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/SM_Wall_2x118" unique_id=1526913553 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 3.496911e-07, 0, 1, 0, -3.496911e-07, 0, 1, -0.3283968, -0.035727024, 8.148515)
+
+[node name="SM_Wall_2x110" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=632346676 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 9.002878, -0.40858376, -20.124733)
+
+[node name="SM_Wall_2x111" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1228075459 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 11.00288, -0.40858376, -20.124733)
+
+[node name="SM_Wall_2x112" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1498133800 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 13.002882, -0.40858376, -20.124733)
+
+[node name="SM_Wall_2x98" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1933377046 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 12.98099, -5.5623255, -12)
+
+[node name="SM_Wall_2x100" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1285157701 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 10.980989, -5.5623255, -12)
+
+[node name="SM_Wall_2x107" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1328801767 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 8.9809885, -5.5623255, -12)
+
+[node name="SM_Wall_2x113" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=525738626 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.984584, 1.6561567, -12)
+
+[node name="SM_Wall_2x114" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=314427085 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.984584, 1.6561567, -12)
+
+[node name="SM_Wall_2x115" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=256650868 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 9.0016165, -0.44230354, -12)
+
+[node name="SM_Wall_2x116" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=23375864 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 11.001617, -0.44230354, -12)
+
+[node name="SM_Wall_2x117" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1949147090 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 13.001618, -0.44230354, -12)
+
+[node name="SM_Floor_2x56" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1563282564 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.624324, -4.831, -17.996307)
+
+[node name="SM_Floor_2x57" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1920151814 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.624324, -4.831, -15.996309)
+
+[node name="SM_Floor_2x58" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=997540036 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.624324, -4.831, -13.996311)
+
+[node name="SM_Floor_2x59" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=241771405 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.624324, -4.831, -17.996307)
+
+[node name="SM_Floor_2x60" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=137829479 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.624324, -4.831, -15.996309)
+
+[node name="SM_Floor_2x61" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=806741820 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.624324, -4.831, -13.996311)
+
+[node name="SM_Floor_2x62" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=859391635 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.589468, -4.831, -20.015308)
+
+[node name="SM_Floor_2x63" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1958513493 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.589468, -4.831, -20.015308)
+
+[node name="SM_Floor_2x68" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=445805351 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.579323, -4.831, -20.007072)
+
+[node name="SM_Floor_2x65" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=118519336 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.614179, -4.831, -17.988071)
+
+[node name="SM_Floor_2x66" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=135435230 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.614179, -4.831, -15.988071)
+
+[node name="SM_Floor_2x67" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1309988989 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.614179, -4.831, -13.988072)
+
+[node name="SM_Floor_2x70" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=650988474 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.589468, -4.831, -20.015308)
+
+[node name="SM_Floor_2x71" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=2074663557 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.589468, -4.831, -20.015308)
+
+[node name="SM_Floor_2x72" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1730627602 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.579323, -4.831, -20.007072)
+
+[node name="SM_Floor_2x75" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1468103182 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.623982, -4.831, -11.9967)
+
+[node name="SM_Floor_2x76" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=418942896 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.623982, -4.831, -11.9967)
+
+[node name="SM_Floor_2x77" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=398800902 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.613837, -4.831, -11.988464)
+
+[node name="SM_Floor_2x81" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=2070795205 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.25885, -2.4214635, -16.867847)
+
+[node name="SM_Ceiling_2x47" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=117608728 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.516573, 4.4684606, -17.096134)
+
+[node name="SM_Ceiling_2x60" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=827185899 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.516573, 4.4684606, -19.096134)
+
+[node name="SM_Ceiling_2x48" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=740187238 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.516573, 4.4684606, -15.096132)
+
+[node name="SM_Ceiling_2x49" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1433738700 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.516573, 4.4684606, -13.096132)
+
+[node name="SM_Ceiling_2x44" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=62844443 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.986719, 4.4985275, -17.054222)
+
+[node name="SM_Ceiling_2x55" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=744226865 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.977372, 4.500411, -17.049072)
+
+[node name="SM_Ceiling_2x56" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=2037243222 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.977372, 4.500411, -19.049072)
+
+[node name="SM_Ceiling_2x57" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1616764835 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.977372, 4.500411, -15.049071)
+
+[node name="SM_Ceiling_2x58" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1180222128 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.977372, 4.500411, -13.049071)
+
+[node name="SM_Ceiling_2x59" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=549177123 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.986719, 4.4985275, -19.054222)
+
+[node name="SM_Ceiling_2x45" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1346899107 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.986719, 4.4985275, -15.05422)
+
+[node name="SM_Ceiling_2x46" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1974355256 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.986719, 4.4985275, -13.05422)
+
+[node name="Spikes13" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=344152271 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-0.9999998, 3.5527135e-15, 8.742275e-08, -8.742273e-08, -4.371137e-08, -0.99999964, 2.6865683e-16, -0.99999946, 4.3711378e-08, 3.9520054, -2.2755423, -12.149362)
+
+[node name="Spikes8" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=715301800 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371138e-08, 0, -1, 0.99999964, -4.3711378e-08, -4.3711363e-08, -4.3711378e-08, -0.99999964, 1.9106844e-15, 9.960971, -1.6970869, -12.268689)
+
+[node name="Spikes9" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=890258451 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371138e-08, 0, -1, 0.9999999, -4.3711385e-08, -4.3711378e-08, -4.3711385e-08, -0.9999999, 1.910685e-15, 9.607474, 1.8235034, -12.136779)
+
+[node name="Spikes12" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=658993456 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371138e-08, 0, -1, 0.9999997, -4.371138e-08, -4.3711367e-08, -4.371138e-08, -0.9999997, 1.9106846e-15, 12.067961, 0.4674443, -12.156778)
+
+[node name="Spikes14" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=7487151 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-0.9999998, 3.5527135e-15, 8.742275e-08, 8.742273e-08, -4.3711363e-08, 0.9999997, 7.374081e-15, 0.9999995, 4.371137e-08, 12.7828245, 2.3077383, -19.926147)
+
+[node name="Spikes10" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=875366370 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371138e-08, 0, -1, -0.9999997, -4.371137e-08, 4.3711363e-08, -4.371137e-08, 0.9999997, 1.9106844e-15, 9.551068, 1.7292827, -19.976173)
+
+[node name="Spikes11" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=233406113 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371138e-08, 0, -1, -0.99999994, -4.3711385e-08, 4.3711378e-08, -4.3711385e-08, 0.99999994, 1.910685e-15, 10.332524, -1.791308, -19.976173)
+
+[node name="Spikes15" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=301627442 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371138e-08, 0, -1, -0.99999976, -4.3711374e-08, 4.3711367e-08, -4.3711374e-08, 0.99999976, 1.9106846e-15, 12.793011, -0.43524897, -19.956173)
+
+[node name="Spikes21" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1736814829 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 12.165712, -4.744569, -13.167525)
+
+[node name="Spikes22" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=921656144 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 11.930988, -4.744569, -15.972249)
+
+[node name="Spikes23" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1635612151 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 12.694139, -4.724569, -18.4127)
+
+[node name="FinalRoomExtension2" type="Node3D" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=826746252]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.197302, -0.0014725924, -0.0023813248)
+
+[node name="SM_Wall_2x94" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1933735851 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 12.998023, -3.4638648, -12)
+
+[node name="SM_Wall_2x95" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1499646275 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 10.998023, -3.4638648, -12)
+
+[node name="SM_Wall_2x97" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=301357810 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 8.998023, -3.4638648, -12)
+
+[node name="SM_Wall_2x101" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=882127451 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 12.999287, -3.4301443, -20.124733)
+
+[node name="SM_Wall_2x102" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=419576621 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 10.999285, -3.4301443, -20.124733)
+
+[node name="SM_Wall_2x103" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=699904044 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 8.999285, -3.4301443, -20.124733)
+
+[node name="SM_Wall_2x104" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=347648115 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 3.496911e-07, 0, 1, 0, -3.496911e-07, 0, 1, 12.982254, -5.5286055, -20.124733)
+
+[node name="SM_Wall_2x105" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1338849332 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 3.496911e-07, 0, 1, 0, -3.496911e-07, 0, 1, 10.98225, -5.5286055, -20.124733)
+
+[node name="SM_Wall_2x106" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1433855731 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 3.496911e-07, 0, 1, 0, -3.496911e-07, 0, 1, 8.98225, -5.5286055, -20.124733)
+
+[node name="SM_Wall_2x108" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1233813719 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 10.985846, 1.6898764, -20.124733)
+
+[node name="SM_Wall_2x109" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1788254444 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 12.985847, 1.6898764, -20.124733)
+
+[node name="SM_Wall_2x118" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=332437849 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 3.496911e-07, 0, 1, 0, -3.496911e-07, 0, 1, 9.352074, 1.6862413, -20.12793)
+
+[node name="SM_Wall_2x118" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/SM_Wall_2x118" unique_id=838678657 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 3.496911e-07, 0, 1, 0, -3.496911e-07, 0, 1, -0.3283968, -0.035727024, 8.148515)
+
+[node name="SM_Wall_2x110" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=66582926 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 9.002878, -0.40858376, -20.124733)
+
+[node name="SM_Wall_2x111" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1048149222 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 11.00288, -0.40858376, -20.124733)
+
+[node name="SM_Wall_2x112" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=966992491 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 13.002882, -0.40858376, -20.124733)
+
+[node name="SM_Wall_2x98" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=688499875 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 12.98099, -5.5623255, -12)
+
+[node name="SM_Wall_2x100" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1091702044 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 10.980989, -5.5623255, -12)
+
+[node name="SM_Wall_2x107" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1232690749 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 8.9809885, -5.5623255, -12)
+
+[node name="SM_Wall_2x113" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=134391700 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.984584, 1.6561567, -12)
+
+[node name="SM_Wall_2x114" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=433853262 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.984584, 1.6561567, -12)
+
+[node name="SM_Wall_2x115" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1607562453 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 9.0016165, -0.44230354, -12)
+
+[node name="SM_Wall_2x116" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1366492375 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 11.001617, -0.44230354, -12)
+
+[node name="SM_Wall_2x117" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1311737069 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 13.001618, -0.44230354, -12)
+
+[node name="SM_Floor_2x56" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1936878488 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.624324, -4.831, -17.996307)
+
+[node name="SM_Floor_2x57" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1026726784 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.624324, -4.831, -15.996309)
+
+[node name="SM_Floor_2x58" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=542087176 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.624324, -4.831, -13.996311)
+
+[node name="SM_Floor_2x59" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=601827223 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.624324, -4.831, -17.996307)
+
+[node name="SM_Floor_2x60" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=85625467 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.624324, -4.831, -15.996309)
+
+[node name="SM_Floor_2x61" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=228714250 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.624324, -4.831, -13.996311)
+
+[node name="SM_Floor_2x62" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1279792878 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.589468, -4.831, -20.015308)
+
+[node name="SM_Floor_2x63" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=215728609 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.589468, -4.831, -20.015308)
+
+[node name="SM_Floor_2x68" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=453520779 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.579323, -4.831, -20.007072)
+
+[node name="SM_Floor_2x65" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1334143767 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.614179, -4.831, -17.988071)
+
+[node name="SM_Floor_2x66" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=888060471 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.614179, -4.831, -15.988071)
+
+[node name="SM_Floor_2x67" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=650869719 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.614179, -4.831, -13.988072)
+
+[node name="SM_Floor_2x70" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=358568981 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.589468, -4.831, -20.015308)
+
+[node name="SM_Floor_2x71" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=2048885683 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.589468, -4.831, -20.015308)
+
+[node name="SM_Floor_2x72" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=834925094 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.579323, -4.831, -20.007072)
+
+[node name="SM_Floor_2x75" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1949818939 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.623982, -4.831, -11.9967)
+
+[node name="SM_Floor_2x76" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1602973354 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.623982, -4.831, -11.9967)
+
+[node name="SM_Floor_2x77" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1702289773 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.613837, -4.831, -11.988464)
+
+[node name="SM_Floor_2x81" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1027984815 instance=ExtResource("1_h1500")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.718016, -0.44079208, -16.16906)
+
+[node name="SM_Ceiling_2x47" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=837771823 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.516573, 4.4684606, -17.096134)
+
+[node name="SM_Ceiling_2x60" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1099320278 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.516573, 4.4684606, -19.096134)
+
+[node name="SM_Ceiling_2x48" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1214510390 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.516573, 4.4684606, -15.096132)
+
+[node name="SM_Ceiling_2x49" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1957130456 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.516573, 4.4684606, -13.096132)
+
+[node name="SM_Ceiling_2x44" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=599615493 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.986719, 4.4985275, -17.054222)
+
+[node name="SM_Ceiling_2x55" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=2089729972 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.977372, 4.500411, -17.049072)
+
+[node name="SM_Ceiling_2x56" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=438751994 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.977372, 4.500411, -19.049072)
+
+[node name="SM_Ceiling_2x57" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1358039964 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.977372, 4.500411, -15.049071)
+
+[node name="SM_Ceiling_2x58" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=821776149 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.977372, 4.500411, -13.049071)
+
+[node name="SM_Ceiling_2x59" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1436229366 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.986719, 4.4985275, -19.054222)
+
+[node name="SM_Ceiling_2x45" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1687957419 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.986719, 4.4985275, -15.05422)
+
+[node name="SM_Ceiling_2x46" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=2043863253 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.986719, 4.4985275, -13.05422)
+
+[node name="Spikes13" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1530529086 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-0.9999998, 3.5527135e-15, 8.742275e-08, -8.742273e-08, -4.371137e-08, -0.99999964, 2.6865683e-16, -0.99999946, 4.3711378e-08, 12.926112, -2.2755423, -12.149362)
+
+[node name="Spikes8" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1379616564 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371138e-08, 0, -1, 0.99999964, -4.3711378e-08, -4.3711363e-08, -4.3711378e-08, -0.99999964, 1.9106844e-15, 9.960971, -1.6970869, -12.268689)
+
+[node name="Spikes9" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1931003791 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371138e-08, 0, -1, 0.9999999, -4.3711385e-08, -4.3711378e-08, -4.3711385e-08, -0.9999999, 1.910685e-15, 9.607474, 1.8235034, -12.136779)
+
+[node name="Spikes12" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1856219431 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371138e-08, 0, -1, 0.9999997, -4.371138e-08, -4.3711367e-08, -4.371138e-08, -0.9999997, 1.9106846e-15, 12.067961, 0.4674443, -12.156778)
+
+[node name="Spikes14" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1058931590 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-0.9999998, 3.5527135e-15, 8.742275e-08, 8.742273e-08, -4.3711363e-08, 0.9999997, 7.374081e-15, 0.9999995, 4.371137e-08, 12.7828245, 2.3077383, -19.926147)
+
+[node name="Spikes10" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1662573020 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371138e-08, 0, -1, -0.9999997, -4.371137e-08, 4.3711363e-08, -4.371137e-08, 0.9999997, 1.9106844e-15, 9.551068, 1.7292827, -19.976173)
+
+[node name="Spikes11" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=115940454 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371138e-08, 0, -1, -0.99999994, -4.3711385e-08, 4.3711378e-08, -4.3711385e-08, 0.99999994, 1.910685e-15, 10.332524, -1.791308, -19.976173)
+
+[node name="Spikes15" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1354915370 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371138e-08, 0, -1, -0.99999976, -4.3711374e-08, 4.3711367e-08, -4.3711374e-08, 0.99999976, 1.9106846e-15, 12.793011, -0.43524897, -19.956173)
+
+[node name="Spikes21" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=159166400 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 12.165712, -4.744569, -13.167525)
+
+[node name="Spikes22" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=2000322974 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 11.930988, -4.744569, -15.972249)
+
+[node name="Spikes23" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=406153450 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 12.694139, -4.724569, -18.4127)
+
+[node name="Spikes24" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=837955417 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 9.450851, -4.684569, -14.562188)
+
+[node name="Spikes25" parent="Navigation/FinalRoomExtension/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2/FinalRoomExtension2" unique_id=1394662839 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 9.201331, -4.604569, -18.176292)
 
 [node name="Ceilings" type="Node3D" parent="." unique_id=232327283]
 
@@ -551,69 +2133,218 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 3, -3)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 3, -1)
 
 [node name="SM_Ceiling_2x29" parent="Ceilings" unique_id=1717427444 instance=ExtResource("6_vkmgp")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 6, -19)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 7.411124, -19)
 
 [node name="SM_Ceiling_2x30" parent="Ceilings" unique_id=319834356 instance=ExtResource("6_vkmgp")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 6, -17)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 7.411124, -17)
 
 [node name="SM_Ceiling_2x31" parent="Ceilings" unique_id=364442639 instance=ExtResource("6_vkmgp")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 6, -15)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 7.411124, -15)
 
 [node name="SM_Ceiling_2x32" parent="Ceilings" unique_id=806216419 instance=ExtResource("6_vkmgp")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 6, -13)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 7.411124, -13)
 
 [node name="SM_Ceiling_2x33" parent="Ceilings" unique_id=34827243 instance=ExtResource("6_vkmgp")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 6, -19)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 7.411124, -19)
 
 [node name="SM_Ceiling_2x34" parent="Ceilings" unique_id=1424397722 instance=ExtResource("6_vkmgp")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 6, -17)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 7.411124, -17)
 
 [node name="SM_Ceiling_2x35" parent="Ceilings" unique_id=1510453743 instance=ExtResource("6_vkmgp")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 6, -15)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 7.411124, -15)
 
 [node name="SM_Ceiling_2x36" parent="Ceilings" unique_id=1100772526 instance=ExtResource("6_vkmgp")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 6, -13)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 7.411124, -13)
 
 [node name="SM_Ceiling_2x37" parent="Ceilings" unique_id=632523424 instance=ExtResource("6_vkmgp")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 6, -19)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 7.411124, -19)
 
 [node name="SM_Ceiling_2x38" parent="Ceilings" unique_id=1352139990 instance=ExtResource("6_vkmgp")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 6, -17)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 7.411124, -17)
 
 [node name="SM_Ceiling_2x39" parent="Ceilings" unique_id=1183504175 instance=ExtResource("6_vkmgp")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 6, -15)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 7.411124, -15)
 
 [node name="SM_Ceiling_2x40" parent="Ceilings" unique_id=1109064588 instance=ExtResource("6_vkmgp")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 6, -13)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 7.411124, -13)
 
-[node name="SM_Ceiling_2x41" parent="Ceilings" unique_id=1168669961 instance=ExtResource("6_vkmgp")]
+[node name="LastCeiling" type="Node3D" parent="Ceilings" unique_id=544660286]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 4.5, -17)
 
-[node name="SM_Ceiling_2x42" parent="Ceilings" unique_id=632319643 instance=ExtResource("6_vkmgp")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 4.5, -15)
+[node name="SM_Ceiling_2x41" parent="Ceilings/LastCeiling" unique_id=1168669961 instance=ExtResource("6_vkmgp")]
 
-[node name="SM_Ceiling_2x43" parent="Ceilings" unique_id=1332631106 instance=ExtResource("6_vkmgp")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 4.5, -13)
+[node name="SM_Ceiling_2x51" parent="Ceilings/LastCeiling" unique_id=509941423 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.990653, 0.0018835068, -0.06836319)
+
+[node name="SM_Ceiling_2x52" parent="Ceilings/LastCeiling" unique_id=294234183 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.990653, 0.0018835068, -2.0683632)
+
+[node name="SM_Ceiling_2x53" parent="Ceilings/LastCeiling" unique_id=2053887607 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.990653, 0.0018835068, 1.9316387)
+
+[node name="SM_Ceiling_2x54" parent="Ceilings/LastCeiling" unique_id=1094354996 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.990653, 0.0018835068, 3.9316387)
+
+[node name="SM_Ceiling_2x50" parent="Ceilings/LastCeiling" unique_id=952098483 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+
+[node name="SM_Ceiling_2x42" parent="Ceilings/LastCeiling" unique_id=632319643 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2)
+
+[node name="SM_Ceiling_2x43" parent="Ceilings/LastCeiling" unique_id=1332631106 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 4)
+
+[node name="SM_Ceiling_2x60" parent="Ceilings/LastCeiling" unique_id=196990479 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.976418, 0.0037670135, -0.09659195)
+
+[node name="SM_Ceiling_2x61" parent="Ceilings/LastCeiling" unique_id=1044146357 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.976418, 0.0037670135, -2.096592)
+
+[node name="SM_Ceiling_2x62" parent="Ceilings/LastCeiling" unique_id=1382294437 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.976418, 0.0037670135, 1.9034071)
+
+[node name="SM_Ceiling_2x63" parent="Ceilings/LastCeiling" unique_id=1709431216 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.976418, 0.0037670135, 3.903407)
+
+[node name="SM_Ceiling_2x64" parent="Ceilings/LastCeiling" unique_id=807349575 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.922215, 0.007534027, -0.13143158)
+
+[node name="SM_Ceiling_2x65" parent="Ceilings/LastCeiling" unique_id=90121996 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.922215, 0.007534027, -2.1314316)
+
+[node name="SM_Ceiling_2x66" parent="Ceilings/LastCeiling" unique_id=1754559067 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.922215, 0.007534027, 1.8685684)
+
+[node name="SM_Ceiling_2x67" parent="Ceilings/LastCeiling" unique_id=1456452997 instance=ExtResource("6_vkmgp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.922215, 0.007534027, 3.8685684)
 
 [node name="SM_Ceiling_2x44" parent="Ceilings" unique_id=1860825023 instance=ExtResource("6_vkmgp")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 4.5, -17)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 46.665222, -0.33131886, -18.007)
 
 [node name="SM_Ceiling_2x45" parent="Ceilings" unique_id=1705373441 instance=ExtResource("6_vkmgp")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 4.5, -15)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 46.665222, -0.33131886, -16.006996)
 
 [node name="SM_Ceiling_2x46" parent="Ceilings" unique_id=328953682 instance=ExtResource("6_vkmgp")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 4.5, -13)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 46.665222, -0.33131886, -14.006997)
 
 [node name="SM_Ceiling_2x47" parent="Ceilings" unique_id=593863850 instance=ExtResource("6_vkmgp")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 4.5, -17)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 48.665222, -0.33131886, -18.007)
 
 [node name="SM_Ceiling_2x48" parent="Ceilings" unique_id=100587993 instance=ExtResource("6_vkmgp")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 4.5, -15)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 48.665222, -0.33131886, -16.006996)
 
 [node name="SM_Ceiling_2x49" parent="Ceilings" unique_id=1855037108 instance=ExtResource("6_vkmgp")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 4.5, -13)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 48.665222, -0.33131886, -14.006997)
 
 [node name="Interactables" type="Node3D" parent="." unique_id=297371028]
+
+[node name="DownSpike5" parent="Interactables" unique_id=1190793108 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 5.2453663e-07, 0, 1, 0, -5.2453663e-07, 0, 1, 0.9559717, -2.9772277, -17.927174)
+
+[node name="Spikes8" parent="Interactables/DownSpike5" unique_id=540723477 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.051142216, 1.1899416, 1.030743)
+
+[node name="SM_Floor_2x16" parent="Interactables/DownSpike5" unique_id=1760863403 instance=ExtResource("1_h1500")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.0010556579, 1.1256897, 1.0125877)
+
+[node name="SM_Wall_2x79" parent="Interactables/DownSpike5" unique_id=532869433 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742277e-08, 0, 1, 0, 8.742277e-08, 0, -1, -0.011832297, -0.13347292, 2.111583)
+
+[node name="SM_Wall_2x79" parent="Interactables/DownSpike5/SM_Wall_2x79" unique_id=431673368 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-4.3711395e-08, 0, 1, 0, 1, 0, -1, 0, -4.3711395e-08, 0.97896224, 0.07907987, 1.0680568)
+
+[node name="SM_Wall_2x79" parent="Interactables/DownSpike5/SM_Wall_2x79/SM_Wall_2x79" unique_id=727086635 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742276e-08, 0, 1, 0, 8.742276e-08, 0, -1, 0.009168744, 0.009417534, -2.094843)
+
+[node name="DownSpike5" parent="Interactables/DownSpike5" unique_id=1439827064 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1, 0, 5.2453663e-07, 0, 1, 0, -5.2453663e-07, 0, 1, 3.938272, -0.010123491, -0.03384781)
+
+[node name="Spikes8" parent="Interactables/DownSpike5/DownSpike5" unique_id=1296598790 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.051142216, 1.1899416, 1.030743)
+
+[node name="SM_Floor_2x16" parent="Interactables/DownSpike5/DownSpike5" unique_id=447090683 instance=ExtResource("1_h1500")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.0010556579, 1.1256897, 1.0125877)
+
+[node name="SM_Wall_2x79" parent="Interactables/DownSpike5/DownSpike5" unique_id=1414298271 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742277e-08, 0, 1, 0, 8.742277e-08, 0, -1, -0.011832297, -0.13347292, 2.111583)
+
+[node name="SM_Wall_2x79" parent="Interactables/DownSpike5/DownSpike5/SM_Wall_2x79" unique_id=559142935 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-4.3711395e-08, 0, 1, 0, 1, 0, -1, 0, -4.3711395e-08, 0.97896224, 0.07907987, 1.0680568)
+
+[node name="SM_Wall_2x79" parent="Interactables/DownSpike5/DownSpike5/SM_Wall_2x79/SM_Wall_2x79" unique_id=1878928804 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742276e-08, 0, 1, 0, 8.742276e-08, 0, -1, 0.009168744, 0.009417534, -2.094843)
+
+[node name="DownSpike4" parent="Interactables" unique_id=2077509036 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -2.6226832e-07, 0, 1, 0, 2.6226832e-07, 0, -1, 1.0505941, -1.4763288, -17.97037)
+
+[node name="Spikes8" parent="Interactables/DownSpike4" unique_id=1653649253 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.051142216, 1.1899416, 1.030743)
+
+[node name="SM_Floor_2x16" parent="Interactables/DownSpike4" unique_id=1527175091 instance=ExtResource("1_h1500")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.0010556579, 1.1256897, 1.0125877)
+
+[node name="SM_Wall_2x79" parent="Interactables/DownSpike4" unique_id=1458169529 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742277e-08, 0, 1, 0, 8.742277e-08, 0, -1, -0.011832297, -0.13347292, 2.111583)
+
+[node name="SM_Wall_2x79" parent="Interactables/DownSpike4/SM_Wall_2x79" unique_id=1318143973 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-4.3711395e-08, 0, 1, 0, 1, 0, -1, 0, -4.3711395e-08, 0.97896224, 0.07907987, 1.0680568)
+
+[node name="SM_Wall_2x79" parent="Interactables/DownSpike4/SM_Wall_2x79/SM_Wall_2x79" unique_id=1077719828 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742276e-08, 0, 1, 0, 8.742276e-08, 0, -1, 0.009168744, 0.009417534, -2.094843)
+
+[node name="DownSpike3" parent="Interactables" unique_id=264555243 instance=ExtResource("2_ctv06")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, 6.0022573, -3.008051, -3.0648623)
+
+[node name="Spikes8" parent="Interactables/DownSpike3" unique_id=166538746 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.051142216, 1.1899416, 1.030743)
+
+[node name="SM_Floor_2x16" parent="Interactables/DownSpike3" unique_id=506545452 instance=ExtResource("1_h1500")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.0010556579, 1.1256897, 1.0125877)
+
+[node name="SM_Wall_2x79" parent="Interactables/DownSpike3" unique_id=800481802 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742277e-08, 0, 1, 0, 8.742277e-08, 0, -1, -0.011832297, -0.13347292, 2.111583)
+
+[node name="SM_Wall_2x79" parent="Interactables/DownSpike3/SM_Wall_2x79" unique_id=1014863234 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-4.3711395e-08, 0, 1, 0, 1, 0, -1, 0, -4.3711395e-08, 0.97896224, 0.07907987, 1.0680568)
+
+[node name="SM_Wall_2x79" parent="Interactables/DownSpike3/SM_Wall_2x79/SM_Wall_2x79" unique_id=1665609143 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742276e-08, 0, 1, 0, 8.742276e-08, 0, -1, 0.009168744, 0.009417534, -2.094843)
+
+[node name="DownSpike2" parent="Interactables" unique_id=2112871123 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 1.0649745, -3.0625522, -5.9107943)
+
+[node name="Spikes8" parent="Interactables/DownSpike2" unique_id=297661049 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.051142216, 1.1899416, 1.030743)
+
+[node name="SM_Floor_2x16" parent="Interactables/DownSpike2" unique_id=1030967579 instance=ExtResource("1_h1500")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.0010556579, 1.1256897, 1.0125877)
+
+[node name="SM_Wall_2x79" parent="Interactables/DownSpike2" unique_id=906140007 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742277e-08, 0, 1, 0, 8.742277e-08, 0, -1, -0.011832297, -0.13347292, 2.111583)
+
+[node name="SM_Wall_2x79" parent="Interactables/DownSpike2/SM_Wall_2x79" unique_id=159205770 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-4.3711395e-08, 0, 1, 0, 1, 0, -1, 0, -4.3711395e-08, 0.97896224, 0.07907987, 1.0680568)
+
+[node name="SM_Wall_2x79" parent="Interactables/DownSpike2/SM_Wall_2x79/SM_Wall_2x79" unique_id=1374191201 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742276e-08, 0, 1, 0, 8.742276e-08, 0, -1, 0.009168744, 0.009417534, -2.094843)
+
+[node name="DownSpike" parent="Interactables" unique_id=2017749006 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.0125876665, -2.979338, -0.9989443)
+
+[node name="Spikes8" parent="Interactables/DownSpike" unique_id=1838775509 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.051142216, 1.1899416, 1.030743)
+
+[node name="SM_Floor_2x16" parent="Interactables/DownSpike" unique_id=1939761046 instance=ExtResource("1_h1500")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.0010556579, 1.1256897, 1.0125877)
+
+[node name="SM_Wall_2x79" parent="Interactables/DownSpike" unique_id=336366661 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742277e-08, 0, 1, 0, 8.742277e-08, 0, -1, -0.011832297, -0.13347292, 2.111583)
+
+[node name="SM_Wall_2x79" parent="Interactables/DownSpike/SM_Wall_2x79" unique_id=1736110386 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-4.3711395e-08, 0, 1, 0, 1, 0, -1, 0, -4.3711395e-08, 0.97896224, 0.07907987, 1.0680568)
+
+[node name="SM_Wall_2x79" parent="Interactables/DownSpike/SM_Wall_2x79/SM_Wall_2x79" unique_id=593339548 instance=ExtResource("2_ctv06")]
+transform = Transform3D(-1, 0, -8.742276e-08, 0, 1, 0, 8.742276e-08, 0, -1, 0.009168744, 0.009417534, -2.094843)
 
 [node name="SlidingDoor" parent="Interactables" unique_id=914559650 node_paths=PackedStringArray("buttons") instance=ExtResource("7_4my04")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -12)
@@ -622,7 +2353,37 @@ buttons = [NodePath("../Button")]
 [node name="SlidingDoor2" parent="Interactables" unique_id=1577807205 node_paths=PackedStringArray("plates", "levers") instance=ExtResource("7_4my04")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 0, -15)
 plates = [NodePath("../PressurePlate")]
-levers = [NodePath("../Lever")]
+levers = [NodePath("../Lever"), NodePath("../Lever2")]
+
+[node name="LastSpikes4" type="Node3D" parent="Interactables" unique_id=1324601484]
+transform = Transform3D(1, 0, 0, 0, -4.3711385e-08, 0.9999999, 0, -0.9999999, -4.3711385e-08, 11.03277, -5.725382, -16.719755)
+
+[node name="Spikes10" parent="Interactables/LastSpikes4" unique_id=1900688826 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.3711385e-08, -0.28234142, -0.9593139, 0, 0.95931387, -0.28234142, 0.9999999, -1.2341538e-08, -4.1932942e-08, 32.36297, -4.15654, 3.2553425)
+
+[node name="Spikes11" parent="Interactables/LastSpikes4" unique_id=200363599 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.3711378e-08, -0.2823414, -0.9593139, -1.7763568e-14, 0.95931375, -0.28234142, 0.99999976, -1.2341534e-08, -4.1932942e-08, 32.45243, -4.1196213, 8.427286)
+
+[node name="LastSpikes3" type="Node3D" parent="Interactables" unique_id=1350466648]
+transform = Transform3D(1, 0, 0, 0, -4.3711385e-08, -0.99999994, 0, 0.99999994, -4.3711385e-08, 10.8894825, 5.760523, -15.350996)
+
+[node name="Spikes10" parent="Interactables/LastSpikes3" unique_id=656026349 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.3711385e-08, -0.39073107, -0.9205048, 0, 0.92050457, -0.390731, 0.9999997, -1.7079396e-08, -4.0236532e-08, 32.36297, -3.888544, 3.2553444)
+
+[node name="Spikes11" parent="Interactables/LastSpikes3" unique_id=1688288040 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.3711385e-08, -0.3907311, -0.92050487, 7.1054274e-15, 0.92050445, -0.39073095, 0.9999996, -1.7079394e-08, -4.023652e-08, 32.45243, -3.9613056, 6.5616846)
+
+[node name="LastSpikes2" type="Node3D" parent="Interactables" unique_id=1425475172]
+transform = Transform3D(-1, 8.742278e-08, 0, -8.742278e-08, -1, 0, 0, 0, 1, 15.183084, -0.24059963, -22.057346)
+
+[node name="LastSpikes" type="Node3D" parent="Interactables" unique_id=1357285646]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 14.972511, -0.120299816, -9.9098015)
+
+[node name="Spikes8" parent="Interactables/LastSpikes" unique_id=999722161 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371138e-08, 0, -1, 0, 1, 0, 1, 0, -4.371138e-08, -28.386147, -4.6227965, 4.5055647)
+
+[node name="Spikes9" parent="Interactables/LastSpikes" unique_id=1580116726 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(-4.371138e-08, 0, -1, 0, 1, 0, 1, 0, -4.371138e-08, -28.564991, -4.6227965, 7.5503626)
 
 [node name="Spikes" parent="Interactables" unique_id=2074050870 instance=ExtResource("9_5m0g4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0.02, -3)
@@ -639,19 +2400,56 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0.02, -7)
 [node name="Spikes5" parent="Interactables" unique_id=445558626 instance=ExtResource("9_5m0g4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.9949546, 0.04, -5.130138)
 
+[node name="Spikes6" parent="Interactables" unique_id=1946252810 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.1444457, 0.08, -10.260276)
+
+[node name="Spikes7" parent="Interactables" unique_id=836099476 instance=ExtResource("9_5m0g4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.758548, 0.16, -10.509798)
+
 [node name="Button" parent="Interactables" unique_id=1674703405 instance=ExtResource("10_s31g3")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.13, 1.2, -1)
 active_seconds = 8.0
 prompt_text = "Press button"
 
-[node name="Key" parent="Interactables" unique_id=387651718 instance=ExtResource("12_cjjg0")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 2.3, -19)
+[node name="Key2" parent="Interactables" unique_id=1746080079 instance=ExtResource("12_cjjg0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.3888855, -1.8972442, -18.823822)
 
-[node name="Cage" parent="Interactables" unique_id=1817194571 instance=ExtResource("13_y0dpa")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 5.2, 0, -12.8)
+[node name="Key" parent="Interactables" unique_id=387651718 instance=ExtResource("12_cjjg0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 5.555328, -13.4173355)
+
+[node name="Cage2" parent="Interactables" unique_id=682853375 instance=ExtResource("13_y0dpa")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 44.627068, 1.4769702, -14.20136)
 prompt_text = "Open cage (needs a key)"
 
-[node name="Rats" parent="Interactables/Cage" unique_id=212088718 instance=ExtResource("14_y6vqh")]
+[node name="Rats" parent="Interactables/Cage2" unique_id=212088718 instance=ExtResource("14_y6vqh")]
+process_mode = 4
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3, 0.06, -0.2)
+
+[node name="Rats2" parent="Interactables/Cage2" unique_id=1855737477 instance=ExtResource("14_y6vqh")]
+process_mode = 4
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.18, 0.06, 0.15)
+
+[node name="Rats3" parent="Interactables/Cage2" unique_id=770512628 instance=ExtResource("14_y6vqh")]
+process_mode = 4
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.06, 0.06, -0.2)
+
+[node name="Rats4" parent="Interactables/Cage2" unique_id=1000157681 instance=ExtResource("14_y6vqh")]
+process_mode = 4
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.06, 0.15)
+
+[node name="Rats5" parent="Interactables/Cage2" unique_id=677046375 instance=ExtResource("14_y6vqh")]
+process_mode = 4
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.18, 0.06, -0.2)
+
+[node name="Rats6" parent="Interactables/Cage2" unique_id=576704357 instance=ExtResource("14_y6vqh")]
+process_mode = 4
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3, 0.06, 0.15)
+
+[node name="Cage" parent="Interactables" unique_id=1817194571 instance=ExtResource("13_y0dpa")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 5.0347824, 0.0013740063, -12.966852)
+prompt_text = "Open cage (needs a key)"
+
+[node name="Rats" parent="Interactables/Cage" unique_id=1334969922 instance=ExtResource("14_y6vqh")]
 process_mode = 4
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3, 0.06, -0.2)
 
@@ -683,10 +2481,14 @@ rats_needed = 3
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.13, 1, -15)
 prompt_text = "Pull lever"
 
+[node name="Lever2" parent="Interactables" unique_id=1380575847 instance=ExtResource("16_626bt")]
+transform = Transform3D(1.1924881e-08, 0, -1, 0, 1, 0, 1, 0, 1.1924881e-08, 5.7915516, 4.7973323, -17.035082)
+prompt_text = "Pull lever"
+
 [node name="Rats" type="Node3D" parent="." unique_id=1008630340]
 
 [node name="Rats" parent="Rats" unique_id=1447539038 groups=["wild_rats"] instance=ExtResource("14_y6vqh")]
-transform = Transform3D(-0.45399094, 0, 0.8910063, 0, 1, 0, -0.8910063, 0, -0.45399094, 1, 0.1, -9)
+transform = Transform3D(-0.45399094, 0, 0.8910063, 0, 1, 0, -0.8910063, 0, -0.45399094, 1, 0.1, -5.869204)
 
 [node name="Rats2" parent="Rats" unique_id=444428007 groups=["wild_rats"] instance=ExtResource("14_y6vqh")]
 transform = Transform3D(-0.45399094, 0, 0.8910063, 0, 1, 0, -0.8910063, 0, -0.45399094, 5, 0.1, -9)
@@ -737,6 +2539,7 @@ target_spawn = "FromRight"
 completes_zone = "right"
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Triggers/PipeToHideout2" unique_id=921910779]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0070057, -4.831319, -37.665226)
 shape = SubResource("BoxShape3D_3xxd1")
 
 [node name="Lights" type="Node3D" parent="." unique_id=354094062]
@@ -769,7 +2572,7 @@ light_energy = 1.5
 omni_range = 9.0
 
 [node name="SM_Light_Fluorescent_1_2m5" parent="Lights" unique_id=1538977834 instance=ExtResource("19_syoey")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 6, -17)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 7.403038, -17)
 
 [node name="OmniLight3D4" type="OmniLight3D" parent="Lights" unique_id=1892837797]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 5.5, -17)
@@ -778,7 +2581,7 @@ light_energy = 1.5
 omni_range = 9.0
 
 [node name="SM_Light_Fluorescent_1_2m6" parent="Lights" unique_id=740154095 instance=ExtResource("19_syoey")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 6, -13)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 7.401068, -13)
 
 [node name="OmniLight3D5" type="OmniLight3D" parent="Lights" unique_id=1196156550]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 5.5, -13)
@@ -789,8 +2592,11 @@ omni_range = 9.0
 [node name="SM_Light_Fluorescent_1_2m7" parent="Lights" unique_id=263927591 instance=ExtResource("19_syoey")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 4.5, -15)
 
+[node name="SM_Light_Fluorescent_1_2m" parent="Lights/SM_Light_Fluorescent_1_2m7" index="0" unique_id=426820924]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.665222, -4.831319, -1.0069962)
+
 [node name="OmniLight3D6" type="OmniLight3D" parent="Lights" unique_id=2082906471]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 4, -15)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 46.665222, -0.83131886, -16.006996)
 light_color = Color(0.9, 0.96, 1, 1)
 light_energy = 1.5
 omni_range = 9.0
@@ -817,14 +2623,14 @@ collision_mask = 0
 shape = SubResource("BoxShape3D_h6bf4")
 
 [node name="Label3D" type="Label3D" parent="." unique_id=2019473303]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 11.55, 3.75, -15)
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 49.215225, -1.0813189, -16.006996)
 pixel_size = 0.006
 text = "HIDEOUT"
 font_size = 64
 outline_size = 16
 
 [node name="ExitSpawn" type="Marker3D" parent="." unique_id=81052232]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 7.5, 1, -15)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 45.165222, -3.8313189, -16.006996)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1343310786]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 10.65, 1.6, -15)
@@ -832,6 +2638,7 @@ collision_layer = 8
 collision_mask = 0
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1682292098]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0070057, -4.831319, -37.66523)
 shape = SubResource("BoxShape3D_6eed4")
 
 [editable path="Navigation/Floors/SM_Floor_2x2"]

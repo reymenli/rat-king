@@ -17,4 +17,4 @@ void fragment() {
 [resource]
 render_priority = 0
 shader = SubResource("Shader_l20zx")
-shader_parameter/pipe_colour = null
+shader_parameter/pipe_colour = Color(0.11, 0.45, 0.15, 1)

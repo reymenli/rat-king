@@ -1,23 +1,23 @@
-[gd_scene format=3 uid="uid://dvq6y5hleue32"]
+[gd_scene format=3 uid="uid://cbxbdenb42as0"]
 
 [ext_resource type="PackedScene" uid="uid://diwk7o0oh8vpc" path="res://assets/models/environment/lab/architecture/floors/SM_Floor_2x2.glb" id="1_uvi8m"]
 [ext_resource type="PackedScene" uid="uid://b6g2pq0i8u6nm" path="res://assets/models/environment/lab/architecture/walls/SM_Wall_2x3.glb" id="2_23v7o"]
 [ext_resource type="PackedScene" uid="uid://3874715gaqy1" path="res://assets/models/environment/lab/architecture/walls/SM_Wall_Door_2x3.glb" id="3_5pryq"]
-[ext_resource type="PackedScene" path="res://Scenes/props/lab_tube_wall.tscn" id="4_q5mwu"]
+[ext_resource type="PackedScene" uid="uid://ch4uhryh4ewgb" path="res://Scenes/props/lab_tube_wall.tscn" id="4_q5mwu"]
 [ext_resource type="PackedScene" uid="uid://ccvyrwi2ht38n" path="res://assets/models/environment/hideout/architecture/tubes/SM_Hide_Tube_Left.glb" id="5_ksubm"]
 [ext_resource type="PackedScene" uid="uid://5iddsuaflilr" path="res://assets/models/environment/lab/architecture/ceilings/SM_Ceiling_2x2.glb" id="6_itw4x"]
 [ext_resource type="PackedScene" uid="uid://ylocwwflus5x" path="res://Scenes/sliding_door.tscn" id="7_lqei6"]
 [ext_resource type="PackedScene" uid="uid://bnvju1w343a8u" path="res://Scenes/pressure_plate.tscn" id="9_5jlkr"]
 [ext_resource type="Script" uid="uid://b2chiv6fqd24u" path="res://Scripts/hazard.gd" id="10_xw542"]
 [ext_resource type="PackedScene" uid="uid://b0o62d4rjq4el" path="res://assets/models/environment/lab/hazards/SM_ElectricFloor_2x2.glb" id="11_xocho"]
-[ext_resource type="PackedScene" uid="uid://240312mmvxpd" path="res://Scenes/key.tscn" id="13_kepru"]
+[ext_resource type="PackedScene" path="res://Scenes/key.tscn" id="13_kepru"]
 [ext_resource type="PackedScene" uid="uid://dnxp5nkga6tk7" path="res://Scenes/cage.tscn" id="14_xkwru"]
 [ext_resource type="PackedScene" uid="uid://qpr767ijtdi1" path="res://Scenes/rats.tscn" id="15_du6fb"]
 [ext_resource type="PackedScene" uid="uid://dymy842i882st" path="res://Scenes/lever.tscn" id="16_xgr0i"]
 [ext_resource type="Script" uid="uid://dtjdq3lifksnl" path="res://Scripts/pipe.gd" id="17_tpfh4"]
+[ext_resource type="Material" uid="uid://l2sx10pwgyyq" path="res://assets/materials/pipe.tres" id="18_fk9sk"]
 [ext_resource type="Script" uid="uid://cyjixu3401aky" path="res://Scripts/dialogue_trigger.gd" id="18_thes6"]
 [ext_resource type="PackedScene" uid="uid://bdke4lvrejdke" path="res://assets/models/environment/lab/lighting/SM_Light_Fluorescent_1.2m.glb" id="19_tooea"]
-[ext_resource type="Material" uid="uid://l2sx10pwgyyq" path="res://assets/materials/pipe.tres" id="18_fk9sk"]
 
 [sub_resource type="NavigationMesh" id="NavigationMesh_462j4"]
 vertices = PackedVector3Array(0.37999997, 2, -25.62, 0.37999997, 2, -22.12, 5.63, 2, -22.12, 5.63, 2, -25.62, 11.38, 0.5, -16.37, 11.38, 0.5, -17.37, 10.38, 0.5, -17.37, 6.38, 0.5, -16.37, 10.38, 0.5, -20.62, 11.38, 0.5, -20.62, 11.38, 0.5, -21.62, 6.38, 0.5, -21.62, 2.6299999, 0.5, -17.62, 0.37999997, 0.5, -17.62, 0.37999997, 0.5, -16.12, 5.63, 0.5, -16.12, 5.63, 0.5, -17.62, 3.3799999, 0.5, -17.62, 3.3799999, 0.5, -18.62, 5.38, 0.5, -18.37, 6.13, 0.5, -18.87, 5.63, 0.5, -19.12, 5.63, 0.5, -21.62, 0.37999997, 0.5, -21.62, 0.37999997, 0.5, -18.37, 2.8799999, 0.5, -18.37, 6.38, 0.5, -19.37, 10.38, 0.5, -19.62, 10.38, 0.5, -18.37, 13.38, 1.25, -18.12, 13.38, 1.25, -19.87, 13.38, 0.75, -18.995, 11.38, 1, -19.703335, 12.63, 3, -20.12, 12.63, 3, -17.87, 13.63, 3, -17.87, 13.63, 3, -20.12, 12.63, 3.25, -18.995, 13.63, 3.25, -18.995, 10.88, 3.5, -19.62, 10.88, 3.5, -18.37, 11.38, 3.25, -18.12, 11.38, 3.25, -19.87, 11.38, 3.5, -18.995, 0.37999997, -0.5, -15.620001, 0.37999997, -0.5, -10.370001, 5.63, -0.5, -10.370001, 5.63, -0.5, -15.620001, 2.8799999, 0.5, -0.12000084, 3.1299999, 0.5, -0.12000084, 3.3799999, 0.5, -0.62000084, 3.3799999, 0.5, -7.620001, 2.6299999, 0.5, -7.620001, 2.6299999, 0.5, -0.62000084, 0.37999997, 0.5, -7.620001, 0.37999997, 0.5, -0.37000084, 3.1299999, 0.5, -8.370001, 5.63, 0.5, -8.370001, 5.63, 0.5, -9.870001, 0.37999997, 0.5, -9.870001, 0.37999997, 0.5, -8.370001, 2.8799999, 0.5, -8.370001, 5.63, 0.5, -0.37000084, 5.63, 0.5, -7.620001, 2.6299999, 0.5, 0.37999916, 2.3799999, 0.5, 4.379999, 3.6299999, 0.5, 4.379999, 3.3799999, 0.5, 0.37999916, 4.63, 0.5, 4.379999, 5.63, 0.5, 0.37999916, 0.37999997, 0.5, 5.379999, 1.38, 0.5, 5.379999, 1.13, 0.5, 4.629999, 4.63, 0.5, 5.379999, 5.63, 0.5, 5.379999, 2.3799999, 1, 7.379999, 3.8799999, 1.25, 7.379999, 0.37999997, 0.5, 0.37999916, 2.1299999, 3.25, 5.379999, 3.8799999, 3.25, 5.379999, 3.6299999, 3.5, 4.879999, 2.1299999, 3.5, 4.879999, 3.0049999, 3.5, 5.379999, 1.88, 3, 6.629999, 1.88, 3, 7.629999, 4.13, 3, 7.629999, 4.13, 3, 6.629999, 3.0049999, 3.25, 6.629999, 3.0049999, 3.25, 7.629999)
@@ -566,7 +566,7 @@ transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 3, 0
 [node name="SM_Hide_Tube_Left" parent="Geometry" unique_id=1030109458 instance=ExtResource("5_ksubm")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 3, 0, 6)
 
-[node name="SM_Hide_Tube_Left" parent="Geometry/SM_Hide_Tube_Left" index="0" unique_id=1650712623]
+[node name="SM_Hide_Tube_Left" parent="Geometry/SM_Hide_Tube_Left" index="0" unique_id=1165532939]
 material_override = ExtResource("18_fk9sk")
 
 [node name="SM_Hide_TubeWall_6x5" parent="Geometry" unique_id=1616873035 instance=ExtResource("4_q5mwu")]
@@ -575,7 +575,7 @@ transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 12, 
 [node name="SM_Hide_Tube_Left2" parent="Geometry" unique_id=2066285924 instance=ExtResource("5_ksubm")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 12, 0, -19)
 
-[node name="SM_Hide_Tube_Left" parent="Geometry/SM_Hide_Tube_Left2" index="0" unique_id=1650712623]
+[node name="SM_Hide_Tube_Left" parent="Geometry/SM_Hide_Tube_Left2" index="0" unique_id=1165532939]
 material_override = ExtResource("18_fk9sk")
 
 [node name="Ceilings" type="Node3D" parent="." unique_id=795199119]
