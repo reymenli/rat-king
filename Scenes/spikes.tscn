@@ -1,29 +1,29 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://28mruee7qepd"]
 
-[ext_resource type="PackedScene" path="res://assets/models/environment/lab/hazards/SM_Spikes_Anim.glb" id="1_spk"]
-[ext_resource type="Script" path="res://Scripts/hazard.gd" id="2_spk"]
+[ext_resource type="PackedScene" uid="uid://c4thdutuln4ai" path="res://assets/models/environment/lab/hazards/SM_Spikes_Anim.glb" id="1_l803v"]
+[ext_resource type="Script" uid="uid://b2chiv6fqd24u" path="res://Scripts/hazard.gd" id="2_ypxli"]
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_hurt"]
+[sub_resource type="BoxShape3D" id="BoxShape3D_hhg8u"]
 size = Vector3(1.9, 0.5, 1.9)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_floor"]
 size = Vector3(2, 0.22, 2)
 
-[node name="Spikes" type="Area3D" node_paths=PackedStringArray("animation_player")]
+[node name="Spikes" type="Area3D" unique_id=156445551 node_paths=PackedStringArray("animation_player")]
 collision_layer = 0
 collision_mask = 6
-script = ExtResource("2_spk")
+script = ExtResource("2_ypxli")
 animation_player = NodePath("SM_Spikes_Anim/AnimationPlayer")
 
-[node name="SM_Spikes_Anim" parent="." instance=ExtResource("1_spk")]
+[node name="SM_Spikes_Anim" parent="." unique_id=1311236674 instance=ExtResource("1_l803v")]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1983703821]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, 0)
-shape = SubResource("BoxShape3D_hurt")
+shape = SubResource("BoxShape3D_hhg8u")
 
-[node name="Floor" type="StaticBody3D" parent="."]
+[node name="Floor" type="StaticBody3D" parent="." unique_id=1871920144]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Floor"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Floor" unique_id=1221259175]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.11, 0)
 shape = SubResource("BoxShape3D_floor")
 

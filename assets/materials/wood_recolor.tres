@@ -1,0 +1,22 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://cd4x5vqrvhbq3"]
+
+[sub_resource type="Shader" id="Shader_bzikb"]
+code = "shader_type spatial;
+// Hideout furniture: repaints the models' dark red-brown wood tones in the cheese table's wood
+// colour, keeping their light/dark difference. Everything else (black hoops, TVs) stays as is.
+uniform vec3 wood : source_color = vec3(0.55, 0.36, 0.2);
+
+void fragment() {
+	vec3 c = COLOR.rgb;
+	float hi = max(c.r, max(c.g, c.b));
+	float lo = min(c.r, min(c.g, c.b));
+	bool reddish_brown = hi == c.r && c.g >= c.b && hi > 0.012 && hi < 0.15 && (hi - lo) / hi > 0.7;
+	ALBEDO = reddish_brown ? wood * clamp(0.62 + 0.38 * hi / 0.06, 0.6, 1.15) : c;
+	ROUGHNESS = 0.85;
+}
+"
+
+[resource]
+render_priority = 0
+shader = SubResource("Shader_bzikb")
+shader_parameter/wood = null

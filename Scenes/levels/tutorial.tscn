@@ -1,28 +1,24 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://dyhnqlng30u1o"]
 
-[ext_resource type="PackedScene" path="res://assets/models/environment/lab/architecture/floors/SM_Floor_2x2.glb" id="1_5oxrm"]
-[ext_resource type="PackedScene" path="res://assets/models/environment/lab/architecture/walls/SM_Wall_2x3.glb" id="2_mi70g"]
-[ext_resource type="PackedScene" path="res://assets/models/environment/lab/architecture/walls/SM_Wall_Door_2x3.glb" id="3_ahotj"]
-[ext_resource type="PackedScene" path="res://assets/models/environment/hideout/architecture/tubes/SM_Hide_TubeWall_6x4.glb" id="4_e538u"]
-[ext_resource type="PackedScene" path="res://assets/models/environment/hideout/architecture/tubes/SM_Hide_Tube_Tutorial.glb" id="5_srpg5"]
-[ext_resource type="PackedScene" path="res://assets/models/environment/lab/architecture/ceilings/SM_Ceiling_2x2.glb" id="6_jrj38"]
-[ext_resource type="PackedScene" path="res://Scenes/sliding_door.tscn" id="7_u1orm"]
-[ext_resource type="PackedScene" path="res://Scenes/lever.tscn" id="8_2up8o"]
-[ext_resource type="PackedScene" path="res://assets/models/environment/lab/signage/signs/SM_Sign_Arrow_Green.glb" id="9_vrffe"]
-[ext_resource type="PackedScene" path="res://Scenes/pressure_plate.tscn" id="10_dqor3"]
-[ext_resource type="PackedScene" path="res://assets/models/environment/lab/signage/signs/SM_Sign_RatOnly.glb" id="11_f6u5p"]
-[ext_resource type="PackedScene" path="res://Scenes/key.tscn" id="12_w28ay"]
-[ext_resource type="PackedScene" path="res://Scenes/cage.tscn" id="13_3yo5o"]
-[ext_resource type="PackedScene" path="res://Scenes/rats.tscn" id="14_sgpq8"]
-[ext_resource type="PackedScene" path="res://Scenes/button.tscn" id="15_6n8ed"]
-[ext_resource type="PackedScene" path="res://assets/models/environment/lab/signage/signs/SM_Sign_Arrow_Orange.glb" id="16_068s3"]
-[ext_resource type="PackedScene" path="res://Scenes/spikes.tscn" id="17_sg4px"]
-[ext_resource type="PackedScene" path="res://assets/models/environment/lab/signage/signs/SM_Sign_Spikes.glb" id="18_3tqrf"]
-[ext_resource type="PackedScene" path="res://Scenes/gate.tscn" id="19_2ju0b"]
-[ext_resource type="PackedScene" path="res://assets/models/environment/hideout/signage/SM_Hide_Sign_Plank_Green.glb" id="20_08g8d"]
-[ext_resource type="Script" path="res://Scripts/dialogue_trigger.gd" id="21_ho2mi"]
-[ext_resource type="Script" path="res://Scripts/pipe.gd" id="22_7haof"]
-[ext_resource type="PackedScene" path="res://assets/models/environment/lab/lighting/SM_Light_Fluorescent_1.2m.glb" id="23_h6v5o"]
+[ext_resource type="PackedScene" uid="uid://diwk7o0oh8vpc" path="res://assets/models/environment/lab/architecture/floors/SM_Floor_2x2.glb" id="1_5oxrm"]
+[ext_resource type="PackedScene" uid="uid://b6g2pq0i8u6nm" path="res://assets/models/environment/lab/architecture/walls/SM_Wall_2x3.glb" id="2_mi70g"]
+[ext_resource type="PackedScene" uid="uid://3874715gaqy1" path="res://assets/models/environment/lab/architecture/walls/SM_Wall_Door_2x3.glb" id="3_ahotj"]
+[ext_resource type="PackedScene" path="res://Scenes/props/lab_tube_wall.tscn" id="4_e538u"]
+[ext_resource type="PackedScene" uid="uid://c0hrlw5jxhh16" path="res://assets/models/environment/hideout/architecture/tubes/SM_Hide_Tube_Tutorial.glb" id="5_srpg5"]
+[ext_resource type="PackedScene" uid="uid://5iddsuaflilr" path="res://assets/models/environment/lab/architecture/ceilings/SM_Ceiling_2x2.glb" id="6_jrj38"]
+[ext_resource type="PackedScene" uid="uid://ylocwwflus5x" path="res://Scenes/sliding_door.tscn" id="7_u1orm"]
+[ext_resource type="PackedScene" uid="uid://dymy842i882st" path="res://Scenes/lever.tscn" id="8_2up8o"]
+[ext_resource type="PackedScene" uid="uid://bnvju1w343a8u" path="res://Scenes/pressure_plate.tscn" id="10_dqor3"]
+[ext_resource type="PackedScene" uid="uid://240312mmvxpd" path="res://Scenes/key.tscn" id="12_w28ay"]
+[ext_resource type="PackedScene" uid="uid://dnxp5nkga6tk7" path="res://Scenes/cage.tscn" id="13_3yo5o"]
+[ext_resource type="PackedScene" uid="uid://qpr767ijtdi1" path="res://Scenes/rats.tscn" id="14_sgpq8"]
+[ext_resource type="PackedScene" uid="uid://ch6tjuu8cgs5b" path="res://Scenes/button.tscn" id="15_6n8ed"]
+[ext_resource type="PackedScene" uid="uid://28mruee7qepd" path="res://Scenes/spikes.tscn" id="17_sg4px"]
+[ext_resource type="PackedScene" uid="uid://csyo3ckfxk2eg" path="res://Scenes/gate.tscn" id="19_2ju0b"]
+[ext_resource type="Script" uid="uid://cyjixu3401aky" path="res://Scripts/dialogue_trigger.gd" id="21_ho2mi"]
+[ext_resource type="Script" uid="uid://dtjdq3lifksnl" path="res://Scripts/pipe.gd" id="22_7haof"]
+[ext_resource type="PackedScene" uid="uid://bdke4lvrejdke" path="res://assets/models/environment/lab/lighting/SM_Light_Fluorescent_1.2m.glb" id="23_h6v5o"]
+[ext_resource type="Material" uid="uid://l2sx10pwgyyq" path="res://assets/materials/pipe.tres" id="19_cdmuj"]
 
 [sub_resource type="NavigationMesh" id="NavigationMesh_e3abs"]
 vertices = PackedVector3Array(5.88, 0.5, 3.13, 5.88, 0.5, 2.88, 5.38, 0.5, 2.63, 0.37999997, 0.5, 0.38, 0.37999997, 0.5, 5.63, 5.38, 0.5, 3.38, 5.63, 0.5, 5.63, 5.63, 0.5, 0.38, 6.38, 0.5, 3.38, 13.38, 0.5, 3.38, 13.88, 0.5, 3.13, 13.88, 0.5, 2.88, 13.38, 0.5, 2.63, 6.38, 0.5, 2.63, 6.38, 0.5, 0.38, 13.63, 0.5, 0.38, 6.38, 0.5, 5.63, 13.63, 0.5, 5.63, 14.38, 0.5, 3.38, 21.38, 0.5, 3.38, 21.88, 0.5, 3.13, 21.88, 0.5, 2.88, 21.38, 0.5, 2.63, 14.38, 0.5, 2.63, 14.38, 0.5, 0.38, 21.63, 0.5, 0.38, 14.38, 0.5, 5.63, 21.63, 0.5, 5.63, 22.38, 0.5, 3.38, 22.38, 0.5, 2.63, 23.38, 0.5, 6.38, 23.13, 0.5, 5.63, 22.88, 0.5, 5.63, 22.38, 0.5, 6.38, 22.38, 0.5, 9.88, 22.38, 0.5, 5.38, 25.63, 0.5, 0.38, 22.38, 0.5, 0.38, 25.63, 0.5, 5.63, 25.63, 0.5, 9.88, 25.63, 0.5, 6.38, 26.13, 2, 0.38, 26.13, 2, 5.63, 29.63, 2, 5.63, 29.63, 2, 0.38, 22.38, -0.5, 10.38, 22.38, -0.5, 15.63, 25.63, -0.5, 15.63, 25.63, -0.5, 10.38, 23.38, 0.5, 24.38, 23.13, 1.25, 27.38, 24.88, 1.25, 27.38, 24.63, 0.5, 24.38, 23.296665, 1, 25.38, 24.005, 0.75, 27.38, 22.38, 0.5, 16.13, 25.63, 0.5, 16.13, 22.38, 0.5, 24.38, 25.63, 0.5, 24.38, 23.38, 3.25, 25.38, 24.88, 3.25, 25.38, 24.63, 3.5, 24.88, 23.38, 3.5, 24.88, 24.13, 3.5, 25.38, 24.63, 3.25, 27.63, 25.13, 3, 27.13, 25.13, 3, 26.63, 22.88, 3, 26.63, 22.88, 3, 27.63, 24.005, 3.25, 26.63)
@@ -583,6 +579,9 @@ transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 24, 
 [node name="SM_Hide_Tube_Tutorial" parent="Geometry" unique_id=1479495635 instance=ExtResource("5_srpg5")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 24, 0, 26)
 
+[node name="SM_Hide_Tube_Tutorial" parent="Geometry/SM_Hide_Tube_Tutorial" index="0" unique_id=562494908]
+material_override = ExtResource("19_cdmuj")
+
 [node name="Ceilings" type="Node3D" parent="." unique_id=1364139240]
 
 [node name="SM_Ceiling_2x2" parent="Ceilings" unique_id=2136067764 instance=ExtResource("6_jrj38")]
@@ -798,15 +797,9 @@ buttons = [NodePath("../Button")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 1, 0.13)
 prompt_text = "Pull lever"
 
-[node name="SM_Sign_Arrow_Green2" parent="Interactables" unique_id=2013747372 instance=ExtResource("9_vrffe")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 5.86, 2.4, 3)
-
 [node name="PressurePlate" parent="Interactables" unique_id=1782478884 instance=ExtResource("10_dqor3")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, 1)
 rats_needed = 2
-
-[node name="SM_Sign_RatOnly2" parent="Interactables" unique_id=335882212 instance=ExtResource("11_f6u5p")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 1.6, 0.13)
 
 [node name="Key" parent="Interactables" unique_id=27366315 instance=ExtResource("12_w28ay")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, 0.8, 5)
@@ -836,9 +829,6 @@ transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 29.8
 active_seconds = 12.0
 prompt_text = "Press button"
 
-[node name="SM_Sign_Arrow_Orange2" parent="Interactables" unique_id=300076720 instance=ExtResource("16_068s3")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 23, 2.5, 5.86)
-
 [node name="Spikes" parent="Interactables" unique_id=2117142293 instance=ExtResource("17_sg4px")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23, -1, 11)
 
@@ -857,9 +847,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25, -1, 13)
 [node name="Spikes6" parent="Interactables" unique_id=111779499 instance=ExtResource("17_sg4px")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25, -1, 15)
 
-[node name="SM_Sign_Spikes2" parent="Interactables" unique_id=1138265871 instance=ExtResource("18_3tqrf")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 22.13, 1.5, 9)
-
 [node name="PressurePlate2" parent="Interactables" unique_id=2115997424 instance=ExtResource("10_dqor3")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25, 0, 17)
 rats_needed = 3
@@ -872,9 +859,6 @@ prompt_text = "Pull lever"
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 0, 20)
 plates = [NodePath("../PressurePlate2")]
 levers = [NodePath("../Lever2")]
-
-[node name="SM_Hide_Sign_Plank_Green2" parent="Interactables" unique_id=1490199478 instance=ExtResource("20_08g8d")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 24, 3.75, 25.66)
 
 [node name="Rats" type="Node3D" parent="." unique_id=389030114]
 
@@ -892,8 +876,9 @@ collision_layer = 0
 collision_mask = 2
 script = ExtResource("21_ho2mi")
 lines = PackedStringArray("ugh. another mornin in this dump. and i can smell it... the cheese is in here somewhere. [Esc shows the controls]", "couple of my guys wanderin around like idiots. they\'re my idiots tho. [hold Q, pick Follow. E pulls the lever]")
+room = "start"
 
-[node name="@CollisionShape3D@4" type="CollisionShape3D" parent="Triggers/SayStart" unique_id=926446388]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Triggers/SayStart" unique_id=926446388]
 shape = SubResource("BoxShape3D_kvc3p")
 
 [node name="SayPlate" type="Area3D" parent="Triggers" unique_id=396323725]
@@ -902,8 +887,9 @@ collision_layer = 0
 collision_mask = 2
 script = ExtResource("21_ho2mi")
 lines = PackedStringArray("plate don\'t care about me, only rats. fine. you two, go sit on it. [aim at it, hold Q, pick Go To]")
+room = "plate"
 
-[node name="@CollisionShape3D@5" type="CollisionShape3D" parent="Triggers/SayPlate" unique_id=1773787441]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Triggers/SayPlate" unique_id=1773787441]
 shape = SubResource("BoxShape3D_i07k1")
 
 [node name="SayCage" type="Area3D" parent="Triggers" unique_id=416933653]
@@ -913,8 +899,9 @@ collision_mask = 2
 script = ExtResource("21_ho2mi")
 speaker = "Scientist"
 lines = PackedStringArray("subject K-1 is OUT of its cage. AGAIN. no no, leave it! i want to see what it does. heh heh heh.")
+room = "cages"
 
-[node name="@CollisionShape3D@10" type="CollisionShape3D" parent="Triggers/SayCage" unique_id=436607690]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Triggers/SayCage" unique_id=436607690]
 shape = SubResource("BoxShape3D_ha57c")
 
 [node name="SayCage2" type="Area3D" parent="Triggers" unique_id=1516185356]
@@ -923,8 +910,9 @@ collision_layer = 0
 collision_mask = 2
 script = ExtResource("21_ho2mi")
 lines = PackedStringArray("they caged my guys?? nobody cages my guys. gotta be a key around here somewhere. [E on the cage]")
+room = "cages"
 
-[node name="@CollisionShape3D@11" type="CollisionShape3D" parent="Triggers/SayCage2" unique_id=1793756423]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Triggers/SayCage2" unique_id=1793756423]
 shape = SubResource("BoxShape3D_8mctb")
 
 [node name="SayStack" type="Area3D" parent="Triggers" unique_id=761291839]
@@ -933,8 +921,9 @@ collision_layer = 0
 collision_mask = 2
 script = ExtResource("21_ho2mi")
 lines = PackedStringArray("button\'s way up there. ok boys, pile up, the king\'s goin up. [Q, Stack. it\'s on a timer, move it]")
+room = "cages"
 
-[node name="@CollisionShape3D@12" type="CollisionShape3D" parent="Triggers/SayStack" unique_id=1752893410]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Triggers/SayStack" unique_id=1752893410]
 shape = SubResource("BoxShape3D_0lqx1")
 
 [node name="SayBridge" type="Area3D" parent="Triggers" unique_id=1949295167]
@@ -943,8 +932,9 @@ collision_layer = 0
 collision_mask = 2
 script = ExtResource("21_ho2mi")
 lines = PackedStringArray("spikes, and way too far to jump. alright, make me a bridge. nobody\'s gettin poked today. [face the gap, Q, Bridge. Follow calls em back]")
+room = "bridge"
 
-[node name="@CollisionShape3D@13" type="CollisionShape3D" parent="Triggers/SayBridge" unique_id=1567043014]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Triggers/SayBridge" unique_id=1567043014]
 shape = SubResource("BoxShape3D_eyhck")
 
 [node name="SayGate" type="Area3D" parent="Triggers" unique_id=119475916]
@@ -953,8 +943,9 @@ collision_layer = 0
 collision_mask = 2
 script = ExtResource("21_ho2mi")
 lines = PackedStringArray("two locks. three of yous on the plate, i got the lever.")
+room = "gate"
 
-[node name="@CollisionShape3D@14" type="CollisionShape3D" parent="Triggers/SayGate" unique_id=1682582726]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Triggers/SayGate" unique_id=1682582726]
 shape = SubResource("BoxShape3D_urwej")
 
 [node name="PipeToHideout" type="Area3D" parent="Triggers" unique_id=1452653359]
@@ -965,7 +956,7 @@ script = ExtResource("22_7haof")
 target_level = "res://Scenes/levels/hideout.tscn"
 target_spawn = "FromTutorial"
 
-[node name="@CollisionShape3D@16" type="CollisionShape3D" parent="Triggers/PipeToHideout" unique_id=1447760766]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Triggers/PipeToHideout" unique_id=1447760766]
 shape = SubResource("BoxShape3D_clr5n")
 
 [node name="SayExit" type="Area3D" parent="Triggers" unique_id=1145871919]
@@ -975,8 +966,9 @@ collision_mask = 2
 script = ExtResource("21_ho2mi")
 speaker = "Scientist"
 lines = PackedStringArray("run along, little rat. the cheese stays with ME. ahahaha!")
+room = "exit"
 
-[node name="@CollisionShape3D@17" type="CollisionShape3D" parent="Triggers/SayExit" unique_id=1327009624]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Triggers/SayExit" unique_id=1327009624]
 shape = SubResource("BoxShape3D_w5xv1")
 
 [node name="Lights" type="Node3D" parent="." unique_id=1729482681]
@@ -1101,5 +1093,7 @@ transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 24, 
 collision_layer = 8
 collision_mask = 0
 
-[node name="@CollisionShape3D@15" type="CollisionShape3D" parent="CameraLidHideout" unique_id=1392038270]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CameraLidHideout" unique_id=1392038270]
 shape = SubResource("BoxShape3D_rt0ob")
+
+[editable path="Geometry/SM_Hide_Tube_Tutorial"]

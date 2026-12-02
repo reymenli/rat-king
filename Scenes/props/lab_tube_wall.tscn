@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://ch4uhryh4ewgb"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_q5i5k"]
+albedo_color = Color(0.86, 0.88, 0.91, 1)
+roughness = 0.6
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_h4bxa"]
+albedo_color = Color(0.06, 0.06, 0.08, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0piwq"]
+albedo_color = Color(0, 0.5, 0.6, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pzg7x"]
+albedo_color = Color(0.6, 0.65, 0.73, 1)
+
+[node name="LabTubeWall" type="CSGCombiner3D" unique_id=314895236]
+use_collision = true
+
+[node name="Wall" type="CSGBox3D" parent="." unique_id=472519318]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.25, 0)
+size = Vector3(6, 4.5, 0.625)
+material = SubResource("StandardMaterial3D_q5i5k")
+
+[node name="Baseboard" type="CSGBox3D" parent="." unique_id=932187338]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.075, 0)
+size = Vector3(6, 0.15, 0.645)
+material = SubResource("StandardMaterial3D_h4bxa")
+
+[node name="Stripe" type="CSGBox3D" parent="." unique_id=553162744]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.05, 0)
+size = Vector3(6, 0.1, 0.645)
+material = SubResource("StandardMaterial3D_0piwq")
+
+[node name="Trim" type="CSGBox3D" parent="." unique_id=2056525941]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.955, 0)
+size = Vector3(6, 0.1, 0.645)
+material = SubResource("StandardMaterial3D_pzg7x")
+
+[node name="Hole" type="CSGCylinder3D" parent="." unique_id=1785693621]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 1.55, 0)
+operation = 2
+radius = 1.6
+height = 1.0
+sides = 24
+material = SubResource("StandardMaterial3D_q5i5k")

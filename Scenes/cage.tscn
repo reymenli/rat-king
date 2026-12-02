@@ -1,12 +1,192 @@
 [gd_scene format=3 uid="uid://dnxp5nkga6tk7"]
 
-[ext_resource type="PackedScene" uid="uid://b418iat257kfb" path="res://assets/models/environment/lab/interactables/SM_Cage_Anim.glb" id="1_wmog5"]
-[ext_resource type="Script" path="res://Scripts/cage.gd" id="2_cage"]
+[ext_resource type="Script" uid="uid://deh1ln1qqlkth" path="res://Scripts/cage.gd" id="1_uc3lg"]
 
-[node name="Cage" type="Node3D" unique_id=1817194571 node_paths=PackedStringArray("animation_player")]
-script = ExtResource("2_cage")
-animation_player = NodePath("SM_Cage_Anim2/AnimationPlayer")
+[sub_resource type="BoxShape3D" id="BoxShape3D_tk89v"]
+size = Vector3(1.24, 0.93, 1.24)
 
-[node name="SM_Cage_Anim2" parent="." unique_id=1338206998 instance=ExtResource("1_wmog5")]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_9qz3g"]
+albedo_color = Color(0.16, 0.17, 0.19, 1)
+roughness = 0.7
 
-[editable path="SM_Cage_Anim2"]
+[sub_resource type="BoxMesh" id="BoxMesh_6x92b"]
+material = SubResource("StandardMaterial3D_9qz3g")
+size = Vector3(1.24, 0.06, 1.24)
+
+[sub_resource type="BoxMesh" id="BoxMesh_rtl1c"]
+material = SubResource("StandardMaterial3D_9qz3g")
+size = Vector3(1.24, 0.06, 1.24)
+
+[sub_resource type="BoxMesh" id="BoxMesh_zvlt5"]
+material = SubResource("StandardMaterial3D_9qz3g")
+size = Vector3(0.06, 0.9, 0.06)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hj6yu"]
+albedo_color = Color(0.62, 0.65, 0.7, 1)
+metallic = 0.5
+roughness = 0.45
+
+[sub_resource type="BoxMesh" id="BoxMesh_zln6l"]
+material = SubResource("StandardMaterial3D_hj6yu")
+size = Vector3(0.035, 0.86, 0.035)
+
+[sub_resource type="BoxMesh" id="BoxMesh_rz0o8"]
+material = SubResource("StandardMaterial3D_hj6yu")
+size = Vector3(0.6, 0.035, 0.035)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_i8s3c"]
+albedo_color = Color(0.95, 0.72, 0.15, 1)
+metallic = 0.6
+roughness = 0.35
+
+[sub_resource type="BoxMesh" id="BoxMesh_ouhf7"]
+material = SubResource("StandardMaterial3D_i8s3c")
+size = Vector3(0.13, 0.17, 0.08)
+
+[sub_resource type="Animation" id="Animation_u7mvg"]
+resource_name = "Open"
+length = 0.6
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Model/Door:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.6),
+"transitions": PackedFloat32Array(0.5, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0, -1.74, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_u4h2p"]
+resource_name = "Unlock"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Model/Lock:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(2, 1),
+"update": 0,
+"values": [Vector3(0.31, 0.31, 0.64), Vector3(0.31, 0.04, 0.64)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_q72n2"]
+_data = {
+&"Open": SubResource("Animation_u7mvg"),
+&"Unlock": SubResource("Animation_u4h2p")
+}
+
+[node name="Cage" type="Node3D" unique_id=682853375 node_paths=PackedStringArray("animation_player")]
+script = ExtResource("1_uc3lg")
+animation_player = NodePath("AnimationPlayer")
+
+[node name="Model" type="Node3D" parent="." unique_id=1261306304]
+
+[node name="Body" type="StaticBody3D" parent="Model" unique_id=1728091078]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.465, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Model/Body" unique_id=165900005]
+shape = SubResource("BoxShape3D_tk89v")
+
+[node name="Base" type="MeshInstance3D" parent="Model" unique_id=554150423]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03, 0)
+mesh = SubResource("BoxMesh_6x92b")
+
+[node name="Roof" type="MeshInstance3D" parent="Model" unique_id=1472381559]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+mesh = SubResource("BoxMesh_rtl1c")
+
+[node name="Post0" type="MeshInstance3D" parent="Model" unique_id=1314496489]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.58, 0.45, 0.58)
+mesh = SubResource("BoxMesh_zvlt5")
+
+[node name="Post1" type="MeshInstance3D" parent="Model" unique_id=1157382933]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.58, 0.45, 0.58)
+mesh = SubResource("BoxMesh_zvlt5")
+
+[node name="Post2" type="MeshInstance3D" parent="Model" unique_id=481514171]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.58, 0.45, -0.58)
+mesh = SubResource("BoxMesh_zvlt5")
+
+[node name="Post3" type="MeshInstance3D" parent="Model" unique_id=804873687]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.58, 0.45, -0.58)
+mesh = SubResource("BoxMesh_zvlt5")
+
+[node name="Bar0" type="MeshInstance3D" parent="Model" unique_id=528508472]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.29, 0.45, -0.58)
+mesh = SubResource("BoxMesh_zln6l")
+
+[node name="Bar1" type="MeshInstance3D" parent="Model" unique_id=184859584]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, -0.58)
+mesh = SubResource("BoxMesh_zln6l")
+
+[node name="Bar2" type="MeshInstance3D" parent="Model" unique_id=733262051]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.29, 0.45, -0.58)
+mesh = SubResource("BoxMesh_zln6l")
+
+[node name="Bar3" type="MeshInstance3D" parent="Model" unique_id=936509015]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.58, 0.45, -0.29)
+mesh = SubResource("BoxMesh_zln6l")
+
+[node name="Bar4" type="MeshInstance3D" parent="Model" unique_id=1859549388]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.58, 0.45, -0.29)
+mesh = SubResource("BoxMesh_zln6l")
+
+[node name="Bar5" type="MeshInstance3D" parent="Model" unique_id=513552060]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.58, 0.45, 0)
+mesh = SubResource("BoxMesh_zln6l")
+
+[node name="Bar6" type="MeshInstance3D" parent="Model" unique_id=1548523650]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.58, 0.45, 0)
+mesh = SubResource("BoxMesh_zln6l")
+
+[node name="Bar7" type="MeshInstance3D" parent="Model" unique_id=1693557576]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.58, 0.45, 0.29)
+mesh = SubResource("BoxMesh_zln6l")
+
+[node name="Bar8" type="MeshInstance3D" parent="Model" unique_id=1983726598]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.58, 0.45, 0.29)
+mesh = SubResource("BoxMesh_zln6l")
+
+[node name="Bar9" type="MeshInstance3D" parent="Model" unique_id=1112023459]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3, 0.45, 0.58)
+mesh = SubResource("BoxMesh_zln6l")
+
+[node name="Door" type="Node3D" parent="Model" unique_id=2056605700]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.28, 0.45, 0.6)
+
+[node name="DoorBar0" type="MeshInstance3D" parent="Model/Door" unique_id=1381920389]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.02, 0, 0)
+mesh = SubResource("BoxMesh_zln6l")
+
+[node name="DoorBar1" type="MeshInstance3D" parent="Model/Door" unique_id=2009946688]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2, 0, 0)
+mesh = SubResource("BoxMesh_zln6l")
+
+[node name="DoorBar2" type="MeshInstance3D" parent="Model/Door" unique_id=1556899375]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.4, 0, 0)
+mesh = SubResource("BoxMesh_zln6l")
+
+[node name="DoorBar3" type="MeshInstance3D" parent="Model/Door" unique_id=912947278]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.56, 0, 0)
+mesh = SubResource("BoxMesh_zln6l")
+
+[node name="DoorTop" type="MeshInstance3D" parent="Model/Door" unique_id=1054621849]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.29, 0.33, 0)
+mesh = SubResource("BoxMesh_rz0o8")
+
+[node name="DoorBottom" type="MeshInstance3D" parent="Model/Door" unique_id=1252597377]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.29, -0.33, 0)
+mesh = SubResource("BoxMesh_rz0o8")
+
+[node name="Lock" type="MeshInstance3D" parent="Model" unique_id=443155825]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.31, 0.31, 0.64)
+mesh = SubResource("BoxMesh_ouhf7")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=999965712]
+libraries/ = SubResource("AnimationLibrary_q72n2")

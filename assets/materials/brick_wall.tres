@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bs8rt6x7mjkil"]
+
+[ext_resource type="Texture2D" uid="uid://diexb6y5dfxyn" path="res://assets/textures/red_brick_03_diff_1k.jpg" id="1_dearp"]
+
+[resource]
+albedo_texture = ExtResource("1_dearp")
+roughness = 0.95
+uv1_scale = Vector3(0.5, 0.5, 0.5)
+uv1_triplanar = true
+uv1_world_triplanar = true

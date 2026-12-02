@@ -1,25 +1,38 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://g3okvmks6pn4"]
 
-[ext_resource type="Script" path="res://Scripts/hud.gd" id="1_hud"]
+[ext_resource type="Script" uid="uid://da6e4mjb3ti1x" path="res://Scripts/hud.gd" id="1_pqgln"]
+[ext_resource type="Texture2D" uid="uid://cg5fed6ixsf5c" path="res://assets/ui/icons/rat.png" id="2_h5bm1"]
+[ext_resource type="Texture2D" uid="uid://du4cctvj3rw6w" path="res://assets/ui/icons/key.png" id="3_efuv4"]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dialogue"]
+[sub_resource type="SystemFont" id="SystemFont_5vilp"]
+font_names = PackedStringArray("Comic Sans MS", "Comic Neue")
+font_italic = true
+
+[sub_resource type="SystemFont" id="SystemFont_comic"]
+font_names = PackedStringArray("Comic Sans MS", "Comic Neue")
+
+[sub_resource type="Theme" id="Theme_gfse8"]
+default_font = SubResource("SystemFont_comic")
+RichTextLabel/fonts/italics_font = SubResource("SystemFont_5vilp")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5tc28"]
 bg_color = Color(0.05, 0.06, 0.1, 0.88)
 corner_radius_top_left = 6
 corner_radius_top_right = 6
 corner_radius_bottom_right = 6
 corner_radius_bottom_left = 6
 
-[node name="HUD" type="CanvasLayer"]
-script = ExtResource("1_hud")
+[node name="HUD" type="CanvasLayer" unique_id=105840195]
+script = ExtResource("1_pqgln")
 
-[node name="Flash" type="ColorRect" parent="."]
+[node name="Flash" type="ColorRect" parent="." unique_id=808335123]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 mouse_filter = 2
 color = Color(1, 0.1, 0.1, 0)
 
-[node name="Crosshair" type="ColorRect" parent="."]
+[node name="Crosshair" type="ColorRect" parent="." unique_id=1023666106]
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
@@ -31,27 +44,45 @@ offset_right = 3.0
 offset_bottom = 3.0
 mouse_filter = 2
 
-[node name="RatCount" type="Label" parent="."]
+[node name="RatIcon" type="TextureRect" parent="." unique_id=124289995]
+offset_left = 18.0
+offset_top = 12.0
+offset_right = 66.0
+offset_bottom = 60.0
+texture = ExtResource("2_h5bm1")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="KeyIcon" type="TextureRect" parent="." unique_id=2114363518]
 offset_left = 24.0
+offset_top = 60.0
+offset_right = 60.0
+offset_bottom = 96.0
+texture = ExtResource("3_efuv4")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="RatCount" type="Label" parent="." unique_id=705272146]
+offset_left = 72.0
 offset_top = 16.0
 offset_right = 300.0
 offset_bottom = 60.0
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_constants/outline_size = 8
 theme_override_font_sizes/font_size = 30
-text = "Rats x0"
+text = "x0"
 
-[node name="KeyCount" type="Label" parent="."]
-offset_left = 24.0
+[node name="KeyCount" type="Label" parent="." unique_id=2118479432]
+offset_left = 72.0
 offset_top = 58.0
 offset_right = 300.0
 offset_bottom = 96.0
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_constants/outline_size = 8
 theme_override_font_sizes/font_size = 24
-text = "Keys x0"
+text = "x0"
 
-[node name="Prompt" type="Label" parent="."]
+[node name="Prompt" type="Label" parent="." unique_id=1029701420]
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
@@ -66,45 +97,57 @@ theme_override_constants/outline_size = 8
 theme_override_font_sizes/font_size = 22
 horizontal_alignment = 1
 
-[node name="Dialogue" type="PanelContainer" parent="."]
-anchors_preset = 12
+[node name="Dialogue" type="PanelContainer" parent="." unique_id=144252013]
+anchors_preset = -1
 anchor_left = 0.12
 anchor_top = 1.0
 anchor_right = 0.88
 anchor_bottom = 1.0
 offset_top = -180.0
 offset_bottom = -36.0
-theme_override_styles/panel = SubResource("StyleBoxFlat_dialogue")
+grow_vertical = 0
+theme = SubResource("Theme_gfse8")
+theme_override_styles/panel = SubResource("StyleBoxFlat_5tc28")
 
-[node name="Margin" type="MarginContainer" parent="Dialogue"]
+[node name="Margin" type="MarginContainer" parent="Dialogue" unique_id=157214080]
 layout_mode = 2
 theme_override_constants/margin_left = 24
 theme_override_constants/margin_top = 12
 theme_override_constants/margin_right = 24
 theme_override_constants/margin_bottom = 12
 
-[node name="Cols" type="HBoxContainer" parent="Dialogue/Margin"]
+[node name="Cols" type="HBoxContainer" parent="Dialogue/Margin" unique_id=316434052]
 layout_mode = 2
 theme_override_constants/separation = 18
 
-[node name="Portrait" type="TextureRect" parent="Dialogue/Margin/Cols"]
+[node name="Portrait" type="TextureRect" parent="Dialogue/Margin/Cols" unique_id=261909037]
 custom_minimum_size = Vector2(110, 110)
 layout_mode = 2
 size_flags_vertical = 4
 expand_mode = 1
 stretch_mode = 5
 
-[node name="Rows" type="VBoxContainer" parent="Dialogue/Margin/Cols"]
+[node name="Rows" type="VBoxContainer" parent="Dialogue/Margin/Cols" unique_id=1709542404]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="Speaker" type="Label" parent="Dialogue/Margin/Cols/Rows"]
+[node name="Speaker" type="Label" parent="Dialogue/Margin/Cols/Rows" unique_id=1632074572]
 layout_mode = 2
 theme_override_font_sizes/font_size = 22
 text = "Rat King"
 
-[node name="Line" type="RichTextLabel" parent="Dialogue/Margin/Cols/Rows"]
+[node name="Line" type="RichTextLabel" parent="Dialogue/Margin/Cols/Rows" unique_id=153710149]
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_font_sizes/normal_font_size = 22
+bbcode_enabled = true
 text = "..."
+fit_content = true
+scroll_active = false
+
+[node name="SkipHint" type="Label" parent="Dialogue/Margin/Cols/Rows" unique_id=161917839]
+modulate = Color(1, 1, 1, 0.55)
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "[E] skip"
+horizontal_alignment = 2

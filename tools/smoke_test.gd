@@ -26,6 +26,15 @@ func _initialize() -> void:
 	await wait(1.0)
 	var things := manager._level.get_node("Interactables")
 	check(manager._level.name == "Tutorial", "tutorial is the first area")
+	check(doors_closed(), "tutorial doors and gates start closed")
+	var hud := manager.hud as HUD
+	hud.say("Scientist", ["subject K-1 is OUT"], true, "cages")
+	hud.say("Rat King", ["they caged my guys??"], true, "cages")
+	check(hud.speaker_label.text == "Scientist" and hud._queue.size() == 1, "a trigger in the same room waits for the lines already playing")
+	hud.say("Rat King", ["spikes"], true, "bridge")
+	check(hud.line_label.get_parsed_text() == "spikes" and hud._queue.is_empty(), "a trigger in another room cuts in")
+	hud._queue.clear()
+	hud.dialogue.hide()
 	check(player.is_on_floor(), "player lands on the floor")
 	check(rat_manager.rat_total == 0, "player starts with no rats")
 
@@ -163,10 +172,14 @@ func _initialize() -> void:
 
 	# pipe to the hideout
 	move_player(Vector3(24, 1, 24.5))
+	await wait(0.5)
+	check(manager._level.name == "Tutorial" and player.hovered is UseSpot, "standing in a tube offers it instead of taking you through")
+	await use()
 	await wait(1.0)
-	check(manager._level.name == "Hideout", "the pipe leads to the hideout")
+	check(manager._level.name == "Hideout", "pressing E in the tube leads to the hideout")
 	check(rat_manager.rats_out[0].global_position.distance_to(player.global_position) < 3.0, "rats travel with the player")
 	move_player(Vector3(7, 1, 1.5))
+	await use()
 	await wait(1.0)
 	check(manager._level.name == "Hideout", "the final pipe is sealed")
 
@@ -175,15 +188,19 @@ func _initialize() -> void:
 		manager.go_to("res://Scenes/levels/%s.tscn" % zone[0])
 		await wait(1.0)
 		check(player.is_on_floor(), "%s loads and the player stands in it" % zone[0])
+		check(doors_closed(), "%s doors start closed" % zone[0])
 		var zone_lever := manager._level.get_node("Interactables/Lever") as Lever
 		var front := zone_lever.global_position + zone_lever.global_basis.z
 		move_player(Vector3(front.x, 2.4 if zone[2] == "left" else 0.9, front.z))
 		await wait(0.5)
 		check(player.hovered == zone_lever, "%s lever is usable from in front of it" % zone[0])
 		move_player(zone[1])
+		await use()
 		await wait(1.0)
 		check(manager._level.name == "Hideout" and manager.zones_done.has(zone[2]), "%s exit pipe returns to the hideout and marks the zone done" % zone[0])
+		check((manager.hud as HUD).prompt.text == "", "%s tube's [E] prompt is gone after going through" % zone[0])
 	move_player(Vector3(7, 1, 1.5))
+	await use()
 	await wait(1.0)
 	check(manager._level.name == "FinalZone" and player.is_on_floor(), "the final pipe opens once both zones are done")
 
@@ -215,7 +232,7 @@ func _initialize() -> void:
 	await wait(1.0)
 
 	# Giant Fist breaks the cracked wall into the hall
-	var cracked := get_nodes_in_group("breakable")
+	var cracked := get_nodes_in_group("breakable").filter(func(n: Node) -> bool: return n.name != "GlassCase")
 	check(cracked.size() == 2, "the final zone has two cracked walls")
 	move_player(Vector3(3, 1, 2.5))
 	await punch(cracked[0])
@@ -240,10 +257,13 @@ func _initialize() -> void:
 	await punch(cracked[1])
 	check(not is_instance_valid(cracked[1]), "Giant Fist breaks the second wall")
 
-	# the scientist blocks the way, the last rat comes out from behind him: 100 rats
+	# the scientist blocks the way, the last rat comes out from behind him and waits for Follow
 	move_player(Vector3(3, 1, -13))
 	await wait(5.0)
-	check(rat_manager.rat_total == 100, "the last rat joins from behind the scientist: 100 rats")
+	check(rat_manager.rat_total == 99 and not manager.last_rat_joined, "the last rat waits beside the scientist until Follow")
+	rat_manager.command(Rat_Manager.COMMAND.FOLLOW)
+	await wait(0.5)
+	check(rat_manager.rat_total == 100 and manager.last_rat_joined, "Follow brings the last rat over: 100 rats")
 	move_player(Vector3(3, 1, -15), false)
 	await wait(0.5)
 	check(player.global_position.z > -16.5, "the scientist blocks the way to the cheese")
@@ -252,15 +272,31 @@ func _initialize() -> void:
 	rat_manager.command(Rat_Manager.COMMAND.RATAZORD)
 	await wait(4.0)
 	check(get_nodes_in_group("scientist").is_empty() and manager.scientist_gone, "Ratazord smacks the scientist out of the way")
+	rat_manager.command(Rat_Manager.COMMAND.RATAZORD)
+	await wait(0.5)
+	check(rat_manager.get_children().any(func(n: Node) -> bool: return n is Node3D and n.top_level and n.scale.x > 1.0), "Ratazord can still be summoned after the scientist is gone")
+	await wait(2.0)
 
 	# take the cheese, bring it home, win (every time it's touched)
-	move_player(Vector3(3, 1, -19))
+	move_player(Vector3(3, 1, -17.9))  # next to the glass case, inside the pickup area
 	await wait(0.3)
-	check(manager.has_cheese, "touching the cheese takes it")
+	check(not manager.has_cheese, "the glass case keeps the cheese out of reach")
+	var glass := manager._level.get_node("Geometry/CheeseCase/GlassCase") as Node3D
+	await use()
+	check(not manager.has_cheese, "E can't take the cheese through the glass")
+	await punch(glass)
+	check(not is_instance_valid(glass) and not manager.has_cheese, "Giant Fist shatters the glass case")
+	await use()
+	check(manager.has_cheese, "E takes the cheese once the glass is gone")
 	manager.go_to("res://Scenes/levels/hideout.tscn", "FromTutorial")
 	await wait(0.3)
 	move_player(Vector3(7, 1, 8.1))  # inside the trophy trigger, just off the table
 	await wait(0.3)
+	check(not manager.won, "walking up to the cheese doesn't win by itself")
+	(manager.hud as HUD).say("Rat King", ["a line in the way"], true)
+	await use(false)
+	check(not manager.won and not manager.hud.dialogue.visible, "E skips a dialogue line before it uses anything")
+	await use()
 	check(manager.won and paused, "the cheese on the hideout table shows the win screen")
 	paused = false
 	for node in manager.get_children():
@@ -269,12 +305,32 @@ func _initialize() -> void:
 	move_player(Vector3(7, 1, 11))
 	await wait(0.3)
 	move_player(Vector3(7, 1, 8.1))
-	await wait(0.3)
+	await use()
 	check(paused, "touching the cheese again shows the win screen again")
 	paused = false
 
 	print("smoke test: %d failure(s)" % failures)
 	quit(failures)
+
+
+# Presses E. The dialogue box gets it first, as in the game (HUD._input runs before the
+# player's input). Headless runs can't capture the mouse, which the player's own input needs,
+# so the rest calls the hovered thing directly. With `clear_dialogue`, any line still showing
+# is closed first.
+func use(clear_dialogue := true) -> void:
+	var hud := manager.hud as HUD
+	if clear_dialogue:
+		hud._queue.clear()
+		hud.dialogue.hide()
+	await wait(0.3)  # trigger areas need a few physics steps to see the player
+	var e := InputEventAction.new()
+	e.action = "interact"
+	e.pressed = true
+	var skipped := hud.dialogue.visible
+	hud._input(e)
+	if not skipped and is_instance_valid(player.hovered):
+		player.hovered.interact(player)
+	await wait(0.2)
 
 
 func move_player(pos: Vector3, mark_safe := true) -> void:
@@ -302,6 +358,22 @@ func press_esc() -> void:
 
 func wait(seconds: float) -> void:
 	await create_timer(seconds, true, true).timeout
+
+
+# Every door in the current level is shut: closed in code and its leaves really in the closed spot.
+func doors_closed() -> bool:
+	for door in manager._level.find_children("*", "Node3D", true, false):
+		if not door.has_method("_all_satisfied"):
+			continue
+		if door.is_open:
+			return false
+		var left := door.find_child("Door_Leaf_L", true, false) as Node3D
+		if left and absf(left.position.x + 0.3) > 0.01:
+			return false
+		var leaf := door.find_child("Gate_Leaf", true, false) as Node3D
+		if leaf and leaf.position.y > 0.01:
+			return false
+	return true
 
 
 func check(ok: bool, what: String) -> void:

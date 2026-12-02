@@ -1,24 +1,24 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://2h8obds8f71j"]
 
-[ext_resource type="PackedScene" path="res://assets/models/environment/lab/architecture/floors/SM_Floor_2x2.glb" id="1_w8mfx"]
-[ext_resource type="PackedScene" path="res://assets/models/environment/lab/architecture/walls/SM_Wall_2x3.glb" id="2_150ej"]
-[ext_resource type="PackedScene" path="res://assets/models/environment/hideout/architecture/tubes/SM_Hide_TubeWall_6x4.glb" id="3_kxbuf"]
-[ext_resource type="PackedScene" path="res://assets/models/environment/hideout/architecture/tubes/SM_Hide_Tube_Final_Sealed.glb" id="4_a3nqa"]
-[ext_resource type="PackedScene" path="res://assets/models/environment/lab/architecture/walls/SM_Wall_Breakable_2x3.glb" id="5_ax6jo"]
-[ext_resource type="PackedScene" path="res://assets/models/environment/hideout/furniture/SM_Hide_Cheese_Table.glb" id="6_h0da0"]
-[ext_resource type="PackedScene" path="res://assets/models/environment/lab/architecture/ceilings/SM_Ceiling_2x2.glb" id="7_osknm"]
-[ext_resource type="PackedScene" path="res://assets/models/environment/hideout/signage/SM_Hide_Sign_Plank_Red.glb" id="8_8rfhi"]
-[ext_resource type="Script" path="res://Scripts/hazard.gd" id="9_8yexo"]
-[ext_resource type="PackedScene" path="res://assets/models/environment/lab/hazards/SM_ElectricFloor_2x2.glb" id="10_x5k40"]
-[ext_resource type="PackedScene" path="res://assets/models/environment/lab/signage/signs/SM_Sign_Electric.glb" id="11_m0820"]
-[ext_resource type="PackedScene" path="res://assets/models/cheese.glb" id="12_5bpbx"]
-[ext_resource type="PackedScene" path="res://assets/models/characters/scientist/SK_Scientist.glb" id="13_sqi2q"]
-[ext_resource type="PackedScene" path="res://Scenes/rats.tscn" id="14_lyxbn"]
-[ext_resource type="Script" path="res://Scripts/pipe.gd" id="15_4sgou"]
-[ext_resource type="Script" path="res://Scripts/dialogue_trigger.gd" id="16_fqha4"]
-[ext_resource type="Script" path="res://Scripts/cheese_pickup.gd" id="17_3ih6a"]
-[ext_resource type="Script" path="res://Scripts/final_encounter.gd" id="18_c2bj7"]
-[ext_resource type="PackedScene" path="res://assets/models/environment/lab/lighting/SM_Light_Fluorescent_1.2m.glb" id="19_ngmi2"]
+[ext_resource type="PackedScene" uid="uid://diwk7o0oh8vpc" path="res://assets/models/environment/lab/architecture/floors/SM_Floor_2x2.glb" id="1_w8mfx"]
+[ext_resource type="PackedScene" uid="uid://b6g2pq0i8u6nm" path="res://assets/models/environment/lab/architecture/walls/SM_Wall_2x3.glb" id="2_150ej"]
+[ext_resource type="PackedScene" path="res://Scenes/props/lab_tube_wall.tscn" id="3_kxbuf"]
+[ext_resource type="PackedScene" uid="uid://byxbfd8bf5632" path="res://assets/models/environment/hideout/architecture/tubes/SM_Hide_Tube_Final_Sealed.glb" id="4_a3nqa"]
+[ext_resource type="PackedScene" uid="uid://mmxlyiygfslw" path="res://assets/models/environment/lab/architecture/walls/SM_Wall_Breakable_2x3.glb" id="5_ax6jo"]
+[ext_resource type="PackedScene" path="res://Scenes/props/cheese_case.tscn" id="6_h0da0"]
+[ext_resource type="PackedScene" uid="uid://5iddsuaflilr" path="res://assets/models/environment/lab/architecture/ceilings/SM_Ceiling_2x2.glb" id="7_osknm"]
+[ext_resource type="Script" uid="uid://b2chiv6fqd24u" path="res://Scripts/hazard.gd" id="9_8yexo"]
+[ext_resource type="PackedScene" uid="uid://b0o62d4rjq4el" path="res://assets/models/environment/lab/hazards/SM_ElectricFloor_2x2.glb" id="10_x5k40"]
+[ext_resource type="PackedScene" uid="uid://eos0hgxmrd0" path="res://assets/models/cheese.glb" id="12_5bpbx"]
+[ext_resource type="PackedScene" uid="uid://dpbcf73g6yop7" path="res://assets/models/characters/scientist/SK_Scientist.glb" id="13_sqi2q"]
+[ext_resource type="PackedScene" uid="uid://qpr767ijtdi1" path="res://Scenes/rats.tscn" id="14_lyxbn"]
+[ext_resource type="Script" uid="uid://dtjdq3lifksnl" path="res://Scripts/pipe.gd" id="15_4sgou"]
+[ext_resource type="Script" uid="uid://cyjixu3401aky" path="res://Scripts/dialogue_trigger.gd" id="16_fqha4"]
+[ext_resource type="Script" uid="uid://dccterbatm0qj" path="res://Scripts/cheese_pickup.gd" id="17_3ih6a"]
+[ext_resource type="Script" uid="uid://bhpujm11pil68" path="res://Scripts/final_encounter.gd" id="18_c2bj7"]
+[ext_resource type="PackedScene" uid="uid://bdke4lvrejdke" path="res://assets/models/environment/lab/lighting/SM_Light_Fluorescent_1.2m.glb" id="19_ngmi2"]
+[ext_resource type="Material" path="res://assets/materials/pipe.tres" id="18_3y456"]
+[ext_resource type="PackedScene" path="res://Scenes/props/toxic_sign.tscn" id="19_8m8tj"]
 
 [sub_resource type="NavigationMesh" id="NavigationMesh_4m6hp"]
 vertices = PackedVector3Array(5.63, 0.28, -19.62, 3.8799999, 0.28, -19.62, 4.13, 0.28, -18.62, 1.88, 0.28, -18.62, 2.1299999, 0.28, -19.62, 0.37999997, 0.28, -19.62, 3.3799999, 0.28, -17.87, 5.63, 0.28, -12.370001, 2.6299999, 0.28, -17.87, 0.37999997, 0.28, -12.370001, 2.3799999, 1.28, -19.62, 2.3799999, 1.28, -18.37, 3.6299999, 1.28, -18.37, 3.6299999, 1.28, -19.62, 0.37999997, 0.28, -11.620001, 0.37999997, 0.28, -10.120001, 5.63, 0.28, -10.120001, 5.63, 0.28, -11.620001, 0.37999997, 0.28, -1.8700008, 0.37999997, 0.28, -0.37000084, 5.63, 0.28, -0.37000084, 5.63, 0.28, -1.8700008, 0.37999997, 0.28, 5.379999, 1.63, 0.28, 5.379999, 1.63, 0.28, 4.379999, 0.37999997, 0.28, 0.37999916, 4.38, 0.28, 4.379999, 4.38, 0.28, 5.379999, 5.63, 0.28, 5.379999, 5.63, 0.28, 0.37999916, 1.63, 3.03, 4.879999, 1.88, 3.03, 5.379999, 4.38, 3.03, 5.129999, 3.0049999, 3.53, 5.004999, 2.3799999, 1.03, 7.379999, 3.8799999, 1.28, 7.379999, 3.8799999, 1.28, 5.379999, 2.1299999, 1.28, 5.379999, 3.0049999, 0.78, 5.379999, 1.88, 3.03, 6.629999, 1.88, 3.03, 7.629999, 4.13, 3.03, 7.629999, 4.13, 3.03, 6.629999, 3.0049999, 3.28, 6.629999, 3.0049999, 3.28, 7.629999)
@@ -27,6 +27,14 @@ geometry_parsed_geometry_type = 1
 geometry_collision_mask = 1
 agent_height = 0.5
 agent_radius = 0.25
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_u8wxw"]
+albedo_color = Color(0.86, 0.88, 0.91, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_acxlm"]
+material = SubResource("StandardMaterial3D_u8wxw")
+size = Vector3(2.04, 0.2, 0.3)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_tp1px"]
 size = Vector3(1.9, 0.5, 1.9)
@@ -366,14 +374,25 @@ transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 3, 0
 [node name="SM_Hide_Tube_Final_Sealed" parent="Geometry" unique_id=109561200 instance=ExtResource("4_a3nqa")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 3, 0, 6)
 
+[node name="SM_Hide_Tube_Final_Sealed" parent="Geometry/SM_Hide_Tube_Final_Sealed" index="0" unique_id=1321889706]
+material_override = ExtResource("18_3y456")
+
 [node name="SM_Wall_Breakable_2x3" parent="Geometry" unique_id=1986272492 groups=["breakable"] instance=ExtResource("5_ax6jo")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 0)
 
 [node name="SM_Wall_Breakable_2x4" parent="Geometry" unique_id=1545130569 groups=["breakable"] instance=ExtResource("5_ax6jo")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -12)
 
-[node name="SM_Hide_Cheese_Table" parent="Geometry" unique_id=364381751 instance=ExtResource("6_h0da0")]
+[node name="CheeseCase" parent="Geometry" unique_id=364381751 instance=ExtResource("6_h0da0")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -19)
+
+[node name="Lintel1" type="MeshInstance3D" parent="Geometry" unique_id=657331596]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 3, 0)
+mesh = SubResource("BoxMesh_acxlm")
+
+[node name="Lintel2" type="MeshInstance3D" parent="Geometry" unique_id=162662462]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 3, -12)
+mesh = SubResource("BoxMesh_acxlm")
 
 [node name="Ceilings" type="Node3D" parent="." unique_id=977742681]
 
@@ -496,16 +515,13 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 4.5, -13)
 
 [node name="Interactables" type="Node3D" parent="." unique_id=917118442]
 
-[node name="SM_Hide_Sign_Plank_Red2" parent="Interactables" unique_id=6237005 instance=ExtResource("8_8rfhi")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 3, 3.75, 5.66)
-
 [node name="Area3D" type="Area3D" parent="Interactables" unique_id=1492772678]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -9)
 collision_layer = 0
 collision_mask = 6
 script = ExtResource("9_8yexo")
 
-[node name="@CollisionShape3D@78" type="CollisionShape3D" parent="Interactables/Area3D" unique_id=341137711]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Interactables/Area3D" unique_id=341137711]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, 0)
 shape = SubResource("BoxShape3D_tp1px")
 
@@ -517,7 +533,7 @@ collision_layer = 0
 collision_mask = 6
 script = ExtResource("9_8yexo")
 
-[node name="@CollisionShape3D@79" type="CollisionShape3D" parent="Interactables/Area3D2" unique_id=229956728]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Interactables/Area3D2" unique_id=229956728]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, 0)
 shape = SubResource("BoxShape3D_bar38")
 
@@ -529,7 +545,7 @@ collision_layer = 0
 collision_mask = 6
 script = ExtResource("9_8yexo")
 
-[node name="@CollisionShape3D@80" type="CollisionShape3D" parent="Interactables/Area3D3" unique_id=938663568]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Interactables/Area3D3" unique_id=938663568]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, 0)
 shape = SubResource("BoxShape3D_iei0k")
 
@@ -541,7 +557,7 @@ collision_layer = 0
 collision_mask = 6
 script = ExtResource("9_8yexo")
 
-[node name="@CollisionShape3D@81" type="CollisionShape3D" parent="Interactables/Area3D4" unique_id=1724795266]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Interactables/Area3D4" unique_id=1724795266]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, 0)
 shape = SubResource("BoxShape3D_nokl6")
 
@@ -553,7 +569,7 @@ collision_layer = 0
 collision_mask = 6
 script = ExtResource("9_8yexo")
 
-[node name="@CollisionShape3D@82" type="CollisionShape3D" parent="Interactables/Area3D5" unique_id=894686682]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Interactables/Area3D5" unique_id=894686682]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, 0)
 shape = SubResource("BoxShape3D_4vxo2")
 
@@ -565,7 +581,7 @@ collision_layer = 0
 collision_mask = 6
 script = ExtResource("9_8yexo")
 
-[node name="@CollisionShape3D@83" type="CollisionShape3D" parent="Interactables/Area3D6" unique_id=2028816598]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Interactables/Area3D6" unique_id=2028816598]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, 0)
 shape = SubResource("BoxShape3D_ps6qr")
 
@@ -577,7 +593,7 @@ collision_layer = 0
 collision_mask = 6
 script = ExtResource("9_8yexo")
 
-[node name="@CollisionShape3D@84" type="CollisionShape3D" parent="Interactables/Area3D7" unique_id=1564468670]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Interactables/Area3D7" unique_id=1564468670]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, 0)
 shape = SubResource("BoxShape3D_mos7d")
 
@@ -589,7 +605,7 @@ collision_layer = 0
 collision_mask = 6
 script = ExtResource("9_8yexo")
 
-[node name="@CollisionShape3D@85" type="CollisionShape3D" parent="Interactables/Area3D8" unique_id=795817413]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Interactables/Area3D8" unique_id=795817413]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, 0)
 shape = SubResource("BoxShape3D_se1lq")
 
@@ -601,7 +617,7 @@ collision_layer = 0
 collision_mask = 6
 script = ExtResource("9_8yexo")
 
-[node name="@CollisionShape3D@86" type="CollisionShape3D" parent="Interactables/Area3D9" unique_id=320426560]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Interactables/Area3D9" unique_id=320426560]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, 0)
 shape = SubResource("BoxShape3D_ablwc")
 
@@ -613,7 +629,7 @@ collision_layer = 0
 collision_mask = 6
 script = ExtResource("9_8yexo")
 
-[node name="@CollisionShape3D@87" type="CollisionShape3D" parent="Interactables/Area3D10" unique_id=1977470336]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Interactables/Area3D10" unique_id=1977470336]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, 0)
 shape = SubResource("BoxShape3D_8fase")
 
@@ -625,7 +641,7 @@ collision_layer = 0
 collision_mask = 6
 script = ExtResource("9_8yexo")
 
-[node name="@CollisionShape3D@88" type="CollisionShape3D" parent="Interactables/Area3D11" unique_id=818025930]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Interactables/Area3D11" unique_id=818025930]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, 0)
 shape = SubResource("BoxShape3D_iwm7d")
 
@@ -637,17 +653,17 @@ collision_layer = 0
 collision_mask = 6
 script = ExtResource("9_8yexo")
 
-[node name="@CollisionShape3D@89" type="CollisionShape3D" parent="Interactables/Area3D12" unique_id=1265420652]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Interactables/Area3D12" unique_id=1265420652]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, 0)
 shape = SubResource("BoxShape3D_0nx5a")
 
 [node name="SM_ElectricFloor_2x2" parent="Interactables/Area3D12" unique_id=301214918 instance=ExtResource("10_x5k40")]
 
-[node name="SM_Sign_Electric2" parent="Interactables" unique_id=1162176047 instance=ExtResource("11_m0820")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.13, 1.5, -1)
+[node name="ToxicSign" parent="Interactables" unique_id=1936915735 instance=ExtResource("19_8m8tj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 2.7, -19.86)
 
 [node name="Cheese" parent="Interactables" unique_id=2099149612 instance=ExtResource("12_5bpbx")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.5, 1.09, -19)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.5, 1.05, -19)
 
 [node name="Scientist" parent="Interactables" unique_id=286414114 groups=["scientist"] instance=ExtResource("13_sqi2q")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -17)
@@ -656,7 +672,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -17)
 collision_layer = 16
 collision_mask = 0
 
-[node name="@CollisionShape3D@93" type="CollisionShape3D" parent="Interactables/Scientist/Guard" unique_id=1739248435]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Interactables/Scientist/Guard" unique_id=1739248435]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 shape = SubResource("BoxShape3D_khd66")
 
@@ -676,7 +692,7 @@ script = ExtResource("15_4sgou")
 target_level = "res://Scenes/levels/hideout.tscn"
 target_spawn = "FromFinal"
 
-[node name="@CollisionShape3D@76" type="CollisionShape3D" parent="Triggers/PipeToHideout" unique_id=1940712248]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Triggers/PipeToHideout" unique_id=1940712248]
 shape = SubResource("BoxShape3D_kxc3u")
 
 [node name="SayCrack" type="Area3D" parent="Triggers" unique_id=172605237]
@@ -685,8 +701,9 @@ collision_layer = 0
 collision_mask = 2
 script = ExtResource("16_fqha4")
 lines = PackedStringArray("cracked wall. a big enough fist goes right through that. [aim at the wall, Q, Fist]")
+room = "crack"
 
-[node name="@CollisionShape3D@77" type="CollisionShape3D" parent="Triggers/SayCrack" unique_id=1339093906]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Triggers/SayCrack" unique_id=1339093906]
 shape = SubResource("BoxShape3D_6h32r")
 
 [node name="SayHall" type="Area3D" parent="Triggers" unique_id=774088336]
@@ -695,8 +712,9 @@ collision_layer = 0
 collision_mask = 2
 script = ExtResource("16_fqha4")
 lines = PackedStringArray("floor\'s live the whole way. too long for a bridge. boys, gimme a ride. [Q, Vehicle. Follow gets off]")
+room = "hall"
 
-[node name="@CollisionShape3D@90" type="CollisionShape3D" parent="Triggers/SayHall" unique_id=1055472841]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Triggers/SayHall" unique_id=1055472841]
 shape = SubResource("BoxShape3D_28nj8")
 
 [node name="SayCrack2" type="Area3D" parent="Triggers" unique_id=1849287171]
@@ -705,18 +723,20 @@ collision_layer = 0
 collision_mask = 2
 script = ExtResource("16_fqha4")
 lines = PackedStringArray("another one. fist it.")
+room = "hall"
 
-[node name="@CollisionShape3D@91" type="CollisionShape3D" parent="Triggers/SayCrack2" unique_id=332262609]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Triggers/SayCrack2" unique_id=332262609]
 shape = SubResource("BoxShape3D_sj5om")
 
-[node name="CheesePickup" type="Area3D" parent="Triggers" unique_id=454107111 node_paths=PackedStringArray("cheese")]
+[node name="CheesePickup" type="Area3D" parent="Triggers" unique_id=454107111 node_paths=PackedStringArray("cheese", "glass_case")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 1, -19)
 collision_layer = 0
 collision_mask = 2
 script = ExtResource("17_3ih6a")
 cheese = NodePath("../../Interactables/Cheese")
+glass_case = NodePath("../../Geometry/CheeseCase/GlassCase")
 
-[node name="@CollisionShape3D@92" type="CollisionShape3D" parent="Triggers/CheesePickup" unique_id=159848988]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Triggers/CheesePickup" unique_id=159848988]
 shape = SubResource("BoxShape3D_4hncx")
 
 [node name="Encounter" type="Area3D" parent="Triggers" unique_id=1284970155 node_paths=PackedStringArray("last_rat")]
@@ -726,7 +746,7 @@ collision_mask = 2
 script = ExtResource("18_c2bj7")
 last_rat = NodePath("../../Rats/LastRat")
 
-[node name="@CollisionShape3D@95" type="CollisionShape3D" parent="Triggers/Encounter" unique_id=1826347863]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Triggers/Encounter" unique_id=1826347863]
 shape = SubResource("BoxShape3D_dt84v")
 
 [node name="Lights" type="Node3D" parent="." unique_id=1265124219]
@@ -799,5 +819,7 @@ transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 3, 1
 collision_layer = 8
 collision_mask = 0
 
-[node name="@CollisionShape3D@75" type="CollisionShape3D" parent="CameraLidHideout" unique_id=814904457]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CameraLidHideout" unique_id=814904457]
 shape = SubResource("BoxShape3D_ncr6g")
+
+[editable path="Geometry/SM_Hide_Tube_Final_Sealed"]

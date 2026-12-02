@@ -8,7 +8,6 @@ size = Vector3(0.23493958, 0.20831299, 0.66937256)
 
 [node name="Rats" type="CharacterBody3D" unique_id=212088718 groups=["rats"]]
 collision_layer = 4
-collision_mask = 1
 script = ExtResource("1_fbwu5")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1681016035]
@@ -19,7 +18,7 @@ shape = SubResource("BoxShape3D_0bjeg")
 
 [node name="SK_Rat_E" parent="Visuals" unique_id=984339698 instance=ExtResource("2_ur0u6")]
 
-[node name="Skeleton3D" parent="Visuals/SK_Rat_E/RIG_Rat_E" parent_id_path=PackedInt32Array(984339698, 1930882999) index="0" unique_id=328167261]
+[node name="Skeleton3D" parent="Visuals/SK_Rat_E/RIG_Rat_E" parent_id_path=PackedInt32Array(984339698, 178078465) index="0" unique_id=1805094621]
 bones/0/rotation = Quaternion(0, 0.7071068, 0.7071068, 0)
 bones/2/rotation = Quaternion(-3.0908623e-08, 0.7071068, -0.7071068, 3.0908623e-08)
 bones/3/rotation = Quaternion(0.7071068, 3.090862e-08, -3.090862e-08, 0.7071068)

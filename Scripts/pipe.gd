@@ -1,5 +1,5 @@
 extends Area3D
-# A sewage pipe mouth. Walking in takes the player (and the rats) to another area.
+# A sewage pipe mouth. Standing in it and pressing E takes the player (and the rats) to another area.
 
 @export_file("*.tscn") var target_level: String
 @export var target_spawn := "PlayerSpawn"  # name of a Marker3D in the target level
@@ -11,12 +11,10 @@ extends Area3D
 
 
 func _ready() -> void:
-	body_entered.connect(_on_body_entered)
+	UseSpot.attach(self, "Go through the tube", _travel)
 
 
-func _on_body_entered(body: Node3D) -> void:
-	if not body.is_in_group("player"):
-		return
+func _travel() -> void:
 	var manager := get_tree().get_first_node_in_group("level_manager") as Level_Manager
 	for zone in requires_zones:
 		if not manager.zones_done.has(zone):
@@ -24,4 +22,4 @@ func _on_body_entered(body: Node3D) -> void:
 			return
 	if completes_zone != "":
 		manager.zones_done[completes_zone] = true
-	manager.go_to.call_deferred(target_level, target_spawn)  # deferred: we are inside a physics callback
+	manager.go_to.call_deferred(target_level, target_spawn)  # deferred: the level is freed on the way out

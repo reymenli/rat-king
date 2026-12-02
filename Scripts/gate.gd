@@ -41,6 +41,12 @@ func _ready() -> void:
 		button.pressed.connect(_update)
 		button.released.connect(_update)
 
+	# Start in the right pose. The saved scene can hold the leaves anywhere (the sliding door
+	# scene had them open), so jump straight to the end of Open or Close.
+	is_open = _all_satisfied()
+	animation_player.play(open_animation if is_open else close_animation)
+	animation_player.seek(animation_player.current_animation_length, true)
+
 func _update() -> void:
 	var should_open := _all_satisfied()
 	if should_open == is_open:

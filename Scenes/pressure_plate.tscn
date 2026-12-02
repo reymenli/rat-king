@@ -16,7 +16,7 @@ label = NodePath("Label3D")
 
 [node name="SM_PressurePlate_Anim2" parent="." unique_id=1396073975 instance=ExtResource("1_u55f7")]
 
-[node name="Plate_Top" parent="SM_PressurePlate_Anim2/SM_PressurePlate_Anim" parent_id_path=PackedInt32Array(1396073975, 322496377) index="1" unique_id=907598585]
+[node name="Plate_Top" parent="SM_PressurePlate_Anim2/SM_PressurePlate_Anim" parent_id_path=PackedInt32Array(1396073975, 702182855) index="1" unique_id=1897782275]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.028, 0)
 
 [node name="PressedArea" type="Area3D" parent="." unique_id=1474510187]
@@ -27,7 +27,7 @@ collision_mask = 4
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.091552734, 0)
 shape = SubResource("BoxShape3D_wfdvh")
 
-[node name="Label3D" type="Label3D" parent="."]
+[node name="Label3D" type="Label3D" parent="." unique_id=1975822661]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7, 0)
 billboard = 1
 text = "0/1"

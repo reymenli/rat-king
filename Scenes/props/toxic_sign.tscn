@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://ctahgusmabrqx"]
+
+[ext_resource type="Texture2D" uid="uid://bo2dy37mrblog" path="res://assets/ui/signs/biohazard.svg" id="1_ly2fc"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8en92"]
+albedo_color = Color(0.05, 0.05, 0.05, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_gzvgs"]
+material = SubResource("StandardMaterial3D_8en92")
+size = Vector3(2.04, 1.59, 0.03)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ipyco"]
+albedo_color = Color(0.98, 0.8, 0.08, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_9trq8"]
+material = SubResource("StandardMaterial3D_ipyco")
+size = Vector3(1.9, 1.45, 0.04)
+
+[node name="ToxicSign" type="Node3D" unique_id=2063401491]
+
+[node name="Border" type="MeshInstance3D" parent="." unique_id=1495631827]
+mesh = SubResource("BoxMesh_gzvgs")
+
+[node name="Board" type="MeshInstance3D" parent="." unique_id=1332157667]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.01)
+mesh = SubResource("BoxMesh_9trq8")
+
+[node name="Symbol" type="Sprite3D" parent="." unique_id=569135113]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0.035)
+modulate = Color(0.05, 0.05, 0.05, 1)
+pixel_size = 0.0013
+texture = ExtResource("1_ly2fc")
+
+[node name="Title" type="Label3D" parent="." unique_id=1497968801]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.38, 0.035)
+pixel_size = 0.004
+modulate = Color(0.05, 0.05, 0.05, 1)
+outline_modulate = Color(0.05, 0.05, 0.05, 1)
+text = "TOXIC CHEESE"
+font_size = 64
+outline_size = 8
+
+[node name="Small" type="Label3D" parent="." unique_id=972191753]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.56, 0.035)
+pixel_size = 0.004
+modulate = Color(0.05, 0.05, 0.05, 1)
+outline_modulate = Color(0.05, 0.05, 0.05, 1)
+text = "MUTAGENIC. DO NOT EAT."
+font_size = 30
+outline_size = 4

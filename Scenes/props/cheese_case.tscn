@@ -1,0 +1,82 @@
+[gd_scene format=3 uid="uid://dff1y7owsddpa"]
+
+[ext_resource type="Script" uid="uid://bh2jsw8hu82km" path="res://Scripts/glass_case.gd" id="1_oi9yt"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qa46z"]
+albedo_color = Color(0.36, 0.39, 0.44, 1)
+metallic = 0.6
+roughness = 0.4
+
+[sub_resource type="BoxMesh" id="BoxMesh_u8r02"]
+material = SubResource("StandardMaterial3D_qa46z")
+size = Vector3(1.5, 0.8, 1.5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_266d1"]
+size = Vector3(1.5, 0.8, 1.5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_zz3rj"]
+size = Vector3(1.3, 0.75, 1.3)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_d5iul"]
+transparency = 1
+cull_mode = 2
+albedo_color = Color(0.75, 0.92, 1, 0.22)
+metallic_specular = 1.0
+roughness = 0.05
+
+[sub_resource type="BoxMesh" id="BoxMesh_xl966"]
+material = SubResource("StandardMaterial3D_d5iul")
+size = Vector3(1.3, 0.75, 1.3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_v1hz4"]
+material = SubResource("StandardMaterial3D_qa46z")
+size = Vector3(0.05, 0.75, 0.05)
+
+[sub_resource type="BoxMesh" id="BoxMesh_lhmbx"]
+material = SubResource("StandardMaterial3D_qa46z")
+size = Vector3(1.34, 0.05, 1.34)
+
+[node name="CheeseCase" type="Node3D" unique_id=1981501856]
+
+[node name="Pedestal" type="StaticBody3D" parent="." unique_id=642135701]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0)
+
+[node name="Mesh" type="MeshInstance3D" parent="Pedestal" unique_id=1640732034]
+mesh = SubResource("BoxMesh_u8r02")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Pedestal" unique_id=1819420466]
+shape = SubResource("BoxShape3D_266d1")
+
+[node name="GlassCase" type="Node3D" parent="." unique_id=399166836 groups=["breakable"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.81, 0)
+script = ExtResource("1_oi9yt")
+
+[node name="Body" type="StaticBody3D" parent="GlassCase" unique_id=1577718111]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.375, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="GlassCase/Body" unique_id=621663817]
+shape = SubResource("BoxShape3D_zz3rj")
+
+[node name="Glass" type="MeshInstance3D" parent="GlassCase" unique_id=860621267]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.375, 0)
+mesh = SubResource("BoxMesh_xl966")
+
+[node name="Post1" type="MeshInstance3D" parent="GlassCase" unique_id=2024645243]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.65, 0.375, 0.65)
+mesh = SubResource("BoxMesh_v1hz4")
+
+[node name="Post2" type="MeshInstance3D" parent="GlassCase" unique_id=449774682]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.65, 0.375, 0.65)
+mesh = SubResource("BoxMesh_v1hz4")
+
+[node name="Post3" type="MeshInstance3D" parent="GlassCase" unique_id=470997202]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.65, 0.375, -0.65)
+mesh = SubResource("BoxMesh_v1hz4")
+
+[node name="Post4" type="MeshInstance3D" parent="GlassCase" unique_id=271790893]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.65, 0.375, -0.65)
+mesh = SubResource("BoxMesh_v1hz4")
+
+[node name="Lid" type="MeshInstance3D" parent="GlassCase" unique_id=1687780760]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.775, 0)
+mesh = SubResource("BoxMesh_lhmbx")

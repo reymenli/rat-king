@@ -1,0 +1,2 @@
+rat.png and key.png are "Rat" and "Old key" (3D) from Microsoft Fluent Emoji,
+https://github.com/microsoft/fluentui-emoji, MIT License (see LICENSE-fluentui-emoji.txt).

@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://nq20c6v8fbvx"]
+
+[ext_resource type="Material" path="res://assets/materials/brick_wall.tres" id="1_ybqrl"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_ivrj8"]
+material = ExtResource("1_ybqrl")
+size = Vector3(2, 3, 0.24)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_nrifm"]
+size = Vector3(2, 3, 0.24)
+
+[node name="BrickWall2x3" type="Node3D" unique_id=1880253407]
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1440565921]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
+mesh = SubResource("BoxMesh_ivrj8")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=663202529]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1442493677]
+shape = SubResource("BoxShape3D_nrifm")

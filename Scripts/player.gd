@@ -184,10 +184,18 @@ func _update_hover() -> void:
 		return
 	if is_instance_valid(hovered):
 		hovered.set_hovered(false)
+		hovered.tree_exiting.disconnect(_on_hovered_gone)
 	hovered = target
 	if hovered:
 		hovered.set_hovered(true)
+		hovered.tree_exiting.connect(_on_hovered_gone)
 	hover_changed.emit(hovered)
+
+
+# The hovered thing left the scene (a tube, with the level it was in): clear the HUD prompt.
+func _on_hovered_gone() -> void:
+	hovered = null
+	hover_changed.emit(null)
 
 # Interactables with a trigger area use that. The rest use plain distance.
 func _in_range(target: Interactable, distance: float, limit: float) -> bool:

@@ -17,6 +17,7 @@ const BRIDGE_RATS := 6
 const VEHICLE_RATS := 20
 const FIST_RATS := 30
 const RATAZORD_RATS := 100  # the last one joins in the final zone, from behind the scientist
+const RATAZORD_CHARGE := 8.0  # how far the mech charges when there's no scientist to smack
 const FIST_RANGE := 12.0
 const RAT_MODEL := preload("res://assets/models/characters/rats/SK_Rat_E.glb")
 var structures: Array[Rat_Structure] = []
@@ -200,7 +201,7 @@ func _fist() -> void:
 	tween.tween_property(fist, "global_position", start - forward * 0.4, 0.15)  # wind up
 	tween.tween_property(fist, "global_position", hit, 0.25).set_trans(Tween.TRANS_QUAD).set_ease(Tween.EASE_IN)
 	if wall:
-		tween.tween_callback(wall.queue_free)
+		tween.tween_callback(wall.shatter if wall.has_method("shatter") else wall.queue_free)
 	tween.tween_property(fist, "scale", Vector3.ZERO, 0.3)
 	tween.tween_callback(fist.queue_free)
 
@@ -217,41 +218,53 @@ func _breakable_under_crosshair() -> Node3D:
 
 
 # Ratazord: the finale. The rats pile up into a giant rat mech that charges the scientist
-# and smacks him out of the way of the cheese.
+# and smacks him out of the way of the cheese. With no scientist around (after the cutscene)
+# it still forms and charges at the crosshair, just for show.
 func _ratazord() -> void:
 	var scientist := get_tree().get_first_node_in_group("scientist") as Node3D
-	if scientist == null:
-		_say("Rat King", "not here. save it for the guy with the cheese.")
-		return
-	var target := scientist.global_position
+	var start := player.global_position - Vector3.UP * 0.85
+	var target: Vector3
+	if scientist:
+		target = scientist.global_position
+	else:
+		var aim: Vector3 = player.aim_point - start
+		aim.y = 0.0
+		target = start + aim.limit_length(RATAZORD_CHARGE)
+		if target.distance_to(start) < 1.3:  # aiming at the floor by your feet: charge straight ahead
+			var forward: Vector3 = -player.camera.global_basis.z
+			target = start + Vector3(forward.x, 0.0, forward.z).normalized() * RATAZORD_CHARGE
 	var mech := RAT_MODEL.instantiate() as Node3D
 	mech.top_level = true
 	add_child(mech)
-	var start := player.global_position - Vector3.UP * 0.85
 	mech.global_position = start
 	mech.scale = Vector3.ONE * 0.5
 	mech.look_at(Vector3(target.x, start.y, target.z), Vector3.UP, true)
 	(mech.get_node("AnimationPlayer") as AnimationPlayer).play("Run")
-	_say("Scientist", "wait. WAIT. that's not... that's not POSSIBLE--")
+	if scientist:
+		_say("Scientist", "wait. WAIT. that's not... that's not POSSIBLE--")
+	else:
+		_say("Rat King", "RATAZORD! ...yeah, i just like doin that.")
 	var stop := target + (start - target).normalized() * 1.2  # charge right up to him
 	var tween := create_tween()
 	tween.tween_property(mech, "scale", Vector3.ONE * 6.0, 0.8).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
 	tween.tween_property(mech, "global_position", Vector3(stop.x, start.y, stop.z), 0.6).set_trans(Tween.TRANS_QUAD).set_ease(Tween.EASE_IN)
-	tween.tween_callback(func() -> void:
-		var manager := get_tree().get_first_node_in_group("level_manager") as Level_Manager
-		if manager:
-			manager.scientist_gone = true
-		var away := (target - start).normalized() * 3.0 + Vector3.RIGHT * 6.0 + Vector3.UP * 4.0  # smacked sideways out of the way
-		var fly := create_tween().set_parallel()
-		fly.tween_property(scientist, "global_position", scientist.global_position + away, 0.9)
-		fly.tween_property(scientist, "rotation:z", scientist.rotation.z - TAU * 2.0, 0.9)
-		fly.chain().tween_callback(scientist.queue_free)
-		_say("Scientist", "NOOOOooo..."))
+	if scientist:
+		tween.tween_callback(func() -> void:
+			var manager := get_tree().get_first_node_in_group("level_manager") as Level_Manager
+			if manager:
+				manager.scientist_gone = true
+			var away := (target - start).normalized() * 3.0 + Vector3.RIGHT * 6.0 + Vector3.UP * 4.0  # smacked sideways out of the way
+			var fly := create_tween().set_parallel()
+			fly.tween_property(scientist, "global_position", scientist.global_position + away, 0.9)
+			fly.tween_property(scientist, "rotation:z", scientist.rotation.z - TAU * 2.0, 0.9)
+			fly.chain().tween_callback(scientist.queue_free)
+			_say("Scientist", "NOOOOooo..."))
 	tween.tween_interval(0.6)
 	tween.tween_property(mech, "scale", Vector3.ZERO, 0.4)
 	tween.tween_callback(mech.queue_free)
-	tween.tween_callback(func() -> void:
-		_say("Rat King", "that's what ya get, four-eyes. now... the cheese."))
+	if scientist:
+		tween.tween_callback(func() -> void:
+			_say("Rat King", "that's what ya get, four-eyes. now crack that glass. [Q, Giant Fist]"))
 
 
 func _on_ability_chosen(ability: COMMAND) -> void:

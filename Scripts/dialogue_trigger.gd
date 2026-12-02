@@ -1,9 +1,13 @@
 extends Area3D
 # Plays its lines in the dialogue box the first time the player walks through it.
+# Walking into a new one cuts off lines still playing from another room.
 # Played triggers are remembered on the Level_Manager, so coming back to an area doesn't replay them.
 
 @export var speaker := "Rat King"
 @export var lines: PackedStringArray
+## Triggers with the same room name don't cut each other off. Leave empty for a trigger
+## that should cut in on anything still playing.
+@export var room := ""
 
 
 func _ready() -> void:
@@ -25,5 +29,5 @@ func _seen() -> Dictionary:
 func _on_body_entered(body: Node3D) -> void:
 	if body.is_in_group("player"):
 		_seen()[_key()] = true
-		(get_tree().get_first_node_in_group("hud") as HUD).say(speaker, lines)
+		(get_tree().get_first_node_in_group("hud") as HUD).say(speaker, lines, true, room)
 		queue_free()

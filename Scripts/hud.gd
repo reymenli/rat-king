@@ -19,8 +19,11 @@ const PORTRAITS := {
 @onready var portrait: TextureRect = $Dialogue/Margin/Cols/Portrait
 
 var _player: CharacterBody3D
+var _hint := RegEx.create_from_string("\\[([^\\]]+)\\]")  # a control hint like [Q, Follow]
+const HINT_COLOR := Color(0.62, 0.95, 0.75)
 var _queue: Array = []  # [speaker, text] pairs waiting to be shown
 var _time_left := 0.0
+var _room := ""  # room of the trigger whose lines are playing
 
 
 func _ready() -> void:
@@ -43,11 +46,11 @@ func _ready() -> void:
 var _selected := 0
 
 func _show_rats(total: int) -> void:
-	rat_count.text = "Rats x%d" % total + ("  (%d tagged)" % _selected if _selected > 0 else "")
+	rat_count.text = "x%d" % total + ("  (%d tagged)" % _selected if _selected > 0 else "")
 
 
 func _show_keys(count: int) -> void:
-	key_count.text = "Keys x%d" % count
+	key_count.text = "x%d" % count
 
 
 func _show_prompt(target: Interactable) -> void:
@@ -59,12 +62,34 @@ func _flash_red() -> void:
 	create_tween().tween_property(flash, "color:a", 0.0, 0.5)
 
 
-# Queues lines for the dialogue box. The game keeps running while they show.
-func say(speaker: String, lines: PackedStringArray) -> void:
+# Shows lines in the dialogue box. The game keeps running while they show.
+# `interrupt` (used by location triggers) drops whatever is still playing, so the lines
+# always match where the player is, unless what's playing came from the same `room`:
+# lines from one room always finish. Otherwise new lines queue after the current ones.
+func say(speaker: String, lines: PackedStringArray, interrupt := false, room := "") -> void:
+	var same_room := room != "" and room == _room and dialogue.visible
+	var cut := interrupt and not same_room
+	if cut:
+		_queue.clear()
+	_room = room
 	for line in lines:
 		_queue.append([speaker, line])
-	if not dialogue.visible:
+	if cut or not dialogue.visible:
 		_next_line()
+
+
+# E (the interact key) or Enter skips to the next line (later it will also cut the voice
+# line). This runs before the player's input, so while a line is showing E skips it instead
+# of using whatever is in front of the player.
+func _input(event: InputEvent) -> void:
+	if not dialogue.visible or event.is_echo() or not event.is_pressed():
+		return
+	var key := event as InputEventKey
+	var enter := key != null and (key.keycode == KEY_ENTER or key.keycode == KEY_KP_ENTER)
+	if not enter and not event.is_action_pressed("interact"):
+		return
+	get_viewport().set_input_as_handled()
+	_next_line()
 
 
 func _next_line() -> void:
@@ -76,10 +101,21 @@ func _next_line() -> void:
 	var color: Color = SPEAKER_COLORS.get(entry[0], Color.WHITE)
 	speaker_label.modulate = color
 	portrait.texture = PORTRAITS.get(entry[0])
-	line_label.text = entry[1]
-	line_label.visible_ratio = 0.0
+	line_label.text = _format_line(entry[1])  # the whole line at once, no typing effect
 	dialogue.show()
 	_time_left = 2.0 + entry[1].length() * 0.05  # time to read, then the next line plays by itself
+
+
+# Control hints written in [brackets] go on their own row below the spoken words, smaller,
+# italic and in a different colour, so they don't read as dialogue (voice lines leave them out).
+func _format_line(text: String) -> String:
+	var hints := PackedStringArray()
+	for found in _hint.search_all(text):
+		hints.append(found.get_string(1))
+	var spoken := _hint.sub(text, "", true).strip_edges().replace("[", "[lb]")
+	if hints.is_empty():
+		return spoken
+	return "%s\n[font_size=17][i][color=#%s][lb]%s[rb][/color][/i][/font_size]" % [spoken, HINT_COLOR.to_html(false), "[rb]   [lb]".join(hints)]
 
 
 func _process(delta: float) -> void:
@@ -87,7 +123,6 @@ func _process(delta: float) -> void:
 	crosshair.color = Color(1.0, 0.82, 0.25) if on_target else Color.WHITE
 	if not dialogue.visible:
 		return
-	line_label.visible_ratio = minf(1.0, line_label.visible_ratio + delta * 40.0 / maxf(1.0, line_label.text.length()))
 	_time_left -= delta
 	if _time_left <= 0.0:
 		_next_line()
