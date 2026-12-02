@@ -270,6 +270,8 @@ func _ratazord() -> void:
 func _on_ability_chosen(ability: COMMAND) -> void:
 	player.gesture()
 	command(ability, player.aimed_rat())
+	selection_changed.emit(rat_available)
+
 
 # Free rats placed in a level are in the "wild_rats" group until they join.
 func _recruit_nearby(target: Rat) -> void:
@@ -279,6 +281,8 @@ func _recruit_nearby(target: Rat) -> void:
 		var rat := node as Rat
 		if rat.global_position.distance_to(player.global_position) < RECRUIT_RADIUS:
 			recruit(rat)
+	selection_changed.emit(rat_available)
+
 
 func recruit(rat: Rat) -> void:
 	rat.remove_from_group("wild_rats")
@@ -293,6 +297,9 @@ func recruit(rat: Rat) -> void:
 	else: # If you recruited and already have 5 following you, it just gets rid of it
 		rat.queue_free()
 	count_changed.emit(rat_total)
+	selection_changed.emit(rat_available)
+
+
 
 # Brings every rat to the player. Used when the player travels through a pipe.
 func gather() -> void:
@@ -345,6 +352,7 @@ func _build(structure: Rat_Structure.Structure, count: int) -> void:
 	struct.build(structure, count, _structure_feet(structure), _build_yaw())
 	if structure == Rat_Structure.Structure.STACK:
 		player.global_position.y += count * Rat_Structure.RAT_HEIGHT
+	selection_changed.emit(rat_available)
 
 # Structures are built the way the camera looks, so the ghost is always in front of the crosshair.
 func _build_yaw() -> float:

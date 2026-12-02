@@ -34,8 +34,8 @@ func _ready() -> void:
 	rats.count_changed.connect(_show_rats)
 	rats.selection_changed.connect(func(n: int) -> void:
 		_selected = n
-		_show_rats(rats.rat_total))
-	_show_rats(rats.rat_total)
+		_show_rats(rats.rat_available, rats.rat_total))
+	_show_rats(rats.rat_available, rats.rat_total)
 	_player.keys_changed.connect(_show_keys)
 	_show_keys(_player.keys)
 	_player.hover_changed.connect(_show_prompt)
@@ -45,8 +45,8 @@ func _ready() -> void:
 
 var _selected := 0
 
-func _show_rats(total: int) -> void:
-	rat_count.text = "x%d" % total + ("  (%d tagged)" % _selected if _selected > 0 else "")
+func _show_rats(available: int, total: int) -> void:
+	rat_count.text = "%d" % available +  " / %d" % total + ("  (%d tagged)" % _selected if _selected > 0 else "")
 
 
 func _show_keys(count: int) -> void:
