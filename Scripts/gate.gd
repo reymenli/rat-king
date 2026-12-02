@@ -18,6 +18,7 @@ var is_open := false
 func _ready() -> void:
 	if plates.is_empty() and levers.is_empty() and buttons.is_empty():
 		push_warning("Gate '%s' has nothing wired to it." % name)
+		_snap_to(close_animation)
 		return
 
 	for plate in plates:
@@ -41,10 +42,13 @@ func _ready() -> void:
 		button.pressed.connect(_update)
 		button.released.connect(_update)
 
-	# Start in the right pose. The saved scene can hold the leaves anywhere (the sliding door
-	# scene had them open), so jump straight to the end of Open or Close.
 	is_open = _all_satisfied()
-	animation_player.play(open_animation if is_open else close_animation)
+	_snap_to(open_animation if is_open else close_animation)
+
+# Start in the right pose. The saved scene can hold the leaves anywhere (the sliding door
+# scene had them open), so jump straight to the end of Open or Close instead of playing it.
+func _snap_to(animation: StringName) -> void:
+	animation_player.play(animation)
 	animation_player.seek(animation_player.current_animation_length, true)
 
 func _update() -> void:
