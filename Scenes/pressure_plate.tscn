@@ -6,13 +6,12 @@
 [sub_resource type="BoxShape3D" id="BoxShape3D_wfdvh"]
 size = Vector3(1, 0.18310547, 1)
 
-[node name="PressurePlate" type="Node3D" unique_id=1782478884 node_paths=PackedStringArray("pressed_sound", "unpressed_sound", "animation_player", "area", "label")]
+[node name="PressurePlate" type="Node3D" unique_id=1782478884 node_paths=PackedStringArray("pressed_sound", "unpressed_sound", "animation_player", "area")]
 script = ExtResource("1_85ng3")
 pressed_sound = NodePath("Pressed")
 unpressed_sound = NodePath("Unpressed")
 animation_player = NodePath("SM_PressurePlate_Anim2/AnimationPlayer")
 area = NodePath("PressedArea")
-label = NodePath("Label3D")
 
 [node name="SM_PressurePlate_Anim2" parent="." unique_id=1396073975 instance=ExtResource("1_u55f7")]
 
@@ -27,15 +26,10 @@ collision_mask = 4
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.091552734, 0)
 shape = SubResource("BoxShape3D_wfdvh")
 
-[node name="Label3D" type="Label3D" parent="." unique_id=1975822661]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7, 0)
-billboard = 1
-text = "0/1"
-font_size = 96
-outline_size = 24
-
 [node name="Pressed" type="AudioStreamPlayer3D" parent="." unique_id=1486714733]
+bus = &"SFX"
 
 [node name="Unpressed" type="AudioStreamPlayer3D" parent="." unique_id=896900787]
+bus = &"SFX"
 
 [editable path="SM_PressurePlate_Anim2"]
