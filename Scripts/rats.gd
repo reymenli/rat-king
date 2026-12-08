@@ -17,6 +17,8 @@ var follow_distance := FOLLOW_DISTANCE  # how close to its target a following ra
 const ARRIVE_DISTANCE := 0.3  # how close counts as "there" for Go To
 const STUCK_TIME := 1.0  # seconds of getting nowhere before the rat gives up
 const REJOIN_DELAY := 10.0  # seconds a fainted rat is gone for
+const WILD_LOOK_RANGE := 6.0  # a wild rat turns to face the player within this many metres
+const IDLE_DELAY := 0.15  # a rat keeps running through stops shorter than this, so stop and go does not restart the clip
 
 enum State {
 	FOLLOW,
@@ -28,9 +30,78 @@ enum State {
 var state: State = State.STAY
 
 var _marker: Label3D  # yellow arrow over the head while the rat is tagged
+var line_heading := Vector3.ZERO  # which way the line runs at this rat's spot, set by Rat_Manager
+var recruit_spot: UseSpot
+var _hulls: Array[MeshInstance3D] = []  # outline copies of the rat's meshes, only while it is wild
+static var _smooth_meshes := {}  # source mesh -> copy with smoothed normals, shared by every rat  # the "[E] Recruit" prompt, only while the rat is wild
 
 var _steering := false  # true on frames where the rat is trying to get somewhere
 var _stuck_time := 0.0
+var _still_time := IDLE_DELAY  # how long the rat has been standing still
+
+
+func _ready() -> void:
+	if is_in_group("wild_rats"):  # placed free in a level
+		make_wild()
+
+
+# A wild rat gets a green cartoon outline and can be recruited with E. recruit() makes it tame again.
+func make_wild() -> void:
+	add_to_group("wild_rats")
+	var outline := StandardMaterial3D.new()
+	outline.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
+	outline.cull_mode = BaseMaterial3D.CULL_FRONT  # only the swollen back of the rat shows, as a rim
+	outline.grow = true
+	outline.grow_amount = 0.025
+	outline.albedo_color = Color(0.25, 1.0, 0.5)
+	for mesh in visuals.find_children("*", "MeshInstance3D", true, false):
+		var source := mesh as MeshInstance3D
+		var hull := MeshInstance3D.new()
+		hull.mesh = _smoothed(source.mesh)
+		hull.material_override = outline
+		hull.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+		source.get_parent().add_child(hull)  # a sibling, so the skeleton path is the same
+		hull.skin = source.skin
+		hull.skeleton = source.skeleton
+		_hulls.append(hull)
+	recruit_spot = UseSpot.new()
+	recruit_spot.prompt_text = "Recruit"
+	recruit_spot.highlight_enabled = false  # the rat already has an outline, and hover would clear it
+	recruit_spot.on_use = func() -> void:
+		(get_tree().get_first_node_in_group("rat_manager") as Rat_Manager).recruit(self)
+	add_child(recruit_spot)
+
+
+func make_tame() -> void:
+	remove_from_group("wild_rats")
+	for hull in _hulls:
+		hull.queue_free()
+	_hulls.clear()
+	if recruit_spot:
+		recruit_spot.queue_free()
+		recruit_spot = null
+
+
+# The rat's faces have separate normals, so growing along them tears the outline into shards.
+# A copy where every vertex at the same spot shares one averaged normal grows as one piece.
+static func _smoothed(source: Mesh) -> ArrayMesh:
+	if _smooth_meshes.has(source):
+		return _smooth_meshes[source]
+	var smooth := ArrayMesh.new()
+	for surface in source.get_surface_count():
+		var arrays := source.surface_get_arrays(surface)
+		var points: PackedVector3Array = arrays[Mesh.ARRAY_VERTEX]
+		var normals: PackedVector3Array = arrays[Mesh.ARRAY_NORMAL]
+		var summed := {}
+		for i in points.size():
+			var key := points[i].snapped(Vector3.ONE * 0.0001)
+			summed[key] = summed.get(key, Vector3.ZERO) + normals[i]
+		for i in points.size():
+			normals[i] = (summed[points[i].snapped(Vector3.ONE * 0.0001)] as Vector3).normalized()
+		arrays[Mesh.ARRAY_NORMAL] = normals
+		smooth.add_surface_from_arrays(source.surface_get_primitive_type(surface), arrays, [], {}, source.surface_get_format(surface) & Mesh.ARRAY_FLAG_USE_8_BONE_WEIGHTS)
+	_smooth_meshes[source] = smooth
+	return smooth
 
 
 func set_selected(value: bool) -> void:
@@ -61,7 +132,8 @@ func _physics_process(delta: float) -> void:
 		velocity.z = 0.0
 
 	var moving := Vector2(velocity.x, velocity.z).length() > 0.1
-	animation_player.play("Run" if moving else "Idle")
+	_still_time = 0.0 if moving else _still_time + delta
+	animation_player.play("Run" if _still_time < IDLE_DELAY else "Idle")
 	var before := global_position
 	move_and_slide()
 	_face_velocity(delta)
@@ -162,10 +234,35 @@ func _steer(direction: Vector3) -> void:
 func _face_velocity(delta: float) -> void:
 	var flat := Vector3(velocity.x, 0.0, velocity.z)
 	if flat.length() < 0.1: # Not moving a lot
+		if state == State.FOLLOW:
+			_face_line(delta)  # a waiting follower faces the way the line runs, not a sideways heading
+		elif recruit_spot:
+			_face_player(delta, WILD_LOOK_RANGE)  # a wild rat notices the player
 		return
-	var target_angle = atan2(flat.x, flat.z)
-	visuals.rotation.y = lerp_angle(visuals.rotation.y, target_angle, turn_speed * delta)
-	collision_shape_3d.rotation.y = lerp_angle(collision_shape_3d.rotation.y, target_angle, turn_speed * delta)
+	_turn_to(atan2(flat.x, flat.z), delta)
+
+
+func _face_line(delta: float) -> void:
+	if Vector2(line_heading.x, line_heading.z).length() > 0.05:
+		_turn_to(atan2(line_heading.x, line_heading.z), delta)
+	else:
+		_face_player(delta)  # the trail is too short to have a direction yet
+
+
+func _face_player(delta: float, max_distance := INF) -> void:
+	var player := get_tree().get_first_node_in_group("player") as Node3D
+	if player == null:
+		return
+	var to_player := player.global_position - global_position
+	var flat := Vector2(to_player.x, to_player.z).length()
+	if flat > 0.1 and flat <= max_distance:
+		_turn_to(atan2(to_player.x, to_player.z), delta)
+
+
+func _turn_to(angle: float, delta: float) -> void:
+	angle -= global_rotation.y  # placed rats can be rotated in the level, the angle is in world space
+	visuals.rotation.y = lerp_angle(visuals.rotation.y, angle, turn_speed * delta)
+	collision_shape_3d.rotation.y = lerp_angle(collision_shape_3d.rotation.y, angle, turn_speed * delta)
 
 func _set_state(new_state: State) -> void:
 	if state == new_state:

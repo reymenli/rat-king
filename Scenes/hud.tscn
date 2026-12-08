@@ -149,5 +149,5 @@ scroll_active = false
 modulate = Color(1, 1, 1, 0.55)
 layout_mode = 2
 theme_override_font_sizes/font_size = 14
-text = "[E] skip"
+text = "[E] continue"
 horizontal_alignment = 2

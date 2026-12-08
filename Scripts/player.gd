@@ -202,6 +202,9 @@ func _in_range(target: Interactable, distance: float, limit: float) -> bool:
 	return target.trigger.overlaps_body(self) if target.trigger else distance <= limit
 
 func _interactable_of(node: Node) -> Interactable:
+	var rat := node as Rat
+	if rat and rat.recruit_spot:  # a wild rat's prompt lives on a child node
+		return rat.recruit_spot
 	while node:
 		if node is Interactable:
 			return node if (node as Interactable).can_interact else null

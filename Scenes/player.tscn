@@ -47,5 +47,6 @@ fov = 70.0
 [node name="AimRay" type="RayCast3D" parent="." unique_id=1744479770]
 
 [node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=384327185]
+bus = &"SFX"
 
 [node name="Command_Wheel" parent="." unique_id=1619462906 instance=ExtResource("2_cvnsp")]

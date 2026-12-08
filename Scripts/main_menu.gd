@@ -1,5 +1,5 @@
 extends Control
-# Title screen: Play, Settings (volume and the controls list) and Exit.
+# Title screen: Play, Settings (SFX, Voice and Music volume and the controls list) and Exit.
 # With pause_menu on, the same menu is the in-game pause menu: Esc opens and closes it over the
 # frozen game, and it adds Resume and Main Menu.
 
@@ -17,7 +17,7 @@ Esc  pause menu        F11  fullscreen"""
 
 @onready var main_buttons: Control = $Center/Rows/Main
 @onready var settings: Control = $Center/Rows/Settings
-@onready var volume: HSlider = $Center/Rows/Settings/Volume
+@onready var volumes: Control = $Center/Rows/Settings/Volumes
 @onready var play: Button = $Center/Rows/Main/Play
 @onready var to_title: Button = $Center/Rows/Main/MainMenu
 @onready var fullscreen: CheckBox = $Center/Rows/Settings/Fullscreen
@@ -25,8 +25,8 @@ Esc  pause menu        F11  fullscreen"""
 
 func _ready() -> void:
 	$Center/Rows/Settings/Controls.text = CONTROLS
-	volume.value = db_to_linear(AudioServer.get_bus_volume_db(0)) * 100.0
-	volume.value_changed.connect(func(v: float) -> void: AudioServer.set_bus_volume_db(0, linear_to_db(v / 100.0)))
+	for row in volumes.get_children():
+		_setup_volume(row)
 	fullscreen.toggled.connect(_set_fullscreen)
 	$Center/Rows/Main/Settings.pressed.connect(_show_settings.bind(true))
 	$Center/Rows/Main/Exit.pressed.connect(get_tree().quit)
@@ -95,9 +95,22 @@ func _go_to_title() -> void:
 	get_tree().change_scene_to_file(TITLE)
 
 
+# Each row is named after its audio bus (see default_bus_layout.tres) and shows 0-100.
+func _setup_volume(row: Node) -> void:
+	var bus := AudioServer.get_bus_index(row.name)
+	var slider: HSlider = row.get_node("Slider")
+	var shown: Label = row.get_node("Value")
+	var update := func(v: float) -> void:
+		shown.text = str(roundi(v))
+		AudioServer.set_bus_volume_db(bus, linear_to_db(v / 100.0))
+	slider.value = db_to_linear(AudioServer.get_bus_volume_db(bus)) * 100.0
+	update.call(slider.value)
+	slider.value_changed.connect(update)
+
+
 func _show_settings(value: bool) -> void:
 	fullscreen.set_pressed_no_signal(_is_fullscreen())  # may have changed from another menu
 	settings.visible = value
 	main_buttons.visible = not value
 	$Center/Rows/Title.visible = not value  # the controls list needs the room
-	(volume if value else play).grab_focus()
+	(volumes.get_child(0).get_node("Slider") if value else play).grab_focus()

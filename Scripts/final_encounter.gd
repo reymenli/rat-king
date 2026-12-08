@@ -31,7 +31,7 @@ func _on_body_entered(body: Node3D) -> void:
 		return
 	_started = true
 	manager.hud.say("Scientist", [
-		"STOP right there, K-1! nobody gets past ME. nobody touches the cheese!"], true)
+		"STOP right there, K-1! nobody gets past ME. nobody touches the cheese!"], true, "", "Final_Encounter_1")
 	if not is_instance_valid(last_rat):
 		return
 	last_rat.process_mode = Node.PROCESS_MODE_INHERIT
@@ -39,10 +39,10 @@ func _on_body_entered(body: Node3D) -> void:
 	if not is_instance_valid(last_rat):
 		return
 	last_rat.move_to(PEEK_SPOT)  # scurries out from behind his legs and waits there
-	last_rat.add_to_group("wild_rats")  # so Follow recruits it like any free rat
+	last_rat.make_wild()  # glows, and E or Follow recruits it like any free rat
 	manager.rat_manager.count_changed.connect(_on_count_changed)
 	manager.hud.say("Rat King", [
-		"huh? one of my guys was hidin back there the whole time. c'mere, kid. [Q, Follow]"])
+		"huh? one of my guys was hidin back there the whole time. c'mere, kid. [E]"], false, "", "Final_Encounter_2")
 
 
 # Rat_Manager.recruit takes the rat out of "wild_rats" (or frees it when the line is full).
@@ -53,4 +53,4 @@ func _on_count_changed(_total: int) -> void:
 	manager.rat_manager.count_changed.disconnect(_on_count_changed)
 	manager.last_rat_joined = true
 	manager.hud.say("Rat King", [
-		"that makes a hundred. ok four-eyes, time for somethin BIG. [Q, Ratazord]"])
+		"that makes a hundred. ok four-eyes, time for somethin BIG. [Q, Ratazord]"], false, "", "Final_Encounter_3")

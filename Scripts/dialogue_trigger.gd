@@ -29,5 +29,5 @@ func _seen() -> Dictionary:
 func _on_body_entered(body: Node3D) -> void:
 	if body.is_in_group("player"):
 		_seen()[_key()] = true
-		(get_tree().get_first_node_in_group("hud") as HUD).say(speaker, lines, true, room)
+		(get_tree().get_first_node_in_group("hud") as HUD).say(speaker, lines, true, room, "%s_%s" % [owner.name if owner else "", name])
 		queue_free()

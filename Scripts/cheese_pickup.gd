@@ -29,4 +29,4 @@ func _take() -> void:
 	_spot.can_interact = false
 	if cheese:
 		cheese.hide()
-	manager.hud.say("Rat King", ["got it. GOT IT. back to the hideout, boys."])
+	manager.hud.say("Rat King", ["got it. GOT IT. back to the hideout, boys."], false, "", "Final_Cheese")

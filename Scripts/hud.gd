@@ -22,12 +22,15 @@ var _player: CharacterBody3D
 var _hint := RegEx.create_from_string("\\[([^\\]]+)\\]")  # a control hint like [Q, Follow]
 const HINT_COLOR := Color(0.62, 0.95, 0.75)
 var _queue: Array = []  # [speaker, text] pairs waiting to be shown
-var _time_left := 0.0
 var _room := ""  # room of the trigger whose lines are playing
+var _voice_player := AudioStreamPlayer.new()
+const VOICE_DIR := "res://assets/audio/voice/"
 
 
 func _ready() -> void:
 	add_to_group("hud")
+	_voice_player.bus = &"Voice"
+	add_child(_voice_player)
 	dialogue.hide()
 	_player = get_tree().get_first_node_in_group("player")
 	var rats := get_tree().get_first_node_in_group("rat_manager") as Rat_Manager
@@ -54,7 +57,7 @@ func _show_keys(count: int) -> void:
 
 
 func _show_prompt(target: Interactable) -> void:
-	prompt.text = ("[E]  " + target.prompt_text) if target else ""
+	prompt.text = ("[E]  " + target.get_prompt(_player)) if target else ""
 
 
 func _flash_red() -> void:
@@ -66,14 +69,16 @@ func _flash_red() -> void:
 # `interrupt` (used by location triggers) drops whatever is still playing, so the lines
 # always match where the player is, unless what's playing came from the same `room`:
 # lines from one room always finish. Otherwise new lines queue after the current ones.
-func say(speaker: String, lines: PackedStringArray, interrupt := false, room := "") -> void:
+# `voice` names the recordings in assets/audio/voice/: line 2 plays "<voice>_2.ogg", or
+# "<voice>.ogg" if there is no numbered file. A line with no recording shows silently.
+func say(speaker: String, lines: PackedStringArray, interrupt := false, room := "", voice := "") -> void:
 	var same_room := room != "" and room == _room and dialogue.visible
 	var cut := interrupt and not same_room
 	if cut:
 		_queue.clear()
 	_room = room
-	for line in lines:
-		_queue.append([speaker, line])
+	for i in lines.size():
+		_queue.append([speaker, lines[i], [] if voice == "" else ["%s_%d" % [voice, i + 1], voice]])
 	if cut or not dialogue.visible:
 		_next_line()
 
@@ -93,6 +98,7 @@ func _input(event: InputEvent) -> void:
 
 
 func _next_line() -> void:
+	_voice_player.stop()  # skipping or cutting in also cuts the voice
 	if _queue.is_empty():
 		dialogue.hide()
 		return
@@ -103,7 +109,12 @@ func _next_line() -> void:
 	portrait.texture = PORTRAITS.get(entry[0])
 	line_label.text = _format_line(entry[1])  # the whole line at once, no typing effect
 	dialogue.show()
-	_time_left = 2.0 + entry[1].length() * 0.05  # time to read, then the next line plays by itself
+	for voice_name: String in entry[2]:
+		var path := VOICE_DIR + voice_name + ".ogg"
+		if ResourceLoader.exists(path):
+			_voice_player.stream = load(path)
+			_voice_player.play()
+			break
 
 
 # Control hints written in [brackets] go on their own row below the spoken words, smaller,
@@ -118,11 +129,6 @@ func _format_line(text: String) -> String:
 	return "%s\n[font_size=17][i][color=#%s][lb]%s[rb][/color][/i][/font_size]" % [spoken, HINT_COLOR.to_html(false), "[rb]   [lb]".join(hints)]
 
 
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
 	var on_target: bool = _player.aimed_rat() != null or is_instance_valid(_player.hovered)
 	crosshair.color = Color(1.0, 0.82, 0.25) if on_target else Color.WHITE
-	if not dialogue.visible:
-		return
-	_time_left -= delta
-	if _time_left <= 0.0:
-		_next_line()

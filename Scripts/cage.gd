@@ -8,7 +8,11 @@ extends Interactable
 
 func _ready() -> void:
 	super()
-	prompt_text = "Open cage (needs a key)"
+	prompt_text = "Open cage"
+
+
+func get_prompt(player: CharacterBody3D) -> String:
+	return prompt_text if player.keys > 0 else "Needs a key"
 
 
 func interact(player: CharacterBody3D) -> void:
