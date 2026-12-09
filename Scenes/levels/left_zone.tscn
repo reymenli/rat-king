@@ -3,11 +3,13 @@
 [ext_resource type="PackedScene" uid="uid://diwk7o0oh8vpc" path="res://assets/models/environment/lab/architecture/floors/SM_Floor_2x2.glb" id="1_uvi8m"]
 [ext_resource type="PackedScene" uid="uid://b6g2pq0i8u6nm" path="res://assets/models/environment/lab/architecture/walls/SM_Wall_2x3.glb" id="2_23v7o"]
 [ext_resource type="PackedScene" uid="uid://3874715gaqy1" path="res://assets/models/environment/lab/architecture/walls/SM_Wall_Door_2x3.glb" id="3_5pryq"]
+[ext_resource type="PackedScene" uid="uid://dtumdb2e154ef" path="res://assets/models/environment/lab/architecture/floors/SM_Floor_1x1.glb" id="4_23v7o"]
 [ext_resource type="PackedScene" uid="uid://ch4uhryh4ewgb" path="res://Scenes/props/lab_tube_wall.tscn" id="4_q5mwu"]
 [ext_resource type="PackedScene" uid="uid://ccvyrwi2ht38n" path="res://assets/models/environment/hideout/architecture/tubes/SM_Hide_Tube_Left.glb" id="5_ksubm"]
 [ext_resource type="PackedScene" uid="uid://5iddsuaflilr" path="res://assets/models/environment/lab/architecture/ceilings/SM_Ceiling_2x2.glb" id="6_itw4x"]
 [ext_resource type="PackedScene" uid="uid://ylocwwflus5x" path="res://Scenes/sliding_door.tscn" id="7_lqei6"]
 [ext_resource type="PackedScene" uid="uid://bnvju1w343a8u" path="res://Scenes/pressure_plate.tscn" id="9_5jlkr"]
+[ext_resource type="PackedScene" uid="uid://dwcc2nhox7xa7" path="res://Scenes/electric_hazard.tscn" id="10_uvi8m"]
 [ext_resource type="Script" uid="uid://b2chiv6fqd24u" path="res://Scripts/hazard.gd" id="10_xw542"]
 [ext_resource type="PackedScene" uid="uid://b0o62d4rjq4el" path="res://assets/models/environment/lab/hazards/SM_ElectricFloor_2x2.glb" id="11_xocho"]
 [ext_resource type="PackedScene" path="res://Scenes/key.tscn" id="13_kepru"]
@@ -20,15 +22,12 @@
 [ext_resource type="PackedScene" uid="uid://bdke4lvrejdke" path="res://assets/models/environment/lab/lighting/SM_Light_Fluorescent_1.2m.glb" id="19_tooea"]
 
 [sub_resource type="NavigationMesh" id="NavigationMesh_462j4"]
-vertices = PackedVector3Array(0.37999997, 2, -25.62, 0.37999997, 2, -22.12, 5.63, 2, -22.12, 5.63, 2, -25.62, 11.38, 0.5, -16.37, 11.38, 0.5, -17.37, 10.38, 0.5, -17.37, 6.38, 0.5, -16.37, 10.38, 0.5, -20.62, 11.38, 0.5, -20.62, 11.38, 0.5, -21.62, 6.38, 0.5, -21.62, 2.6299999, 0.5, -17.62, 0.37999997, 0.5, -17.62, 0.37999997, 0.5, -16.12, 5.63, 0.5, -16.12, 5.63, 0.5, -17.62, 3.3799999, 0.5, -17.62, 3.3799999, 0.5, -18.62, 5.38, 0.5, -18.37, 6.13, 0.5, -18.87, 5.63, 0.5, -19.12, 5.63, 0.5, -21.62, 0.37999997, 0.5, -21.62, 0.37999997, 0.5, -18.37, 2.8799999, 0.5, -18.37, 6.38, 0.5, -19.37, 10.38, 0.5, -19.62, 10.38, 0.5, -18.37, 13.38, 1.25, -18.12, 13.38, 1.25, -19.87, 13.38, 0.75, -18.995, 11.38, 1, -19.703335, 12.63, 3, -20.12, 12.63, 3, -17.87, 13.63, 3, -17.87, 13.63, 3, -20.12, 12.63, 3.25, -18.995, 13.63, 3.25, -18.995, 10.88, 3.5, -19.62, 10.88, 3.5, -18.37, 11.38, 3.25, -18.12, 11.38, 3.25, -19.87, 11.38, 3.5, -18.995, 0.37999997, -0.5, -15.620001, 0.37999997, -0.5, -10.370001, 5.63, -0.5, -10.370001, 5.63, -0.5, -15.620001, 2.8799999, 0.5, -0.12000084, 3.1299999, 0.5, -0.12000084, 3.3799999, 0.5, -0.62000084, 3.3799999, 0.5, -7.620001, 2.6299999, 0.5, -7.620001, 2.6299999, 0.5, -0.62000084, 0.37999997, 0.5, -7.620001, 0.37999997, 0.5, -0.37000084, 3.1299999, 0.5, -8.370001, 5.63, 0.5, -8.370001, 5.63, 0.5, -9.870001, 0.37999997, 0.5, -9.870001, 0.37999997, 0.5, -8.370001, 2.8799999, 0.5, -8.370001, 5.63, 0.5, -0.37000084, 5.63, 0.5, -7.620001, 2.6299999, 0.5, 0.37999916, 2.3799999, 0.5, 4.379999, 3.6299999, 0.5, 4.379999, 3.3799999, 0.5, 0.37999916, 4.63, 0.5, 4.379999, 5.63, 0.5, 0.37999916, 0.37999997, 0.5, 5.379999, 1.38, 0.5, 5.379999, 1.13, 0.5, 4.629999, 4.63, 0.5, 5.379999, 5.63, 0.5, 5.379999, 2.3799999, 1, 7.379999, 3.8799999, 1.25, 7.379999, 0.37999997, 0.5, 0.37999916, 2.1299999, 3.25, 5.379999, 3.8799999, 3.25, 5.379999, 3.6299999, 3.5, 4.879999, 2.1299999, 3.5, 4.879999, 3.0049999, 3.5, 5.379999, 1.88, 3, 6.629999, 1.88, 3, 7.629999, 4.13, 3, 7.629999, 4.13, 3, 6.629999, 3.0049999, 3.25, 6.629999, 3.0049999, 3.25, 7.629999)
-polygons = [PackedInt32Array(3, 2, 0), PackedInt32Array(0, 2, 1), PackedInt32Array(5, 4, 6), PackedInt32Array(6, 4, 7), PackedInt32Array(9, 8, 10), PackedInt32Array(10, 8, 11), PackedInt32Array(14, 13, 12), PackedInt32Array(17, 16, 15), PackedInt32Array(20, 19, 21), PackedInt32Array(21, 19, 18), PackedInt32Array(17, 15, 12), PackedInt32Array(12, 15, 14), PackedInt32Array(21, 18, 22), PackedInt32Array(22, 18, 24), PackedInt32Array(22, 24, 23), PackedInt32Array(12, 25, 17), PackedInt32Array(17, 25, 18), PackedInt32Array(27, 26, 8), PackedInt32Array(8, 26, 11), PackedInt32Array(18, 25, 24), PackedInt32Array(27, 32, 28), PackedInt32Array(28, 32, 30), PackedInt32Array(28, 30, 31), PackedInt32Array(28, 31, 29), PackedInt32Array(20, 21, 26), PackedInt32Array(26, 27, 28), PackedInt32Array(20, 26, 7), PackedInt32Array(7, 26, 28), PackedInt32Array(7, 28, 6), PackedInt32Array(36, 38, 33), PackedInt32Array(33, 38, 37), PackedInt32Array(37, 38, 35), PackedInt32Array(37, 35, 34), PackedInt32Array(42, 43, 39), PackedInt32Array(39, 43, 40), PackedInt32Array(40, 43, 41), PackedInt32Array(47, 46, 44), PackedInt32Array(44, 46, 45), PackedInt32Array(48, 53, 49), PackedInt32Array(49, 53, 50), PackedInt32Array(50, 53, 52), PackedInt32Array(50, 52, 51), PackedInt32Array(52, 53, 54), PackedInt32Array(54, 53, 55), PackedInt32Array(58, 57, 56), PackedInt32Array(61, 60, 59), PackedInt32Array(61, 59, 56), PackedInt32Array(56, 59, 58), PackedInt32Array(51, 63, 50), PackedInt32Array(50, 63, 62), PackedInt32Array(56, 51, 61), PackedInt32Array(61, 51, 52), PackedInt32Array(49, 67, 48), PackedInt32Array(48, 67, 64), PackedInt32Array(64, 67, 66), PackedInt32Array(64, 66, 65), PackedInt32Array(66, 67, 68), PackedInt32Array(68, 67, 69), PackedInt32Array(72, 71, 70), PackedInt32Array(73, 68, 74), PackedInt32Array(74, 68, 69), PackedInt32Array(65, 66, 75), PackedInt32Array(75, 66, 76), PackedInt32Array(72, 70, 77), PackedInt32Array(65, 72, 64), PackedInt32Array(64, 72, 77), PackedInt32Array(79, 82, 80), PackedInt32Array(80, 82, 78), PackedInt32Array(80, 78, 81), PackedInt32Array(86, 85, 87), PackedInt32Array(87, 85, 88), PackedInt32Array(87, 88, 84), PackedInt32Array(87, 84, 83)]
+vertices = PackedVector3Array(0.545661, 1.881113, -48.800888, 0.545661, 1.881113, -45.300888, 5.545661, 1.881113, -45.300888, 5.545661, 1.881113, -48.800888, 11.295661, 0.38111305, -40.050888, 11.295661, 0.38111305, -40.550888, 10.795661, 0.38111305, -40.300888, 10.045661, 0.38111305, -40.050888, 10.295661, 0.38111305, -40.800888, 9.795661, 0.38111305, -41.300888, 10.295661, 0.38111305, -41.550888, 2.795661, 0.38111305, -41.050888, 3.545661, 0.38111305, -40.800888, 3.545661, 0.38111305, -41.800888, 2.545661, 0.38111305, -41.800888, 10.795661, 0.38111305, -44.050888, 11.295661, 0.38111305, -43.800888, 11.295661, 0.38111305, -44.800888, 10.295661, 0.38111305, -43.550888, 6.545661, 0.38111305, -44.800888, 6.545661, 0.38111305, -42.550888, 5.545661, 0.38111305, -41.550888, 6.295661, 0.38111305, -42.050888, 5.795661, 0.38111305, -42.300888, 13.295661, 1.381113, -41.300888, 13.295661, 1.381113, -43.050888, 10.295661, 0.38111305, -42.800888, 11.295661, 1.131113, -41.467556, 13.295661, 0.63111305, -42.175888, 11.295661, 1.131113, -42.88422, 5.795661, 0.38111305, -37.300888, 5.545661, 0.38111305, -40.800888, 6.545661, 0.38111305, -41.300888, 5.545661, 0.38111305, -44.800888, 0.545661, 0.38111305, -44.800888, 0.545661, 0.38111305, -41.550888, 0.045660973, 0.38111305, -40.800888, 0.045660973, 0.38111305, -37.300888, 12.795661, 2.881113, -43.300888, 12.795661, 2.881113, -41.050888, 13.795661, 2.881113, -41.050888, 13.795661, 2.881113, -43.300888, 12.795661, 3.381113, -42.175888, 13.795661, 3.381113, -42.175888, 10.795661, 3.631113, -42.550888, 10.795661, 3.631113, -41.800888, 11.295661, 3.381113, -41.800888, 11.295661, 3.381113, -42.550888, -3.954339, -3.618887, -18.800888, 12.045661, -3.618887, -18.800888, 11.795661, -3.618887, -35.800888, -3.954339, -3.618887, -35.800888, 5.295661, -1.368887, -35.050888, 5.295661, -1.368887, -33.300888, 7.045661, -1.368887, -33.300888, 7.045661, -1.368887, -35.050888, -9.204339, 0.38111305, -31.050888, -9.204339, 0.38111305, -25.300888, -5.454339, 0.38111305, -25.300888, -5.454339, 0.38111305, -31.050888, -2.454339, 0.63111305, -31.050888, -2.454339, 0.63111305, -29.300888, -0.704339, 0.63111305, -29.300888, -0.704339, 0.63111305, -31.050888, 12.795661, 0.38111305, -29.550888, 12.795661, 0.38111305, -23.800888, 16.545662, 0.38111305, -23.800888, 16.545662, 0.38111305, -29.550888, 4.295661, -0.61888695, -28.550888, 4.295661, -0.61888695, -26.800888, 6.045661, -0.61888695, -26.800888, 6.045661, -0.61888695, -28.550888, 7.795661, 1.631113, -26.800888, 7.795661, 1.631113, -25.050888, 9.545661, 1.631113, -25.050888, 9.545661, 1.631113, -26.800888, 2.545661, 0.38111305, -24.050888, 2.545661, 0.38111305, -22.300888, 4.295661, 0.38111305, -22.300888, 4.295661, 0.38111305, -24.050888, 0.545661, 0.38111305, -19.050888, 0.545661, 0.38111305, -16.050888, 5.795661, 0.38111305, -16.050888, 6.045661, 0.38111305, -18.800888, 0.545661, -0.61888695, -15.550888, 0.545661, -0.61888695, -10.550888, 5.545661, -0.61888695, -10.550888, 5.545661, -0.61888695, -15.550888, 2.795661, 0.38111305, -0.05088806, 3.295661, 0.38111305, -0.05088806, 3.545661, 0.38111305, -0.55088806, 3.545661, 0.38111305, -7.550888, 2.545661, 0.38111305, -7.550888, 2.545661, 0.38111305, -0.55088806, 3.295661, 0.38111305, -8.300888, 2.795661, 0.38111305, -8.300888, 5.545661, 0.38111305, -8.550888, 5.545661, 0.38111305, -10.050888, 0.545661, 0.38111305, -10.050888, 0.545661, 0.38111305, -8.550888, 5.545661, 0.38111305, -0.55088806, 5.545661, 0.38111305, -7.550888, 0.545661, 0.38111305, -0.55088806, 0.545661, 0.38111305, -7.550888, 2.545661, 0.38111305, 0.44911194, 2.795661, 0.38111305, 4.449112, 3.295661, 0.38111305, 4.449112, 3.545661, 0.38111305, 0.44911194, 0.545661, 0.38111305, 0.44911194, 0.545661, 0.38111305, 5.199112, 1.545661, 0.38111305, 4.449112, 1.545661, 0.38111305, 5.199112, 4.545661, 0.38111305, 4.449112, 4.545661, 0.38111305, 5.199112, 5.545661, 0.38111305, 5.199112, 5.545661, 0.38111305, 0.44911194, 2.795661, 0.88111305, 4.949112, 2.295661, 1.131113, 4.949112, 2.545661, 0.88111305, 7.449112, 3.795661, 1.131113, 7.449112, 3.795661, 1.131113, 5.199112, 1.795661, 2.881113, 6.699112, 1.795661, 2.881113, 7.449112, 4.045661, 3.131113, 7.449112, 4.045661, 3.131113, 6.699112, 2.920661, 3.381113, 6.699112, 2.920661, 3.381113, 7.449112)
+polygons = [PackedInt32Array(3, 2, 0), PackedInt32Array(0, 2, 1), PackedInt32Array(4, 6, 5), PackedInt32Array(7, 6, 4), PackedInt32Array(8, 6, 7), PackedInt32Array(10, 8, 9), PackedInt32Array(9, 8, 7), PackedInt32Array(14, 13, 11), PackedInt32Array(11, 13, 12), PackedInt32Array(17, 16, 15), PackedInt32Array(15, 18, 17), PackedInt32Array(17, 18, 19), PackedInt32Array(19, 18, 20), PackedInt32Array(22, 21, 23), PackedInt32Array(23, 21, 13), PackedInt32Array(26, 29, 10), PackedInt32Array(10, 29, 27), PackedInt32Array(27, 29, 25), PackedInt32Array(27, 25, 28), PackedInt32Array(27, 28, 24), PackedInt32Array(12, 31, 30), PackedInt32Array(26, 10, 9), PackedInt32Array(22, 20, 32), PackedInt32Array(32, 20, 9), PackedInt32Array(9, 20, 26), PackedInt32Array(26, 20, 18), PackedInt32Array(13, 14, 23), PackedInt32Array(23, 14, 33), PackedInt32Array(33, 14, 34), PackedInt32Array(14, 35, 34), PackedInt32Array(23, 20, 22), PackedInt32Array(11, 12, 36), PackedInt32Array(36, 12, 37), PackedInt32Array(37, 12, 30), PackedInt32Array(41, 43, 38), PackedInt32Array(38, 43, 42), PackedInt32Array(42, 43, 40), PackedInt32Array(42, 40, 39), PackedInt32Array(47, 46, 44), PackedInt32Array(44, 46, 45), PackedInt32Array(51, 50, 48), PackedInt32Array(48, 50, 49), PackedInt32Array(55, 54, 52), PackedInt32Array(52, 54, 53), PackedInt32Array(59, 58, 56), PackedInt32Array(56, 58, 57), PackedInt32Array(63, 62, 60), PackedInt32Array(60, 62, 61), PackedInt32Array(67, 66, 64), PackedInt32Array(64, 66, 65), PackedInt32Array(71, 70, 68), PackedInt32Array(68, 70, 69), PackedInt32Array(75, 74, 72), PackedInt32Array(72, 74, 73), PackedInt32Array(79, 78, 76), PackedInt32Array(76, 78, 77), PackedInt32Array(82, 81, 83), PackedInt32Array(83, 81, 80), PackedInt32Array(87, 86, 84), PackedInt32Array(84, 86, 85), PackedInt32Array(88, 93, 89), PackedInt32Array(89, 93, 90), PackedInt32Array(90, 93, 92), PackedInt32Array(90, 92, 91), PackedInt32Array(94, 91, 95), PackedInt32Array(95, 91, 92), PackedInt32Array(95, 99, 94), PackedInt32Array(94, 99, 98), PackedInt32Array(94, 98, 96), PackedInt32Array(96, 98, 97), PackedInt32Array(91, 101, 90), PackedInt32Array(90, 101, 100), PackedInt32Array(103, 92, 102), PackedInt32Array(102, 92, 93), PackedInt32Array(89, 107, 88), PackedInt32Array(88, 107, 104), PackedInt32Array(104, 107, 106), PackedInt32Array(104, 106, 105), PackedInt32Array(109, 108, 110), PackedInt32Array(110, 108, 104), PackedInt32Array(110, 111, 109), PackedInt32Array(113, 112, 114), PackedInt32Array(114, 112, 115), PackedInt32Array(116, 120, 117), PackedInt32Array(117, 120, 118), PackedInt32Array(118, 120, 119), PackedInt32Array(106, 107, 112), PackedInt32Array(112, 107, 115), PackedInt32Array(105, 110, 104), PackedInt32Array(105, 106, 116), PackedInt32Array(116, 106, 120), PackedInt32Array(124, 123, 125), PackedInt32Array(125, 123, 126), PackedInt32Array(125, 126, 122), PackedInt32Array(125, 122, 121)]
 geometry_parsed_geometry_type = 1
 geometry_collision_mask = 1
 agent_height = 0.5
 agent_radius = 0.25
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_ffs6e"]
-size = Vector3(1.9, 0.5, 1.9)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_ac8h3"]
 size = Vector3(1.9, 0.5, 1.9)
@@ -251,20 +250,89 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -17)
 [node name="SM_Wall_2x33" parent="Geometry" unique_id=2003570350 instance=ExtResource("2_23v7o")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, -3, -16)
 
+[node name="WallCluster" type="Node3D" parent="Geometry" unique_id=1667917518]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, -3.210477, -18.956707)
+
+[node name="SM_Wall_2x100" parent="Geometry/WallCluster" unique_id=1051636252 instance=ExtResource("2_23v7o")]
+
+[node name="SM_Wall_2x101" parent="Geometry/WallCluster" unique_id=944940599 instance=ExtResource("2_23v7o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.0024533, 0, 0)
+
+[node name="SM_Wall_2x102" parent="Geometry/WallCluster" unique_id=870669490 instance=ExtResource("2_23v7o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.9534512, 0, 0)
+
+[node name="WallCluster2" type="Node3D" parent="Geometry" unique_id=713525531]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.9613147, -3.210477, -18.956707)
+
+[node name="SM_Wall_2x100" parent="Geometry/WallCluster2" unique_id=1703313550 instance=ExtResource("2_23v7o")]
+
+[node name="SM_Wall_2x101" parent="Geometry/WallCluster2" unique_id=527504893 instance=ExtResource("2_23v7o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.0024533, 0, 0)
+
+[node name="SM_Wall_2x102" parent="Geometry/WallCluster2" unique_id=1020733256 instance=ExtResource("2_23v7o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.9534512, 0, 0)
+
+[node name="WallCluster3" type="Node3D" parent="Geometry" unique_id=1513114370]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.9801946, -3.210477, -18.956707)
+
+[node name="SM_Wall_2x100" parent="Geometry/WallCluster3" unique_id=1674986751 instance=ExtResource("2_23v7o")]
+
+[node name="SM_Wall_2x101" parent="Geometry/WallCluster3" unique_id=1347721935 instance=ExtResource("2_23v7o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.0024533, 0, 0)
+
+[node name="SM_Wall_2x102" parent="Geometry/WallCluster3" unique_id=451977439 instance=ExtResource("2_23v7o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.9534512, 0, 0)
+
+[node name="WallCluster4" type="Node3D" parent="Geometry" unique_id=321574025]
+transform = Transform3D(-0.007996514, 0, 0.99996805, 0, 1, 0, -0.99996805, 0, -0.007996514, 12.068963, -3.210477, -19.959364)
+
+[node name="SM_Wall_2x100" parent="Geometry/WallCluster4" unique_id=1021541840 instance=ExtResource("2_23v7o")]
+
+[node name="SM_Wall_2x101" parent="Geometry/WallCluster4" unique_id=352005631 instance=ExtResource("2_23v7o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.0024533, 0, 0)
+
+[node name="SM_Wall_2x102" parent="Geometry/WallCluster4" unique_id=1829844623 instance=ExtResource("2_23v7o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.9534512, 0, 0)
+
+[node name="WallCluster5" type="Node3D" parent="Geometry" unique_id=2077568645]
+transform = Transform3D(-0.007996514, 0, 0.99996805, 0, 1, 0, -0.99996805, 0, -0.007996514, 12.068963, -3.210477, -25.921621)
+
+[node name="SM_Wall_2x100" parent="Geometry/WallCluster5" unique_id=1706237479 instance=ExtResource("2_23v7o")]
+
+[node name="SM_Wall_2x101" parent="Geometry/WallCluster5" unique_id=576075627 instance=ExtResource("2_23v7o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.0024533, 0, 0)
+
+[node name="SM_Wall_2x102" parent="Geometry/WallCluster5" unique_id=641319434 instance=ExtResource("2_23v7o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.9534512, 0, 0)
+
+[node name="WallCluster6" type="Node3D" parent="Geometry" unique_id=1901720862]
+transform = Transform3D(-0.007996514, 0, 0.99996805, 0, 1, 0, -0.99996805, 0, -0.007996514, 12.068963, -3.210477, -31.90264)
+
+[node name="SM_Wall_2x100" parent="Geometry/WallCluster6" unique_id=77675742 instance=ExtResource("2_23v7o")]
+
+[node name="SM_Wall_2x101" parent="Geometry/WallCluster6" unique_id=295370740 instance=ExtResource("2_23v7o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.0024533, 0, 0)
+
+[node name="SM_Wall_2x102" parent="Geometry/WallCluster6" unique_id=1532504953 instance=ExtResource("2_23v7o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.9534512, 0, 0)
+
 [node name="SM_Wall_2x34" parent="Geometry" unique_id=726329768 instance=ExtResource("2_23v7o")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, -17)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.056181908, 0, -17)
+
+[node name="SM_Wall_2x101" parent="Geometry" unique_id=253571245 instance=ExtResource("2_23v7o")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.056181908, 0, -18.016073)
 
 [node name="SM_Wall_2x35" parent="Geometry" unique_id=812846095 instance=ExtResource("2_23v7o")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -18)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -41.17989)
 
 [node name="SM_Wall_2x36" parent="Geometry" unique_id=972249774 instance=ExtResource("2_23v7o")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 3, -18)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 3, -41.17989)
 
 [node name="SM_Floor_2x24" parent="Geometry" unique_id=1525735607 instance=ExtResource("1_uvi8m")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, -1, -15)
 
 [node name="SM_Wall_2x37" parent="Geometry" unique_id=50053657 instance=ExtResource("2_23v7o")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, -1, -15)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.12872219, -1, -15)
 
 [node name="SM_Wall_2x38" parent="Geometry" unique_id=273849342 instance=ExtResource("2_23v7o")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 2, -15)
@@ -273,7 +341,7 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 2
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, -1, -13)
 
 [node name="SM_Wall_2x39" parent="Geometry" unique_id=1954310662 instance=ExtResource("2_23v7o")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, -1, -13)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.10952759, -1, -13)
 
 [node name="SM_Wall_2x40" parent="Geometry" unique_id=1888846520 instance=ExtResource("2_23v7o")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 2, -13)
@@ -285,7 +353,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, -1, -11)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, -3, -10)
 
 [node name="SM_Wall_2x42" parent="Geometry" unique_id=404393734 instance=ExtResource("2_23v7o")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, -1, -11)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.056756496, -1, -11)
 
 [node name="SM_Wall_2x43" parent="Geometry" unique_id=1383796225 instance=ExtResource("2_23v7o")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 2, -11)
@@ -299,14 +367,32 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0
 [node name="SM_Floor_2x28" parent="Geometry" unique_id=1308406374 instance=ExtResource("1_uvi8m")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -17)
 
+[node name="SM_Floor_2x61" parent="Geometry" unique_id=837454617 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -40.253716)
+
+[node name="SM_Floor_2x64" parent="Geometry" unique_id=1835684498 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -38.261818)
+
+[node name="SM_Floor_2x65" parent="Geometry" unique_id=2036407282 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.012041, 0, -38.261818)
+
+[node name="SM_Floor_2x66" parent="Geometry" unique_id=159327952 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9717989, 0, -38.261818)
+
+[node name="SM_Floor_2x62" parent="Geometry" unique_id=939385161 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.993762, 0, -40.253716)
+
+[node name="SM_Floor_2x63" parent="Geometry" unique_id=2040396902 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9862242, 0, -40.253716)
+
 [node name="SM_Wall_2x45" parent="Geometry" unique_id=1201475052 instance=ExtResource("2_23v7o")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, -3, -16)
 
 [node name="SM_Wall_Door_2x5" parent="Geometry" unique_id=1642818156 instance=ExtResource("3_5pryq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -18)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -41.17989)
 
 [node name="SM_Wall_2x46" parent="Geometry" unique_id=1457626641 instance=ExtResource("2_23v7o")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 3, -18)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 3, -41.17989)
 
 [node name="SM_Floor_2x29" parent="Geometry" unique_id=735898885 instance=ExtResource("1_uvi8m")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, -1, -15)
@@ -326,20 +412,300 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -9)
 [node name="SM_Floor_2x33" parent="Geometry" unique_id=159543886 instance=ExtResource("1_uvi8m")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -17)
 
+[node name="FloorCluster" type="Node3D" parent="Geometry" unique_id=783814795]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.898465, 0.09305143, -26.725801)
+
+[node name="SM_Floor_2x67" parent="Geometry/FloorCluster" unique_id=2096616122 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2.0405197)
+
+[node name="SM_Floor_2x68" parent="Geometry/FloorCluster" unique_id=1072149146 instance=ExtResource("1_uvi8m")]
+
+[node name="SM_Floor_2x70" parent="Geometry/FloorCluster" unique_id=1042234926 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.028656, 0, 0)
+
+[node name="SM_Floor_2x69" parent="Geometry/FloorCluster" unique_id=436046010 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.0354843)
+
+[node name="SM_Floor_2x71" parent="Geometry/FloorCluster" unique_id=627167008 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.028656, 0, 2.0354843)
+
+[node name="SM_Floor_2x72" parent="Geometry/FloorCluster" unique_id=1313834941 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.028656, 0, -2.0508156)
+
+[node name="FloorCluster3" type="Node3D" parent="Geometry" unique_id=1757409762]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.114804, -3.8988872, -26.725801)
+
+[node name="SM_Floor_2x67" parent="Geometry/FloorCluster3" unique_id=682796062 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2.0405197)
+
+[node name="SM_Floor_2x68" parent="Geometry/FloorCluster3" unique_id=820697125 instance=ExtResource("1_uvi8m")]
+
+[node name="SM_Floor_2x70" parent="Geometry/FloorCluster3" unique_id=1303414306 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.028656, 0, 0)
+
+[node name="SM_Floor_2x69" parent="Geometry/FloorCluster3" unique_id=1702832530 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.0354843)
+
+[node name="SM_Floor_2x71" parent="Geometry/FloorCluster3" unique_id=995670696 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.028656, 0, 2.0354843)
+
+[node name="SM_Floor_2x72" parent="Geometry/FloorCluster3" unique_id=456927882 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.028656, 0, -2.0508156)
+
+[node name="FloorCluster4" type="Node3D" parent="Geometry" unique_id=2063185613]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.0818415, -3.8988872, -26.691624)
+
+[node name="SM_Floor_2x67" parent="Geometry/FloorCluster4" unique_id=1615025876 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2.0405197)
+
+[node name="SM_Floor_2x68" parent="Geometry/FloorCluster4" unique_id=469073238 instance=ExtResource("1_uvi8m")]
+
+[node name="SM_Floor_2x70" parent="Geometry/FloorCluster4" unique_id=87044825 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.028656, 0, 0)
+
+[node name="SM_Floor_2x69" parent="Geometry/FloorCluster4" unique_id=1598514673 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.0354843)
+
+[node name="SM_Floor_2x71" parent="Geometry/FloorCluster4" unique_id=581499832 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.028656, 0, 2.0354843)
+
+[node name="SM_Floor_2x72" parent="Geometry/FloorCluster4" unique_id=1986657771 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.028656, 0, -2.0508156)
+
+[node name="FloorCluster5" type="Node3D" parent="Geometry" unique_id=1964541004]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9805269, -3.8988872, -26.691624)
+
+[node name="SM_Floor_2x67" parent="Geometry/FloorCluster5" unique_id=1348098635 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2.0405197)
+
+[node name="SM_Floor_2x68" parent="Geometry/FloorCluster5" unique_id=441689954 instance=ExtResource("1_uvi8m")]
+
+[node name="SM_Floor_2x70" parent="Geometry/FloorCluster5" unique_id=193784479 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.028656, 0, 0)
+
+[node name="SM_Floor_2x69" parent="Geometry/FloorCluster5" unique_id=1098755920 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.0354843)
+
+[node name="SM_Floor_2x71" parent="Geometry/FloorCluster5" unique_id=1078919218 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.028656, 0, 2.0354843)
+
+[node name="SM_Floor_2x72" parent="Geometry/FloorCluster5" unique_id=997627208 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.028656, 0, -2.0508156)
+
+[node name="FloorCluster8" type="Node3D" parent="Geometry" unique_id=1063486662]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.108388, -3.8988872, -26.691624)
+
+[node name="SM_Floor_2x67" parent="Geometry/FloorCluster8" unique_id=372404816 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2.0405197)
+
+[node name="SM_Floor_2x68" parent="Geometry/FloorCluster8" unique_id=1307491083 instance=ExtResource("1_uvi8m")]
+
+[node name="SM_Floor_2x70" parent="Geometry/FloorCluster8" unique_id=1435271545 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.028656, 0, 0)
+
+[node name="SM_Floor_2x69" parent="Geometry/FloorCluster8" unique_id=1920544722 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.0354843)
+
+[node name="SM_Floor_2x71" parent="Geometry/FloorCluster8" unique_id=253800883 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.028656, 0, 2.0354843)
+
+[node name="SM_Floor_2x72" parent="Geometry/FloorCluster8" unique_id=1458447294 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.028656, 0, -2.0508156)
+
+[node name="FloorCluster7" type="Node3D" parent="Geometry" unique_id=1748090226]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.0171669, -3.8988872, -21.726368)
+
+[node name="SM_Floor_2x67" parent="Geometry/FloorCluster7" unique_id=633216943 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2.0405197)
+
+[node name="SM_Floor_2x68" parent="Geometry/FloorCluster7" unique_id=98049924 instance=ExtResource("1_uvi8m")]
+
+[node name="SM_Floor_2x70" parent="Geometry/FloorCluster7" unique_id=1774769468 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.028656, 0, 0)
+
+[node name="SM_Floor_2x69" parent="Geometry/FloorCluster7" unique_id=729983274 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.0354843)
+
+[node name="SM_Floor_2x71" parent="Geometry/FloorCluster7" unique_id=825611830 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.028656, 0, 2.0354843)
+
+[node name="SM_Floor_2x72" parent="Geometry/FloorCluster7" unique_id=1480482223 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.028656, 0, -2.0508156)
+
+[node name="FloorCluster9" type="Node3D" parent="Geometry" unique_id=207793683]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.93501115, -3.8988872, -21.726368)
+
+[node name="SM_Floor_2x67" parent="Geometry/FloorCluster9" unique_id=1416613954 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2.0405197)
+
+[node name="SM_Floor_2x68" parent="Geometry/FloorCluster9" unique_id=1272420337 instance=ExtResource("1_uvi8m")]
+
+[node name="SM_Floor_2x70" parent="Geometry/FloorCluster9" unique_id=1577387734 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.028656, 0, 0)
+
+[node name="SM_Floor_2x69" parent="Geometry/FloorCluster9" unique_id=1834022258 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.0354843)
+
+[node name="SM_Floor_2x71" parent="Geometry/FloorCluster9" unique_id=523548734 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.028656, 0, 2.0354843)
+
+[node name="SM_Floor_2x72" parent="Geometry/FloorCluster9" unique_id=1348386266 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.028656, 0, -2.0508156)
+
+[node name="FloorCluster10" type="Node3D" parent="Geometry" unique_id=1051349597]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.022355, -3.8988872, -21.726368)
+
+[node name="SM_Floor_2x67" parent="Geometry/FloorCluster10" unique_id=485444817 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2.0405197)
+
+[node name="SM_Floor_2x68" parent="Geometry/FloorCluster10" unique_id=560560246 instance=ExtResource("1_uvi8m")]
+
+[node name="SM_Floor_2x70" parent="Geometry/FloorCluster10" unique_id=1662004541 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.028656, 0, 0)
+
+[node name="SM_Floor_2x69" parent="Geometry/FloorCluster10" unique_id=572640411 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.0354843)
+
+[node name="SM_Floor_2x71" parent="Geometry/FloorCluster10" unique_id=686177367 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.028656, 0, 2.0354843)
+
+[node name="SM_Floor_2x72" parent="Geometry/FloorCluster10" unique_id=1935644466 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.028656, 0, -2.0508156)
+
+[node name="FloorCluster11" type="Node3D" parent="Geometry" unique_id=1587394762]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.060832, -3.8988872, -21.726368)
+
+[node name="SM_Floor_2x67" parent="Geometry/FloorCluster11" unique_id=716623100 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2.0405197)
+
+[node name="SM_Floor_2x68" parent="Geometry/FloorCluster11" unique_id=209822071 instance=ExtResource("1_uvi8m")]
+
+[node name="SM_Floor_2x70" parent="Geometry/FloorCluster11" unique_id=864336220 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.028656, 0, 0)
+
+[node name="SM_Floor_2x69" parent="Geometry/FloorCluster11" unique_id=822821182 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.0354843)
+
+[node name="SM_Floor_2x71" parent="Geometry/FloorCluster11" unique_id=1386212142 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.028656, 0, 2.0354843)
+
+[node name="SM_Floor_2x72" parent="Geometry/FloorCluster11" unique_id=476295622 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.028656, 0, -2.0508156)
+
+[node name="FloorCluster6" type="Node3D" parent="Geometry" unique_id=80135690]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.007412, -3.8988872, -32.792366)
+
+[node name="SM_Floor_2x67" parent="Geometry/FloorCluster6" unique_id=662908085 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2.0405197)
+
+[node name="SM_Floor_2x68" parent="Geometry/FloorCluster6" unique_id=709707526 instance=ExtResource("1_uvi8m")]
+
+[node name="SM_Floor_2x70" parent="Geometry/FloorCluster6" unique_id=1111933822 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.028656, 0, 0)
+
+[node name="SM_Floor_2x69" parent="Geometry/FloorCluster6" unique_id=675098754 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.0354843)
+
+[node name="SM_Floor_2x71" parent="Geometry/FloorCluster6" unique_id=1453331400 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.028656, 0, 2.0354843)
+
+[node name="SM_Floor_2x72" parent="Geometry/FloorCluster6" unique_id=1808133479 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.028656, 0, -2.0508156)
+
+[node name="FloorCluster12" type="Node3D" parent="Geometry" unique_id=1027922812]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.901927, -3.8988872, -32.792366)
+
+[node name="SM_Floor_2x67" parent="Geometry/FloorCluster12" unique_id=1289943062 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2.0405197)
+
+[node name="SM_Floor_2x68" parent="Geometry/FloorCluster12" unique_id=1807564772 instance=ExtResource("1_uvi8m")]
+
+[node name="SM_Floor_2x70" parent="Geometry/FloorCluster12" unique_id=1962754118 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.028656, 0, 0)
+
+[node name="SM_Floor_2x69" parent="Geometry/FloorCluster12" unique_id=2010613034 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.0354843)
+
+[node name="SM_Floor_2x71" parent="Geometry/FloorCluster12" unique_id=489321597 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.028656, 0, 2.0354843)
+
+[node name="SM_Floor_2x72" parent="Geometry/FloorCluster12" unique_id=927061656 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.028656, 0, -2.0508156)
+
+[node name="FloorCluster13" type="Node3D" parent="Geometry" unique_id=509982723]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7707529, -3.8988872, -32.792366)
+
+[node name="SM_Floor_2x67" parent="Geometry/FloorCluster13" unique_id=1948297566 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2.0405197)
+
+[node name="SM_Floor_2x68" parent="Geometry/FloorCluster13" unique_id=1633739917 instance=ExtResource("1_uvi8m")]
+
+[node name="SM_Floor_2x70" parent="Geometry/FloorCluster13" unique_id=341577963 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.028656, 0, 0)
+
+[node name="SM_Floor_2x69" parent="Geometry/FloorCluster13" unique_id=445780424 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.0354843)
+
+[node name="SM_Floor_2x71" parent="Geometry/FloorCluster13" unique_id=128397320 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.028656, 0, 2.0354843)
+
+[node name="SM_Floor_2x72" parent="Geometry/FloorCluster13" unique_id=2126645187 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.028656, 0, -2.0508156)
+
+[node name="FloorCluster14" type="Node3D" parent="Geometry" unique_id=609980765]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.1660793, -3.8988872, -32.792366)
+
+[node name="SM_Floor_2x67" parent="Geometry/FloorCluster14" unique_id=285281111 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2.0405197)
+
+[node name="SM_Floor_2x68" parent="Geometry/FloorCluster14" unique_id=1407900830 instance=ExtResource("1_uvi8m")]
+
+[node name="SM_Floor_2x70" parent="Geometry/FloorCluster14" unique_id=77486274 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.028656, 0, 0)
+
+[node name="SM_Floor_2x69" parent="Geometry/FloorCluster14" unique_id=128821334 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.0354843)
+
+[node name="SM_Floor_2x71" parent="Geometry/FloorCluster14" unique_id=951145963 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.028656, 0, 2.0354843)
+
+[node name="SM_Floor_2x72" parent="Geometry/FloorCluster14" unique_id=1935470948 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.028656, 0, -2.0508156)
+
+[node name="FloorCluster2" type="Node3D" parent="Geometry" unique_id=1281259918]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.454339, 0.09477043, -28.202444)
+
+[node name="SM_Floor_2x67" parent="Geometry/FloorCluster2" unique_id=466797926 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2.0405197)
+
+[node name="SM_Floor_2x68" parent="Geometry/FloorCluster2" unique_id=1281523523 instance=ExtResource("1_uvi8m")]
+
+[node name="SM_Floor_2x70" parent="Geometry/FloorCluster2" unique_id=133960624 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.028656, 0, 0)
+
+[node name="SM_Floor_2x69" parent="Geometry/FloorCluster2" unique_id=115195786 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.0354843)
+
+[node name="SM_Floor_2x71" parent="Geometry/FloorCluster2" unique_id=892490934 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.028656, 0, 2.0354843)
+
+[node name="SM_Floor_2x72" parent="Geometry/FloorCluster2" unique_id=1157365958 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.028656, 0, -2.0508156)
+
 [node name="SM_Wall_2x48" parent="Geometry" unique_id=1564400090 instance=ExtResource("2_23v7o")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 0, -17)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 0, -40.003834)
 
 [node name="SM_Wall_2x49" parent="Geometry" unique_id=225154183 instance=ExtResource("2_23v7o")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 3, -17)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 3, -40.039265)
 
 [node name="SM_Wall_2x50" parent="Geometry" unique_id=281733922 instance=ExtResource("2_23v7o")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -3, -16)
 
 [node name="SM_Wall_2x51" parent="Geometry" unique_id=995610766 instance=ExtResource("2_23v7o")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -18)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -41.17989)
 
 [node name="SM_Wall_2x52" parent="Geometry" unique_id=668768285 instance=ExtResource("2_23v7o")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 3, -18)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 3, -41.17989)
 
 [node name="SM_Floor_2x34" parent="Geometry" unique_id=1295610638 instance=ExtResource("1_uvi8m")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -1, -15)
@@ -378,187 +744,214 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -9)
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 0, -9)
 
 [node name="SM_Floor_2x38" parent="Geometry" unique_id=635110362 instance=ExtResource("1_uvi8m")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1.5, -25)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1.5, -48.17989)
 
 [node name="SM_Wall_2x61" parent="Geometry" unique_id=1852567922 instance=ExtResource("2_23v7o")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 1.5, -25)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 1.5, -48.17989)
 
 [node name="SM_Wall_2x62" parent="Geometry" unique_id=142102661 instance=ExtResource("2_23v7o")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 4.5, -25)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 4.5, -48.17989)
 
 [node name="SM_Wall_2x63" parent="Geometry" unique_id=1597558389 instance=ExtResource("2_23v7o")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1.5, -26)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1.5, -49.17989)
 
 [node name="SM_Wall_2x64" parent="Geometry" unique_id=1270723289 instance=ExtResource("2_23v7o")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 4.5, -26)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 4.5, -49.17989)
 
 [node name="SM_Floor_2x39" parent="Geometry" unique_id=1751151230 instance=ExtResource("1_uvi8m")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1.5, -23)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1.5, -46.17989)
 
 [node name="SM_Wall_2x65" parent="Geometry" unique_id=755737594 instance=ExtResource("2_23v7o")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, -1.5, -22)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, -1.5, -45.17989)
 
 [node name="SM_Wall_2x66" parent="Geometry" unique_id=1024719970 instance=ExtResource("2_23v7o")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 1.5, -23)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 1.5, -46.17989)
 
 [node name="SM_Wall_2x67" parent="Geometry" unique_id=405132609 instance=ExtResource("2_23v7o")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 4.5, -23)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 4.5, -46.17989)
 
 [node name="SM_Floor_2x40" parent="Geometry" unique_id=541842964 instance=ExtResource("1_uvi8m")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -21)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -44.17989)
 
 [node name="SM_Wall_2x68" parent="Geometry" unique_id=679397765 instance=ExtResource("2_23v7o")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, -21)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, -44.17989)
 
 [node name="SM_Wall_2x69" parent="Geometry" unique_id=1781454904 instance=ExtResource("2_23v7o")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 3, -21)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 3, -44.17989)
 
 [node name="SM_Floor_2x41" parent="Geometry" unique_id=1553382427 instance=ExtResource("1_uvi8m")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -19)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -42.17989)
 
 [node name="SM_Wall_2x70" parent="Geometry" unique_id=291711805 instance=ExtResource("2_23v7o")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, -19)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, -42.17989)
 
 [node name="SM_Wall_2x71" parent="Geometry" unique_id=581258670 instance=ExtResource("2_23v7o")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 3, -19)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 3, -42.17989)
 
 [node name="SM_Floor_2x42" parent="Geometry" unique_id=1549677967 instance=ExtResource("1_uvi8m")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 1.5, -25)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 1.5, -48.17989)
 
 [node name="SM_Wall_2x72" parent="Geometry" unique_id=604909072 instance=ExtResource("2_23v7o")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 1.5, -26)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 1.5, -49.17989)
 
 [node name="SM_Wall_2x73" parent="Geometry" unique_id=1178426536 instance=ExtResource("2_23v7o")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 4.5, -26)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 4.5, -49.17989)
 
 [node name="SM_Floor_2x43" parent="Geometry" unique_id=3790867 instance=ExtResource("1_uvi8m")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 1.5, -23)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 1.5, -46.17989)
 
 [node name="SM_Wall_2x74" parent="Geometry" unique_id=588260650 instance=ExtResource("2_23v7o")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, -1.5, -22)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, -1.5, -45.17989)
 
 [node name="SM_Floor_2x44" parent="Geometry" unique_id=1150886296 instance=ExtResource("1_uvi8m")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -21)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -44.17989)
 
 [node name="SM_Floor_2x45" parent="Geometry" unique_id=1441257573 instance=ExtResource("1_uvi8m")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -19)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -42.17989)
 
 [node name="SM_Floor_2x46" parent="Geometry" unique_id=1079796047 instance=ExtResource("1_uvi8m")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 1.5, -25)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 1.5, -48.17989)
 
 [node name="SM_Wall_2x75" parent="Geometry" unique_id=99893790 instance=ExtResource("2_23v7o")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 1.5, -25)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 1.5, -48.17989)
 
 [node name="SM_Wall_2x76" parent="Geometry" unique_id=981405778 instance=ExtResource("2_23v7o")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 4.5, -25)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 4.5, -48.17989)
 
 [node name="SM_Wall_2x77" parent="Geometry" unique_id=1476823166 instance=ExtResource("2_23v7o")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 1.5, -26)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 1.5, -49.17989)
 
 [node name="SM_Wall_2x78" parent="Geometry" unique_id=132189686 instance=ExtResource("2_23v7o")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 4.5, -26)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 4.5, -49.17989)
 
 [node name="SM_Floor_2x47" parent="Geometry" unique_id=742819703 instance=ExtResource("1_uvi8m")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 1.5, -23)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 1.5, -46.17989)
 
 [node name="SM_Wall_2x79" parent="Geometry" unique_id=998573562 instance=ExtResource("2_23v7o")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 1.5, -23)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 1.5, -46.17989)
 
 [node name="SM_Wall_2x80" parent="Geometry" unique_id=525024238 instance=ExtResource("2_23v7o")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 4.5, -23)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 4.5, -46.17989)
 
 [node name="SM_Wall_2x81" parent="Geometry" unique_id=1246893393 instance=ExtResource("2_23v7o")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -1.5, -22)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -1.5, -45.17989)
 
 [node name="SM_Floor_2x48" parent="Geometry" unique_id=1162240084 instance=ExtResource("1_uvi8m")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -21)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -44.17989)
 
 [node name="SM_Wall_2x82" parent="Geometry" unique_id=985009945 instance=ExtResource("2_23v7o")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 0, -21)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 0, -44.17989)
 
 [node name="SM_Wall_2x83" parent="Geometry" unique_id=1487593628 instance=ExtResource("2_23v7o")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 3, -21)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 3, -44.17989)
 
 [node name="SM_Floor_2x49" parent="Geometry" unique_id=812710929 instance=ExtResource("1_uvi8m")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -19)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -42.17989)
 
 [node name="SM_Wall_Door_2x6" parent="Geometry" unique_id=1394946838 instance=ExtResource("3_5pryq")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 0, -19)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 0, -42.17989)
 
 [node name="SM_Wall_2x84" parent="Geometry" unique_id=2033347410 instance=ExtResource("2_23v7o")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 3, -19)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 3, -42.17989)
 
 [node name="SM_Floor_2x50" parent="Geometry" unique_id=1430334544 instance=ExtResource("1_uvi8m")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, -21)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, -44.17989)
 
 [node name="SM_Wall_2x85" parent="Geometry" unique_id=580232353 instance=ExtResource("2_23v7o")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, -22)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, -45.17989)
 
 [node name="SM_Wall_2x86" parent="Geometry" unique_id=444678127 instance=ExtResource("2_23v7o")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 3, -22)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 3, -45.17989)
 
 [node name="SM_Floor_2x51" parent="Geometry" unique_id=871150101 instance=ExtResource("1_uvi8m")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, -19)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, -42.17989)
 
 [node name="SM_Floor_2x52" parent="Geometry" unique_id=528004043 instance=ExtResource("1_uvi8m")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, -17)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.1783915, -1.8410404, -34.13089)
+
+[node name="SM_Floor_2x59" parent="Geometry" unique_id=1685796491 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.096838, -0.92452097, -27.73457)
+
+[node name="SM_Floor_2x67" parent="Geometry" unique_id=1632083186 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.6516473, 0.26433063, -30.218277)
+
+[node name="SM_Floor_2x60" parent="Geometry" unique_id=437121431 instance=ExtResource("1_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.4529948, -0.025838375, -23.134573)
 
 [node name="SM_Wall_2x87" parent="Geometry" unique_id=288087182 instance=ExtResource("2_23v7o")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, -16)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, -0.008070469, -39.546402)
 
 [node name="SM_Wall_2x88" parent="Geometry" unique_id=1415080794 instance=ExtResource("2_23v7o")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 3, -16)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 3, -38.963684)
 
 [node name="SM_Floor_2x53" parent="Geometry" unique_id=395999323 instance=ExtResource("1_uvi8m")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, -21)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, -44.17989)
 
 [node name="SM_Wall_2x89" parent="Geometry" unique_id=52358226 instance=ExtResource("2_23v7o")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, -22)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, -45.17989)
 
 [node name="SM_Wall_2x90" parent="Geometry" unique_id=1402215824 instance=ExtResource("2_23v7o")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 3, -22)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 3, -45.17989)
 
 [node name="SM_Floor_2x54" parent="Geometry" unique_id=1938692433 instance=ExtResource("1_uvi8m")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, -19)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, -42.17989)
 
 [node name="SM_Floor_2x55" parent="Geometry" unique_id=583659469 instance=ExtResource("1_uvi8m")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, -17)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.741511, 1.3062341, -26.009018)
 
 [node name="SM_Wall_2x91" parent="Geometry" unique_id=1731291481 instance=ExtResource("2_23v7o")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, -16)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, -39.53724)
 
 [node name="SM_Wall_2x92" parent="Geometry" unique_id=936984311 instance=ExtResource("2_23v7o")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 3, -16)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 3, -38.9804)
 
 [node name="SM_Floor_2x56" parent="Geometry" unique_id=1566745840 instance=ExtResource("1_uvi8m")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, -21)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, -44.17989)
 
 [node name="SM_Wall_2x93" parent="Geometry" unique_id=1250391372 instance=ExtResource("2_23v7o")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 12, 3, -21)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 12, 3, -44.17989)
 
 [node name="SM_Wall_2x94" parent="Geometry" unique_id=1083730287 instance=ExtResource("2_23v7o")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, -22)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, -45.17989)
 
 [node name="SM_Wall_2x95" parent="Geometry" unique_id=1708073172 instance=ExtResource("2_23v7o")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 3, -22)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 3, -45.17989)
 
 [node name="SM_Floor_2x57" parent="Geometry" unique_id=683318051 instance=ExtResource("1_uvi8m")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, -19)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, -42.17989)
 
 [node name="SM_Wall_2x96" parent="Geometry" unique_id=1282992776 instance=ExtResource("2_23v7o")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 12, 3, -19)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 12, 3, -42.17989)
 
 [node name="SM_Floor_2x58" parent="Geometry" unique_id=39210639 instance=ExtResource("1_uvi8m")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, -17)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, -40.473667)
 
 [node name="SM_Wall_2x97" parent="Geometry" unique_id=1531521302 instance=ExtResource("2_23v7o")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 12, 3, -17)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 12, 3, -40.15006)
 
 [node name="SM_Wall_2x98" parent="Geometry" unique_id=1383089277 instance=ExtResource("2_23v7o")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, -16)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, -39.51082)
 
 [node name="SM_Wall_2x99" parent="Geometry" unique_id=1068638895 instance=ExtResource("2_23v7o")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 3, -16)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 3, -39.01987)
+
+[node name="SM_Floor_1x1" parent="Geometry" unique_id=1471621934 instance=ExtResource("4_23v7o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.4964294, 0.0039850473, -18.504908)
+
+[node name="SM_Floor_1x2" parent="Geometry" unique_id=1836955687 instance=ExtResource("4_23v7o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.489324, 0.0039850473, -18.504908)
+
+[node name="SM_Floor_1x3" parent="Geometry" unique_id=453000563 instance=ExtResource("4_23v7o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.4825563, 0.0039850473, -18.504908)
+
+[node name="SM_Floor_1x4" parent="Geometry" unique_id=1892575227 instance=ExtResource("4_23v7o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.4849498, 0.0039850473, -18.504908)
+
+[node name="SM_Floor_1x5" parent="Geometry" unique_id=1501184960 instance=ExtResource("4_23v7o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4828353, 0.0039850473, -18.504908)
+
+[node name="SM_Floor_1x6" parent="Geometry" unique_id=441271866 instance=ExtResource("4_23v7o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.48913097, 0.0039850473, -18.504908)
 
 [node name="SM_Hide_TubeWall_6x4" parent="Geometry" unique_id=941956317 instance=ExtResource("4_q5mwu")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 3, 0, 6)
@@ -566,16 +959,17 @@ transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 3, 0
 [node name="SM_Hide_Tube_Left" parent="Geometry" unique_id=1030109458 instance=ExtResource("5_ksubm")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 3, 0, 6)
 
-[node name="SM_Hide_Tube_Left" parent="Geometry/SM_Hide_Tube_Left" index="0" unique_id=1165532939]
+[node name="SM_Hide_Tube_Left" parent="Geometry/SM_Hide_Tube_Left" index="0" unique_id=2089148148]
 material_override = ExtResource("18_fk9sk")
 
 [node name="SM_Hide_TubeWall_6x5" parent="Geometry" unique_id=1616873035 instance=ExtResource("4_q5mwu")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 12, 0, -19)
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 12, 0, -42.17989)
 
 [node name="SM_Hide_Tube_Left2" parent="Geometry" unique_id=2066285924 instance=ExtResource("5_ksubm")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 12, 0, -19)
 
-[node name="SM_Hide_Tube_Left" parent="Geometry/SM_Hide_Tube_Left2" index="0" unique_id=1165532939]
+[node name="SM_Hide_Tube_Left" parent="Geometry/SM_Hide_Tube_Left2" index="0" unique_id=2089148148]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.17989, 0, 0)
 material_override = ExtResource("18_fk9sk")
 
 [node name="Ceilings" type="Node3D" parent="." unique_id=795199119]
@@ -644,112 +1038,145 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 3, -3)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 3, -1)
 
 [node name="SM_Ceiling_2x23" parent="Ceilings" unique_id=140870503 instance=ExtResource("6_itw4x")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 3, -17)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 3.0631647, -17)
+
+[node name="CeilingCluster" type="Node3D" parent="Ceilings" unique_id=1357545656]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 6.3824325, -22.289576)
+
+[node name="SM_Ceiling_2x59" parent="Ceilings/CeilingCluster" unique_id=1697943508 instance=ExtResource("6_itw4x")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.016648531, 0, 0)
+
+[node name="SM_Ceiling_2x65" parent="Ceilings/CeilingCluster" unique_id=662671886 instance=ExtResource("6_itw4x")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9959245, 0, 0)
+
+[node name="SM_Ceiling_2x66" parent="Ceilings/CeilingCluster" unique_id=548498812 instance=ExtResource("6_itw4x")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9959245, 0, -1.9628792)
+
+[node name="SM_Ceiling_2x67" parent="Ceilings/CeilingCluster" unique_id=1331753164 instance=ExtResource("6_itw4x")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9959245, 0, -3.9257603)
+
+[node name="SM_Ceiling_2x60" parent="Ceilings/CeilingCluster" unique_id=1594181884 instance=ExtResource("6_itw4x")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.0266786, 0, 0)
+
+[node name="SM_Ceiling_2x61" parent="Ceilings/CeilingCluster" unique_id=984592951 instance=ExtResource("6_itw4x")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.0266786, 0, -1.9972782)
+
+[node name="SM_Ceiling_2x62" parent="Ceilings/CeilingCluster" unique_id=624754815 instance=ExtResource("6_itw4x")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0115561485, 0, -1.9724312)
+
+[node name="SM_Ceiling_2x63" parent="Ceilings/CeilingCluster" unique_id=688719970 instance=ExtResource("6_itw4x")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0115561485, 0, -3.963522)
+
+[node name="SM_Ceiling_2x64" parent="Ceilings/CeilingCluster" unique_id=1429083768 instance=ExtResource("6_itw4x")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.9924545, 0, -3.9651012)
+
+[node name="SM_Light_Fluorescent_1_2m10" parent="Ceilings/CeilingCluster" unique_id=388650846 instance=ExtResource("19_tooea")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0060760975, -0.012706995, -1.8889942)
 
 [node name="SM_Ceiling_2x24" parent="Ceilings" unique_id=168372850 instance=ExtResource("6_itw4x")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 3, -15)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 3.0499806, -15)
 
 [node name="SM_Ceiling_2x25" parent="Ceilings" unique_id=386069212 instance=ExtResource("6_itw4x")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 3, -13)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 3.0345333, -13)
 
 [node name="SM_Ceiling_2x26" parent="Ceilings" unique_id=993230480 instance=ExtResource("6_itw4x")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 3, -11)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 3.0154555, -11)
 
 [node name="SM_Ceiling_2x27" parent="Ceilings" unique_id=1734945623 instance=ExtResource("6_itw4x")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 3, -9)
 
 [node name="SM_Ceiling_2x28" parent="Ceilings" unique_id=1900730083 instance=ExtResource("6_itw4x")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 3, -17)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 3.0958717, -17)
 
 [node name="SM_Ceiling_2x29" parent="Ceilings" unique_id=1994675743 instance=ExtResource("6_itw4x")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 3, -15)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 3.0758197, -15)
 
 [node name="SM_Ceiling_2x30" parent="Ceilings" unique_id=1437448020 instance=ExtResource("6_itw4x")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 3, -13)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 3.0280678, -13)
 
 [node name="SM_Ceiling_2x31" parent="Ceilings" unique_id=683980272 instance=ExtResource("6_itw4x")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 3, -11)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 3.0277681, -11)
 
 [node name="SM_Ceiling_2x32" parent="Ceilings" unique_id=937977386 instance=ExtResource("6_itw4x")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 3, -9)
 
 [node name="SM_Ceiling_2x33" parent="Ceilings" unique_id=535207447 instance=ExtResource("6_itw4x")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 3, -17)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 3.0981998, -17)
 
 [node name="SM_Ceiling_2x34" parent="Ceilings" unique_id=1048526495 instance=ExtResource("6_itw4x")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 3, -15)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 3.0736923, -15.009514)
 
 [node name="SM_Ceiling_2x35" parent="Ceilings" unique_id=282608638 instance=ExtResource("6_itw4x")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 3, -13)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 3.0624902, -13)
 
 [node name="SM_Ceiling_2x36" parent="Ceilings" unique_id=295211591 instance=ExtResource("6_itw4x")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 3, -11)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 3.0430691, -11)
 
 [node name="SM_Ceiling_2x37" parent="Ceilings" unique_id=550947818 instance=ExtResource("6_itw4x")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 3, -9)
 
 [node name="SM_Ceiling_2x38" parent="Ceilings" unique_id=1277451213 instance=ExtResource("6_itw4x")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 6, -25)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 6, -48.17989)
 
 [node name="SM_Ceiling_2x39" parent="Ceilings" unique_id=1724197480 instance=ExtResource("6_itw4x")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 6, -23)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 6, -46.17989)
 
 [node name="SM_Ceiling_2x40" parent="Ceilings" unique_id=185995287 instance=ExtResource("6_itw4x")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 6, -21)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 6, -44.17989)
 
 [node name="SM_Ceiling_2x41" parent="Ceilings" unique_id=1993669043 instance=ExtResource("6_itw4x")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 6, -19)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 6, -42.17989)
 
 [node name="SM_Ceiling_2x42" parent="Ceilings" unique_id=1531576321 instance=ExtResource("6_itw4x")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 6, -25)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 6, -48.17989)
 
 [node name="SM_Ceiling_2x43" parent="Ceilings" unique_id=546875150 instance=ExtResource("6_itw4x")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 6, -23)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 6, -46.17989)
 
 [node name="SM_Ceiling_2x44" parent="Ceilings" unique_id=2092300963 instance=ExtResource("6_itw4x")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 6, -21)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 6, -44.17989)
 
 [node name="SM_Ceiling_2x45" parent="Ceilings" unique_id=369550882 instance=ExtResource("6_itw4x")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 6, -19)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 6, -42.17989)
 
 [node name="SM_Ceiling_2x46" parent="Ceilings" unique_id=66429924 instance=ExtResource("6_itw4x")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 6, -25)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 6, -48.17989)
 
 [node name="SM_Ceiling_2x47" parent="Ceilings" unique_id=1107500450 instance=ExtResource("6_itw4x")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 6, -23)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 6, -46.17989)
 
 [node name="SM_Ceiling_2x48" parent="Ceilings" unique_id=868250993 instance=ExtResource("6_itw4x")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 6, -21)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 6, -44.17989)
 
 [node name="SM_Ceiling_2x49" parent="Ceilings" unique_id=361826528 instance=ExtResource("6_itw4x")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 6, -19)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 6, -42.17989)
 
 [node name="SM_Ceiling_2x50" parent="Ceilings" unique_id=1004437039 instance=ExtResource("6_itw4x")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 4.5, -21)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 4.5, -44.17989)
 
 [node name="SM_Ceiling_2x51" parent="Ceilings" unique_id=2024130050 instance=ExtResource("6_itw4x")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 4.5, -19)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 4.5, -42.17989)
 
 [node name="SM_Ceiling_2x52" parent="Ceilings" unique_id=1914446749 instance=ExtResource("6_itw4x")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 4.5, -17)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 4.5, -40.199974)
 
 [node name="SM_Ceiling_2x53" parent="Ceilings" unique_id=1015719739 instance=ExtResource("6_itw4x")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 4.5, -21)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 4.5, -44.17989)
 
 [node name="SM_Ceiling_2x54" parent="Ceilings" unique_id=1405955957 instance=ExtResource("6_itw4x")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 4.5, -19)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 4.5, -42.17989)
 
 [node name="SM_Ceiling_2x55" parent="Ceilings" unique_id=913104021 instance=ExtResource("6_itw4x")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 4.5, -17)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 4.5, -40.198147)
 
 [node name="SM_Ceiling_2x56" parent="Ceilings" unique_id=592115467 instance=ExtResource("6_itw4x")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 4.5, -21)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 4.5, -44.17989)
 
 [node name="SM_Ceiling_2x57" parent="Ceilings" unique_id=761400899 instance=ExtResource("6_itw4x")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 4.5, -19)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 4.5, -42.17989)
 
 [node name="SM_Ceiling_2x58" parent="Ceilings" unique_id=2037004099 instance=ExtResource("6_itw4x")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 4.5, -17)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 4.5, -40.17017)
 
 [node name="Interactables" type="Node3D" parent="." unique_id=1817174598]
 
@@ -758,7 +1185,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -8)
 plates = [NodePath("../PressurePlate"), NodePath("../PressurePlate2")]
 
 [node name="SlidingDoor2" parent="Interactables" unique_id=85048342 node_paths=PackedStringArray("levers") instance=ExtResource("7_lqei6")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 0, -19)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 0, -42.17989)
 levers = [NodePath("../Lever")]
 
 [node name="PressurePlate" parent="Interactables" unique_id=1782478884 instance=ExtResource("9_5jlkr")]
@@ -769,17 +1196,278 @@ rats_needed = 2
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -5)
 rats_needed = 2
 
-[node name="Area3D" type="Area3D" parent="Interactables" unique_id=29377812]
+[node name="ElectricCluster" type="Node3D" parent="Interactables" unique_id=1127578895]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.50617504, 0, -0.12781334)
+
+[node name="ElectricHazard2" parent="Interactables/ElectricCluster" unique_id=329481016 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.39860606, -3.2627966, -19.827282)
+
+[node name="ElectricHazard3" parent="Interactables/ElectricCluster" unique_id=1317074098 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.4181643, -3.2905097, -19.888826)
+
+[node name="ElectricHazard4" parent="Interactables/ElectricCluster" unique_id=702345137 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3981779, -3.266622, -19.840456)
+
+[node name="ElectricHazard7" parent="Interactables/ElectricCluster" unique_id=989282576 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.429858, -3.2680151, -21.885283)
+
+[node name="ElectricHazard8" parent="Interactables/ElectricCluster" unique_id=2043195585 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.429858, -3.2680151, -23.912832)
+
+[node name="ElectricHazard9" parent="Interactables/ElectricCluster" unique_id=1392334307 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4502053, -3.2680151, -23.912832)
+
+[node name="ElectricHazard10" parent="Interactables/ElectricCluster" unique_id=1403092401 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.46352232, -3.2680151, -23.912832)
+
+[node name="ElectricHazard6" parent="Interactables/ElectricCluster" unique_id=69683354 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.44306, -3.2680151, -21.885283)
+
+[node name="ElectricHazard5" parent="Interactables/ElectricCluster" unique_id=1672554996 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4513049, -3.2680151, -21.885283)
+
+[node name="ElectricCluster2" type="Node3D" parent="Interactables" unique_id=1306777062]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.62166595, 0, -6.1537437)
+
+[node name="ElectricHazard2" parent="Interactables/ElectricCluster2" unique_id=413034783 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.39860606, -3.2627966, -19.827282)
+
+[node name="ElectricHazard3" parent="Interactables/ElectricCluster2" unique_id=834425398 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.4181643, -3.2905097, -19.888826)
+
+[node name="ElectricHazard4" parent="Interactables/ElectricCluster2" unique_id=980195100 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3981779, -3.266622, -19.840456)
+
+[node name="ElectricHazard7" parent="Interactables/ElectricCluster2" unique_id=557323268 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.429858, -3.2680151, -21.885283)
+
+[node name="ElectricHazard8" parent="Interactables/ElectricCluster2" unique_id=843400979 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.429858, -3.2680151, -23.912832)
+
+[node name="ElectricHazard9" parent="Interactables/ElectricCluster2" unique_id=2047332180 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4502053, -3.2680151, -23.912832)
+
+[node name="ElectricHazard10" parent="Interactables/ElectricCluster2" unique_id=1932258322 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.46352232, -3.2680151, -23.912832)
+
+[node name="ElectricHazard6" parent="Interactables/ElectricCluster2" unique_id=804417320 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.44306, -3.2680151, -21.885283)
+
+[node name="ElectricHazard5" parent="Interactables/ElectricCluster2" unique_id=1642977049 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4513049, -3.2680151, -21.885283)
+
+[node name="ElectricCluster3" type="Node3D" parent="Interactables" unique_id=1213824659]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5838394, 0, -12.009967)
+
+[node name="ElectricHazard2" parent="Interactables/ElectricCluster3" unique_id=1946238637 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.39860606, -3.2627966, -19.827282)
+
+[node name="ElectricHazard3" parent="Interactables/ElectricCluster3" unique_id=599899975 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.4181643, -3.2905097, -19.888826)
+
+[node name="ElectricHazard4" parent="Interactables/ElectricCluster3" unique_id=1969890797 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3981779, -3.266622, -19.840456)
+
+[node name="ElectricHazard7" parent="Interactables/ElectricCluster3" unique_id=1460172890 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.429858, -3.2680151, -21.885283)
+
+[node name="ElectricHazard8" parent="Interactables/ElectricCluster3" unique_id=1068732332 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.429858, -3.2680151, -23.912832)
+
+[node name="ElectricHazard9" parent="Interactables/ElectricCluster3" unique_id=940689257 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4502053, -3.2680151, -23.912832)
+
+[node name="ElectricHazard10" parent="Interactables/ElectricCluster3" unique_id=1072045533 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.46352232, -3.2680151, -23.912832)
+
+[node name="ElectricHazard6" parent="Interactables/ElectricCluster3" unique_id=1101501831 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.44306, -3.2680151, -21.885283)
+
+[node name="ElectricHazard5" parent="Interactables/ElectricCluster3" unique_id=1225477926 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4513049, -3.2680151, -21.885283)
+
+[node name="ElectricCluster4" type="Node3D" parent="Interactables" unique_id=1932390982]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.535922, 0, 0)
+
+[node name="ElectricHazard2" parent="Interactables/ElectricCluster4" unique_id=175761771 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.39860606, -3.2627966, -19.827282)
+
+[node name="ElectricHazard3" parent="Interactables/ElectricCluster4" unique_id=317900796 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.4181643, -3.2905097, -19.888826)
+
+[node name="ElectricHazard4" parent="Interactables/ElectricCluster4" unique_id=200656560 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3981779, -3.266622, -19.840456)
+
+[node name="ElectricHazard7" parent="Interactables/ElectricCluster4" unique_id=1598693666 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.429858, -3.2680151, -21.885283)
+
+[node name="ElectricHazard8" parent="Interactables/ElectricCluster4" unique_id=1962096399 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.429858, -3.2680151, -23.912832)
+
+[node name="ElectricHazard9" parent="Interactables/ElectricCluster4" unique_id=888327952 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4502053, -3.2680151, -23.912832)
+
+[node name="ElectricHazard10" parent="Interactables/ElectricCluster4" unique_id=1852874818 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.46352232, -3.2680151, -23.912832)
+
+[node name="ElectricHazard6" parent="Interactables/ElectricCluster4" unique_id=1159097750 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.44306, -3.2680151, -21.885283)
+
+[node name="ElectricHazard5" parent="Interactables/ElectricCluster4" unique_id=251638929 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4513049, -3.2680151, -21.885283)
+
+[node name="ElectricCluster5" type="Node3D" parent="Interactables" unique_id=1151002737]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.3605843, 0, -6.1537437)
+
+[node name="ElectricHazard2" parent="Interactables/ElectricCluster5" unique_id=1541553349 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.39860606, -3.2627966, -19.827282)
+
+[node name="ElectricHazard3" parent="Interactables/ElectricCluster5" unique_id=1625611288 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.4181643, -3.2905097, -19.888826)
+
+[node name="ElectricHazard4" parent="Interactables/ElectricCluster5" unique_id=33759212 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3981779, -3.266622, -19.840456)
+
+[node name="ElectricHazard7" parent="Interactables/ElectricCluster5" unique_id=981735956 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.429858, -3.2680151, -21.885283)
+
+[node name="ElectricHazard8" parent="Interactables/ElectricCluster5" unique_id=1868609399 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.429858, -3.2680151, -23.912832)
+
+[node name="ElectricHazard9" parent="Interactables/ElectricCluster5" unique_id=571278015 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4502053, -3.2680151, -23.912832)
+
+[node name="ElectricHazard10" parent="Interactables/ElectricCluster5" unique_id=1477722895 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.46352232, -3.2680151, -23.912832)
+
+[node name="ElectricHazard6" parent="Interactables/ElectricCluster5" unique_id=197632332 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.44306, -3.2680151, -21.885283)
+
+[node name="ElectricHazard5" parent="Interactables/ElectricCluster5" unique_id=1954232230 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4513049, -3.2680151, -21.885283)
+
+[node name="ElectricCluster6" type="Node3D" parent="Interactables" unique_id=593188935]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.4042854, 0, -12.139538)
+
+[node name="ElectricHazard2" parent="Interactables/ElectricCluster6" unique_id=1040335547 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.39860606, -3.2627966, -19.827282)
+
+[node name="ElectricHazard3" parent="Interactables/ElectricCluster6" unique_id=180079232 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.4181643, -3.2905097, -19.888826)
+
+[node name="ElectricHazard4" parent="Interactables/ElectricCluster6" unique_id=345943795 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3981779, -3.266622, -19.840456)
+
+[node name="ElectricHazard7" parent="Interactables/ElectricCluster6" unique_id=1635291900 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.429858, -3.2680151, -21.885283)
+
+[node name="ElectricHazard8" parent="Interactables/ElectricCluster6" unique_id=499429014 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.429858, -3.2680151, -23.912832)
+
+[node name="ElectricHazard9" parent="Interactables/ElectricCluster6" unique_id=976984360 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4502053, -3.2680151, -23.912832)
+
+[node name="ElectricHazard10" parent="Interactables/ElectricCluster6" unique_id=2117769884 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.46352232, -3.2680151, -23.912832)
+
+[node name="ElectricHazard6" parent="Interactables/ElectricCluster6" unique_id=1816724069 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.44306, -3.2680151, -21.885283)
+
+[node name="ElectricHazard5" parent="Interactables/ElectricCluster6" unique_id=550989632 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4513049, -3.2680151, -21.885283)
+
+[node name="ElectricCluster7" type="Node3D" parent="Interactables" unique_id=138142454]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.513903, 0, 0)
+
+[node name="ElectricHazard2" parent="Interactables/ElectricCluster7" unique_id=1707154955 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.39860606, -3.2627966, -19.827282)
+
+[node name="ElectricHazard3" parent="Interactables/ElectricCluster7" unique_id=1190383115 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.4181643, -3.2905097, -19.888826)
+
+[node name="ElectricHazard4" parent="Interactables/ElectricCluster7" unique_id=895630740 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3981779, -3.266622, -19.840456)
+
+[node name="ElectricHazard7" parent="Interactables/ElectricCluster7" unique_id=1464033257 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.429858, -3.2680151, -21.885283)
+
+[node name="ElectricHazard8" parent="Interactables/ElectricCluster7" unique_id=1928134428 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.429858, -3.2680151, -23.912832)
+
+[node name="ElectricHazard9" parent="Interactables/ElectricCluster7" unique_id=1791165834 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4502053, -3.2680151, -23.912832)
+
+[node name="ElectricHazard10" parent="Interactables/ElectricCluster7" unique_id=660862551 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.46352232, -3.2680151, -23.912832)
+
+[node name="ElectricHazard6" parent="Interactables/ElectricCluster7" unique_id=625853803 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.44306, -3.2680151, -21.885283)
+
+[node name="ElectricHazard5" parent="Interactables/ElectricCluster7" unique_id=2122615913 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4513049, -3.2680151, -21.885283)
+
+[node name="ElectricCluster8" type="Node3D" parent="Interactables" unique_id=771499672]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.55308, 0, -6.1537437)
+
+[node name="ElectricHazard2" parent="Interactables/ElectricCluster8" unique_id=1654961940 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.39860606, -3.2627966, -19.827282)
+
+[node name="ElectricHazard3" parent="Interactables/ElectricCluster8" unique_id=555287406 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.4181643, -3.2905097, -19.888826)
+
+[node name="ElectricHazard4" parent="Interactables/ElectricCluster8" unique_id=121314736 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3981779, -3.266622, -19.840456)
+
+[node name="ElectricHazard7" parent="Interactables/ElectricCluster8" unique_id=1801371055 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.429858, -3.2680151, -21.885283)
+
+[node name="ElectricHazard8" parent="Interactables/ElectricCluster8" unique_id=1123253666 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.429858, -3.2680151, -23.912832)
+
+[node name="ElectricHazard9" parent="Interactables/ElectricCluster8" unique_id=188083788 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4502053, -3.2680151, -23.912832)
+
+[node name="ElectricHazard10" parent="Interactables/ElectricCluster8" unique_id=14589218 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.46352232, -3.2680151, -23.912832)
+
+[node name="ElectricHazard6" parent="Interactables/ElectricCluster8" unique_id=599094281 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.44306, -3.2680151, -21.885283)
+
+[node name="ElectricHazard5" parent="Interactables/ElectricCluster8" unique_id=1571773126 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4513049, -3.2680151, -21.885283)
+
+[node name="ElectricCluster9" type="Node3D" parent="Interactables" unique_id=195868425]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.586893, 0, -12.139538)
+
+[node name="ElectricHazard2" parent="Interactables/ElectricCluster9" unique_id=817800919 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.39860606, -3.2627966, -19.827282)
+
+[node name="ElectricHazard3" parent="Interactables/ElectricCluster9" unique_id=420835792 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.4181643, -3.2905097, -19.888826)
+
+[node name="ElectricHazard4" parent="Interactables/ElectricCluster9" unique_id=1605211971 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3981779, -3.266622, -19.840456)
+
+[node name="ElectricHazard7" parent="Interactables/ElectricCluster9" unique_id=584211714 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.429858, -3.2680151, -21.885283)
+
+[node name="ElectricHazard8" parent="Interactables/ElectricCluster9" unique_id=1395676599 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.429858, -3.2680151, -23.912832)
+
+[node name="ElectricHazard9" parent="Interactables/ElectricCluster9" unique_id=1943776517 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4502053, -3.2680151, -23.912832)
+
+[node name="ElectricHazard10" parent="Interactables/ElectricCluster9" unique_id=1673888867 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.46352232, -3.2680151, -23.912832)
+
+[node name="ElectricHazard6" parent="Interactables/ElectricCluster9" unique_id=764256029 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.44306, -3.2680151, -21.885283)
+
+[node name="ElectricHazard5" parent="Interactables/ElectricCluster9" unique_id=296956331 instance=ExtResource("10_uvi8m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4513049, -3.2680151, -21.885283)
+
+[node name="ElectricHazard" parent="Interactables" unique_id=211376582 instance=ExtResource("10_uvi8m")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, -1, -15)
-collision_layer = 0
-collision_mask = 6
-script = ExtResource("10_xw542")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Interactables/Area3D" unique_id=2079712964]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, 0)
-shape = SubResource("BoxShape3D_ffs6e")
-
-[node name="SM_ElectricFloor_2x2" parent="Interactables/Area3D" unique_id=1464037562 instance=ExtResource("11_xocho")]
 
 [node name="Area3D2" type="Area3D" parent="Interactables" unique_id=968759037]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, -1, -13)
@@ -878,10 +1566,13 @@ shape = SubResource("BoxShape3D_776vt")
 [node name="SM_ElectricFloor_2x2" parent="Interactables/Area3D9" unique_id=1841908362 instance=ExtResource("11_xocho")]
 
 [node name="Key" parent="Interactables" unique_id=1016744911 instance=ExtResource("13_kepru")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0.8, -17)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.9897327, 0.8, -29.495346)
+
+[node name="Key2" parent="Interactables" unique_id=1746080079 instance=ExtResource("13_kepru")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.161989, 0.8, -26.45523)
 
 [node name="Cage" parent="Interactables" unique_id=1817194571 instance=ExtResource("14_xkwru")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0, -17.2)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0, -40.37989)
 prompt_text = "Open cage (needs a key)"
 
 [node name="Rats" parent="Interactables/Cage" unique_id=212088718 instance=ExtResource("15_du6fb")]
@@ -908,8 +1599,36 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.18, 0.06, -0.2)
 process_mode = 4
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3, 0.06, 0.15)
 
+[node name="Cage2" parent="Interactables" unique_id=682853375 instance=ExtResource("14_xkwru")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0836921, 1.5779266, -47.537975)
+prompt_text = "Open cage (needs a key)"
+
+[node name="Rats" parent="Interactables/Cage2" unique_id=685043877 instance=ExtResource("15_du6fb")]
+process_mode = 4
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3, 0.06, -0.2)
+
+[node name="Rats2" parent="Interactables/Cage2" unique_id=1205751695 instance=ExtResource("15_du6fb")]
+process_mode = 4
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.18, 0.06, 0.15)
+
+[node name="Rats3" parent="Interactables/Cage2" unique_id=721892240 instance=ExtResource("15_du6fb")]
+process_mode = 4
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.06, 0.06, -0.2)
+
+[node name="Rats4" parent="Interactables/Cage2" unique_id=919681096 instance=ExtResource("15_du6fb")]
+process_mode = 4
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0.06, 0.15)
+
+[node name="Rats5" parent="Interactables/Cage2" unique_id=652932639 instance=ExtResource("15_du6fb")]
+process_mode = 4
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.18, 0.06, -0.2)
+
+[node name="Rats6" parent="Interactables/Cage2" unique_id=131509924 instance=ExtResource("15_du6fb")]
+process_mode = 4
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3, 0.06, 0.15)
+
 [node name="Lever" parent="Interactables" unique_id=175247300 instance=ExtResource("16_xgr0i")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 2.5, -25.87)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 2.5, -49.04989)
 prompt_text = "Pull lever"
 
 [node name="Rats" type="Node3D" parent="." unique_id=59183184]
@@ -966,6 +1685,7 @@ target_spawn = "FromLeft"
 completes_zone = "left"
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Triggers/PipeToHideout2" unique_id=28414711]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.17989, 0, 0)
 shape = SubResource("BoxShape3D_00lib")
 
 [node name="Lights" type="Node3D" parent="." unique_id=859216160]
@@ -998,7 +1718,7 @@ light_energy = 1.5
 omni_range = 9.0
 
 [node name="SM_Light_Fluorescent_1_2m5" parent="Lights" unique_id=1939718241 instance=ExtResource("19_tooea")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 3, -15)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 3.0504577, -15)
 
 [node name="OmniLight3D4" type="OmniLight3D" parent="Lights" unique_id=1034678363]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 2.5, -15)
@@ -1016,28 +1736,28 @@ light_energy = 1.5
 omni_range = 9.0
 
 [node name="SM_Light_Fluorescent_1_2m7" parent="Lights" unique_id=687224233 instance=ExtResource("19_tooea")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 6, -23)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 6, -46.17989)
 
 [node name="OmniLight3D6" type="OmniLight3D" parent="Lights" unique_id=1588407859]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 5.5, -23)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 5.5, -46.17989)
 light_color = Color(0.9, 0.96, 1, 1)
 light_energy = 1.5
 omni_range = 9.0
 
 [node name="SM_Light_Fluorescent_1_2m8" parent="Lights" unique_id=2004670728 instance=ExtResource("19_tooea")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 6, -19)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 6, -42.17989)
 
 [node name="OmniLight3D7" type="OmniLight3D" parent="Lights" unique_id=205616799]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 5.5, -19)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 5.5, -42.17989)
 light_color = Color(0.9, 0.96, 1, 1)
 light_energy = 1.5
 omni_range = 9.0
 
 [node name="SM_Light_Fluorescent_1_2m9" parent="Lights" unique_id=170790211 instance=ExtResource("19_tooea")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 4.5, -19)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 4.5, -42.17989)
 
 [node name="OmniLight3D8" type="OmniLight3D" parent="Lights" unique_id=839352930]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 4, -19)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 4, -42.17989)
 light_color = Color(0.9, 0.96, 1, 1)
 light_energy = 1.5
 omni_range = 9.0
@@ -1064,14 +1784,14 @@ collision_mask = 0
 shape = SubResource("BoxShape3D_d04qe")
 
 [node name="Label3D" type="Label3D" parent="." unique_id=1392284705]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 11.55, 3.75, -19)
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 11.55, 3.75, -42.17989)
 pixel_size = 0.006
 text = "HIDEOUT"
 font_size = 64
 outline_size = 16
 
 [node name="ExitSpawn" type="Marker3D" parent="." unique_id=378620924]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 7.5, 1, -19)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 7.5, 1, -42.17989)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1590225209]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 10.65, 1.6, -19)
@@ -1079,6 +1799,7 @@ collision_layer = 8
 collision_mask = 0
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=592224303]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.17989, 0, 0)
 shape = SubResource("BoxShape3D_inqek")
 
 [editable path="Geometry/SM_Hide_Tube_Left"]

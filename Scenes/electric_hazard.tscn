@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://dwcc2nhox7xa7"]
+
+[ext_resource type="Script" uid="uid://b2chiv6fqd24u" path="res://Scripts/hazard.gd" id="1_4inen"]
+[ext_resource type="PackedScene" uid="uid://b0o62d4rjq4el" path="res://assets/models/environment/lab/hazards/SM_ElectricFloor_2x2.glb" id="2_g5g8y"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ffs6e"]
+size = Vector3(1.9, 0.5, 1.9)
+
+[node name="ElectricHazard" type="Area3D" unique_id=329481016]
+collision_layer = 0
+collision_mask = 6
+script = ExtResource("1_4inen")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=492557143]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, 0)
+shape = SubResource("BoxShape3D_ffs6e")
+
+[node name="SM_ElectricFloor_2x2" parent="." unique_id=1369947582 instance=ExtResource("2_g5g8y")]
