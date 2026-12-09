@@ -75,15 +75,81 @@ text = "Exit"
 layout_mode = 2
 theme_override_constants/separation = 12
 
-[node name="VolumeLabel" type="Label" parent="Center/Rows/Settings" unique_id=1554657873]
+[node name="Volumes" type="VBoxContainer" parent="Center/Rows/Settings"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="SFX" type="HBoxContainer" parent="Center/Rows/Settings/Volumes"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Name" type="Label" parent="Center/Rows/Settings/Volumes/SFX"]
+custom_minimum_size = Vector2(90, 0)
 layout_mode = 2
 theme_override_font_sizes/font_size = 22
-text = "Volume"
+text = "SFX"
 
-[node name="Volume" type="HSlider" parent="Center/Rows/Settings" unique_id=359792454]
-custom_minimum_size = Vector2(520, 32)
+[node name="Slider" type="HSlider" parent="Center/Rows/Settings/Volumes/SFX"]
+custom_minimum_size = Vector2(380, 32)
 layout_mode = 2
+size_flags_vertical = 4
+step = 1.0
 value = 100.0
+
+[node name="Value" type="Label" parent="Center/Rows/Settings/Volumes/SFX"]
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "100"
+horizontal_alignment = 2
+
+[node name="Voice" type="HBoxContainer" parent="Center/Rows/Settings/Volumes"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Name" type="Label" parent="Center/Rows/Settings/Volumes/Voice"]
+custom_minimum_size = Vector2(90, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "Voice"
+
+[node name="Slider" type="HSlider" parent="Center/Rows/Settings/Volumes/Voice"]
+custom_minimum_size = Vector2(380, 32)
+layout_mode = 2
+size_flags_vertical = 4
+step = 1.0
+value = 100.0
+
+[node name="Value" type="Label" parent="Center/Rows/Settings/Volumes/Voice"]
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "100"
+horizontal_alignment = 2
+
+[node name="Music" type="HBoxContainer" parent="Center/Rows/Settings/Volumes"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Name" type="Label" parent="Center/Rows/Settings/Volumes/Music"]
+custom_minimum_size = Vector2(90, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "Music"
+
+[node name="Slider" type="HSlider" parent="Center/Rows/Settings/Volumes/Music"]
+custom_minimum_size = Vector2(380, 32)
+layout_mode = 2
+size_flags_vertical = 4
+step = 1.0
+value = 100.0
+
+[node name="Value" type="Label" parent="Center/Rows/Settings/Volumes/Music"]
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "100"
+horizontal_alignment = 2
 
 [node name="Fullscreen" type="CheckBox" parent="Center/Rows/Settings" unique_id=2146458587]
 layout_mode = 2

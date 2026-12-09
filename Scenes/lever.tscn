@@ -35,5 +35,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1)
 shape = SubResource("BoxShape3D_trig1")
 
 [node name="Flipped" type="AudioStreamPlayer3D" parent="." unique_id=921563709]
+bus = &"SFX"
 
 [editable path="SM_Lever2"]

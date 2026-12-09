@@ -152,6 +152,8 @@ func _update_line() -> void:
 		var spot := _spots[place]
 		spot.global_position = _trail_point((place + 1) * LINE_GAP)
 		rat._follow_player = spot
+		var along := (place + 1) * LINE_GAP
+		rat.line_heading = _trail_point(along - 0.3) - _trail_point(along + 0.3)  # points up the line, toward the player
 		place += 1
 
 
@@ -166,8 +168,8 @@ func _trail_point(distance: float) -> Vector3:
 	return _trail[-1] if not _trail.is_empty() else _player_feet()
 
 
-func _say(speaker: String, line: String) -> void:
-	(get_tree().get_first_node_in_group("hud") as HUD).say(speaker, [line])
+func _say(speaker: String, line: String, voice: String) -> void:
+	(get_tree().get_first_node_in_group("hud") as HUD).say(speaker, [line], false, "", voice)
 
 
 # A ball of rats, used for the Giant Fist.
@@ -241,9 +243,9 @@ func _ratazord() -> void:
 	mech.look_at(Vector3(target.x, start.y, target.z), Vector3.UP, true)
 	(mech.get_node("AnimationPlayer") as AnimationPlayer).play("Run")
 	if scientist:
-		_say("Scientist", "wait. WAIT. that's not... that's not POSSIBLE--")
+		_say("Scientist", "wait. WAIT. that's not... that's not POSSIBLE--", "Final_Ratazord_1")
 	else:
-		_say("Rat King", "RATAZORD! ...yeah, i just like doin that.")
+		_say("Rat King", "RATAZORD! ...yeah, i just like doin that.", "Ratazord_JustForFun")
 	var stop := target + (start - target).normalized() * 1.2  # charge right up to him
 	var tween := create_tween()
 	tween.tween_property(mech, "scale", Vector3.ONE * 6.0, 0.8).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
@@ -258,19 +260,19 @@ func _ratazord() -> void:
 			fly.tween_property(scientist, "global_position", scientist.global_position + away, 0.9)
 			fly.tween_property(scientist, "rotation:z", scientist.rotation.z - TAU * 2.0, 0.9)
 			fly.chain().tween_callback(scientist.queue_free)
-			_say("Scientist", "NOOOOooo..."))
+			_say("Scientist", "NOOOOooo...", "Final_Ratazord_2"))
 	tween.tween_interval(0.6)
 	tween.tween_property(mech, "scale", Vector3.ZERO, 0.4)
 	tween.tween_callback(mech.queue_free)
 	if scientist:
 		tween.tween_callback(func() -> void:
-			_say("Rat King", "that's what ya get, four-eyes. now crack that glass. [Q, Giant Fist]"))
+			_say("Rat King", "that's what ya get, four-eyes. now crack that glass. [Q, Giant Fist]", "Final_Ratazord_3"))
 
 
 func _on_ability_chosen(ability: COMMAND) -> void:
 	player.gesture()
 	command(ability, player.aimed_rat())
-	selection_changed.emit(rat_available)
+	selection_changed.emit(selection.size())
 
 
 # Free rats placed in a level are in the "wild_rats" group until they join.
@@ -281,11 +283,11 @@ func _recruit_nearby(target: Rat) -> void:
 		var rat := node as Rat
 		if rat.global_position.distance_to(player.global_position) < RECRUIT_RADIUS:
 			recruit(rat)
-	selection_changed.emit(rat_available)
+	selection_changed.emit(selection.size())
 
 
 func recruit(rat: Rat) -> void:
-	rat.remove_from_group("wild_rats")
+	rat.make_tame()
 	rat.process_mode = Node.PROCESS_MODE_INHERIT  # caged rats are placed switched off
 	rat_total += 1
 	rat_available += 1
@@ -297,7 +299,7 @@ func recruit(rat: Rat) -> void:
 	else: # If you recruited and already have 5 following you, it just gets rid of it
 		rat.queue_free()
 	count_changed.emit(rat_total)
-	selection_changed.emit(rat_available)
+	selection_changed.emit(selection.size())
 
 
 
@@ -352,7 +354,7 @@ func _build(structure: Rat_Structure.Structure, count: int) -> void:
 	struct.build(structure, count, _structure_feet(structure), _build_yaw())
 	if structure == Rat_Structure.Structure.STACK:
 		player.global_position.y += count * Rat_Structure.RAT_HEIGHT
-	selection_changed.emit(rat_available)
+	selection_changed.emit(selection.size())
 
 # Structures are built the way the camera looks, so the ghost is always in front of the crosshair.
 func _build_yaw() -> float:

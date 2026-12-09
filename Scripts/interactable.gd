@@ -39,6 +39,11 @@ func interact(_player: CharacterBody3D) -> void:
 	pass
 
 
+# What the HUD shows after "[E]". Override when it depends on the player (e.g. needs a key).
+func get_prompt(_player: CharacterBody3D) -> String:
+	return prompt_text
+
+
 # The player calls this when its ray starts / stops pointing at this object.
 func set_hovered(value: bool) -> void:
 	if value == hovered:

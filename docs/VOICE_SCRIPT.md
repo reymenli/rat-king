@@ -8,7 +8,7 @@ Hints are on-screen control prompts and are not spoken. File names are the sugge
 | File name | Who | Line | Hint (not spoken) | Code |
 |---|---|---|---|---|
 | Tutorial_SayStart_1 | Rat King | ugh. another mornin in this dump. and i can smell it... the cheese is in here somewhere. | Esc shows the controls | [tutorial.tscn:878](../Scenes/levels/tutorial.tscn#L878) |
-| Tutorial_SayStart_2 | Rat King | couple of my guys wanderin around like idiots. they're my idiots tho. | hold Q, pick Follow. E pulls the lever | [tutorial.tscn:878](../Scenes/levels/tutorial.tscn#L878) |
+| Tutorial_SayStart_2 | Rat King | couple of my guys wanderin around like idiots. they're my idiots tho. | E on a glowing rat recruits it. E pulls the lever | [tutorial.tscn:878](../Scenes/levels/tutorial.tscn#L878) |
 | Tutorial_SayPlate_1 | Rat King | plate don't care about me, only rats. fine. you two, go sit on it. | aim at it, hold Q, pick Go To | [tutorial.tscn:889](../Scenes/levels/tutorial.tscn#L889) |
 | Tutorial_SayCage_1 | Scientist | subject K-1 is OUT of its cage. AGAIN. no no, leave it! i want to see what it does. heh heh heh. | | [tutorial.tscn:901](../Scenes/levels/tutorial.tscn#L901) |
 | Tutorial_SayCage2_1 | Rat King | they caged my guys?? nobody cages my guys. gotta be a key around here somewhere. | E on the cage | [tutorial.tscn:912](../Scenes/levels/tutorial.tscn#L912) |
@@ -42,7 +42,7 @@ Hints are on-screen control prompts and are not spoken. File names are the sugge
 | FinalZone_SayHall_1 | Rat King | floor's live the whole way. too long for a bridge. boys, gimme a ride. | Q, Vehicle. Follow gets off | [final_zone.tscn:714](../Scenes/levels/final_zone.tscn#L714) |
 | FinalZone_SayCrack2_1 | Rat King | another one. fist it. | | [final_zone.tscn:725](../Scenes/levels/final_zone.tscn#L725) |
 | Final_Encounter_1 | Scientist | STOP right there, K-1! nobody gets past ME. nobody touches the cheese! | | [final_encounter.gd:34](../Scripts/final_encounter.gd#L34) |
-| Final_Encounter_2 | Rat King | huh? one of my guys was hidin back there the whole time. c'mere, kid. | Q, Follow | [final_encounter.gd:45](../Scripts/final_encounter.gd#L45) |
+| Final_Encounter_2 | Rat King | huh? one of my guys was hidin back there the whole time. c'mere, kid. | E | [final_encounter.gd:45](../Scripts/final_encounter.gd#L45) |
 | Final_Encounter_3 | Rat King | that makes a hundred. ok four-eyes, time for somethin BIG. | Q, Ratazord | [final_encounter.gd:56](../Scripts/final_encounter.gd#L56) |
 | Final_Ratazord_1 | Scientist | wait. WAIT. that's not... that's not POSSIBLE-- | | [rat_manager.gd:244](../Scripts/rat_manager.gd#L244) |
 | Final_Ratazord_2 | Scientist | NOOOOooo... | | [rat_manager.gd:261](../Scripts/rat_manager.gd#L261) |

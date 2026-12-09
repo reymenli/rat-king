@@ -18,7 +18,7 @@ func _travel() -> void:
 	var manager := get_tree().get_first_node_in_group("level_manager") as Level_Manager
 	for zone in requires_zones:
 		if not manager.zones_done.has(zone):
-			manager.hud.say("Rat King", [sealed_line])
+			manager.hud.say("Rat King", [sealed_line], false, "", "Hideout_SealedPipe")
 			return
 	if completes_zone != "":
 		manager.zones_done[completes_zone] = true
