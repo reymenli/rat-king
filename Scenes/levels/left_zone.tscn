@@ -19,6 +19,7 @@
 [ext_resource type="Script" uid="uid://dtjdq3lifksnl" path="res://Scripts/pipe.gd" id="17_tpfh4"]
 [ext_resource type="Material" uid="uid://l2sx10pwgyyq" path="res://assets/materials/pipe.tres" id="18_fk9sk"]
 [ext_resource type="Script" uid="uid://cyjixu3401aky" path="res://Scripts/dialogue_trigger.gd" id="18_thes6"]
+[ext_resource type="PackedScene" uid="uid://28mruee7qepd" path="res://Scenes/spikes.tscn" id="19_5pryq"]
 [ext_resource type="PackedScene" uid="uid://bdke4lvrejdke" path="res://assets/models/environment/lab/lighting/SM_Light_Fluorescent_1.2m.glb" id="19_tooea"]
 
 [sub_resource type="NavigationMesh" id="NavigationMesh_462j4"]
@@ -2554,6 +2555,12 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3, 0.06, 0.15)
 [node name="Lever" parent="Interactables" unique_id=175247300 instance=ExtResource("16_xgr0i")]
 transform = Transform3D(-0.021582924, 0, 0.99976707, 0, 1, 0, -0.99976707, 0, -0.021582924, 0.110826135, 1.1760007, -42.495895)
 prompt_text = "Pull lever"
+
+[node name="Spikes" parent="Interactables" unique_id=156445551 instance=ExtResource("19_5pryq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.721176, 0.93650365, -25.989063)
+
+[node name="Spikes2" parent="Interactables" unique_id=1845230206 instance=ExtResource("19_5pryq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.512073, 0.2437765, -30.294727)
 
 [node name="Rats" type="Node3D" parent="." unique_id=59183184]
 
