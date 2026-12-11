@@ -233,7 +233,7 @@ func _initialize() -> void:
 
 	# Giant Fist breaks the cracked wall into the hall
 	var cracked := get_nodes_in_group("breakable").filter(func(n: Node) -> bool: return n.name != "GlassCase")
-	cracked = cracked.filter(func(n: Node) -> bool: return n.name != "CrackedWall" and n.name != "PitCrackedWall")  # the chamber and the pit hall have their own, tested later
+	cracked = cracked.filter(func(n: Node) -> bool: return n.name != "CrackedWall" and not n.name.begins_with("PitCrackedWall"))  # the chamber and the pit hall have their own, tested later
 	check(cracked.size() == 1, "the final zone has one cracked wall at the hallway entrance")
 	move_player(Vector3(3, 1, 2.5))
 	await punch(cracked[0])
@@ -369,7 +369,7 @@ func _initialize() -> void:
 	await punch(pit_wall)
 	check(not is_instance_valid(pit_wall), "Giant Fist breaks the cracked wall into the key room")
 	await wait(2.0)  # the navmesh is rebaked without the wall
-	var down := PhysicsRayQueryParameters3D.create(Vector3(-19, 4, -46), Vector3(-19, -0.5, -46), 1)
+	var down := PhysicsRayQueryParameters3D.create(Vector3(-19, 4, -44.8), Vector3(-19, -0.5, -44.8), 1)
 	var ledge_hit := player.get_world_3d().direct_space_state.intersect_ray(down)
 	check(not ledge_hit.is_empty() and absf(ledge_hit.position.y - 1.5) < 0.3, "the key sits on a ledge about 1.5 m up")
 	move_player(Vector3(-17.2, 1, -46))
@@ -377,7 +377,7 @@ func _initialize() -> void:
 	rat_manager.command(Rat_Manager.COMMAND.STACK)
 	await wait(1.0)
 	check(player.global_position.y > 1.5 and rat_manager.structures.size() == 1, "a Stack lifts the Rat King to ledge height")
-	move_player(Vector3(-19, 2.5, -46))
+	move_player((manager._level.get_node("Interactables/PitKey") as Node3D).global_position)
 	await wait(0.3)
 	check(player.keys == 1, "the key on the ledge is picked up")
 	rat_manager.command(Rat_Manager.COMMAND.FOLLOW)
@@ -388,7 +388,7 @@ func _initialize() -> void:
 	var steps := [[-44.6, 1.5], [-38.6, 3.0]]  # where to stack, and how high the step is
 	var base := 0.0
 	for st in steps:
-		var ray := PhysicsRayQueryParameters3D.create(Vector3(-14, 8, st[0] + 1.2), Vector3(-14, -2, st[0] + 1.2), 1)
+		var ray := PhysicsRayQueryParameters3D.create(Vector3(-14, 5.5, st[0] + 1.2), Vector3(-14, -2, st[0] + 1.2), 1)
 		var step_hit := player.get_world_3d().direct_space_state.intersect_ray(ray)
 		check(not step_hit.is_empty() and absf(step_hit.position.y - st[1]) < 0.1, "the step beyond z=%s is %s m up" % [st[0], st[1]])
 		move_player(Vector3(-14, base + 0.9, st[0]))

@@ -60,23 +60,35 @@ func interact(player: CharacterBody3D) -> void:
 	opened.emit()
 
 
-# The crowd is a child at the cage's own scale, so a big cage does not make its rats big too.
+# The crowd is a child at the cage's own scale (undone per axis), so a tall or wide cage does not stretch
+# its rats. Rats are scattered through the whole inside, floor to roof, in random poses, so a tall cage
+# reads as packed full. They are frozen in an idle pose, which keeps a few hundred of them cheap.
 func _fill_crowd() -> void:
 	if crowd_rats <= 0:
 		return
 	_crowd = Node3D.new()
 	_crowd.scale = Vector3.ONE / scale
 	add_child(_crowd)
-	var half := 0.5 * scale.x  # the cage floor is about 1.1 m across before scaling
+	var low := 0.06 * scale.y
+	var high := maxf(0.88 * scale.y - 0.2, low)  # the roof is 0.9 up before scaling, a rat is about 0.2 tall
+	var layers: Array[int] = []
+	for i in crowd_rats:
+		layers.append(i)
+	layers.shuffle()  # so the height of a rat has nothing to do with where it sits on the floor
 	for i in crowd_rats:
 		var rat := Rat_Structure.RAT_MODELS[i % Rat_Structure.RAT_MODELS.size()].instantiate() as Node3D
 		_crowd.add_child(rat)
-		rat.position = Vector3(randf_range(-half, half), 0.06 * scale.x, randf_range(-half, half))
-		rat.rotation.y = randf() * TAU
+		var t: float = (layers[i] + randf()) / crowd_rats
+		rat.position = Vector3(
+			randf_range(-0.5, 0.5) * scale.x,
+			lerpf(low, high, t),
+			randf_range(-0.5, 0.5) * scale.z)
+		rat.rotation = Vector3(randf_range(-0.35, 0.35), randf() * TAU, randf_range(-0.35, 0.35))
 		var anim := rat.get_node_or_null("AnimationPlayer") as AnimationPlayer
 		if anim and anim.has_animation("Idle"):
 			anim.play("Idle")
 			anim.seek(randf() * anim.get_animation("Idle").length, true)
+			anim.pause()
 
 
 func _scatter_crowd() -> void:
