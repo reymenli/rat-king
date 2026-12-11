@@ -34,7 +34,7 @@ func _ready() -> void:
 	dialogue.hide()
 	_player = get_tree().get_first_node_in_group("player")
 	var rats := get_tree().get_first_node_in_group("rat_manager") as Rat_Manager
-	rats.count_changed.connect(_show_rats)
+	rats.count_changed.connect(func(_total: int) -> void: _show_rats(rats.rat_available, rats.rat_total))
 	rats.selection_changed.connect(func(n: int) -> void:
 		_selected = n
 		_show_rats(rats.rat_available, rats.rat_total))
