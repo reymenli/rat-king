@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://brvb28dkcxewj"]
 
 [ext_resource type="Script" uid="uid://c5yyvybfhtvft" path="res://Scripts/command_wheel.gd" id="1_6wlrs"]
+[ext_resource type="AudioStream" uid="uid://d30pejbxp7nai" path="res://assets/sfx/InteractableSFX/CommandSelectionSFX.mp3" id="2_uux2d"]
 
 [node name="Command_Wheel" type="Control" unique_id=1619462906]
 layout_mode = 3
@@ -13,3 +14,8 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 script = ExtResource("1_6wlrs")
+
+[node name="SelectSFX" type="AudioStreamPlayer" parent="." unique_id=1697056086]
+stream = ExtResource("2_uux2d")
+volume_db = -10.0
+bus = &"SFX"

@@ -10,6 +10,7 @@ signal hover_changed(ability: int)  # the hovered slice's command, -1 for none. 
 const OUTER_RADIUS := 230.0
 const INNER_RADIUS := 80.0  # the cancel zone in the middle
 const GAP := 0.03  # radians of empty space between slices
+@onready var select_sfx: AudioStreamPlayer = $SelectSFX
 
 # Clockwise from the top. [label, command (-1 = not in the game yet), rats needed]
 const SLICES := [
@@ -46,6 +47,8 @@ func _input(event: InputEvent) -> void:
 		var slice := _hovered_slice()
 		_set_open(false)
 		if slice >= 0 and _is_enabled(slice):
+			select_sfx.pitch_scale = randf_range(0.6, 1.5)
+			select_sfx.play(0.1)
 			ability_chosen.emit(SLICES[slice][1])
 	elif event.is_action_pressed("rmb"):
 		_set_open(false)
