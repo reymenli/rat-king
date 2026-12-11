@@ -6,6 +6,7 @@ extends Node
 @export var rat_manager: Rat_Manager
 @export var hud: HUD
 @export_file("*.tscn") var start_level := "res://Scenes/levels/tutorial.tscn"
+@onready var pipe_sfx: AudioStreamPlayer3D = $PipeSFX # https://pixabay.com/sound-effects/search/suction%20whoosh/ 
 
 var zones_done := {}  # zone name -> true, used to unseal the final pipe
 var dialogue_seen := {}  # "Area/Trigger" -> true, so lines play once per run

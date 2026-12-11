@@ -37,7 +37,7 @@ shape = SubResource("BoxShape3D_nm6k2")
 [node name="Open_CloseSFX" type="AudioStreamPlayer3D" parent="." unique_id=1018544083]
 stream = ExtResource("3_nm6k2")
 volume_db = -7.0
-max_db = 0.0
+max_db = -3.0
 bus = &"SFX"
 
 [editable path="SM_Door_Sliding2"]

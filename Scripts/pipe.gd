@@ -22,4 +22,5 @@ func _travel() -> void:
 			return
 	if completes_zone != "":
 		manager.zones_done[completes_zone] = true
+	manager.pipe_sfx.play()
 	manager.go_to.call_deferred(target_level, target_spawn)  # deferred: the level is freed on the way out
