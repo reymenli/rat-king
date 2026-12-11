@@ -5,6 +5,7 @@ signal command_issued(point: Vector3, collider: Object)
 signal keys_changed(count: int)
 signal hover_changed(target: Interactable)
 signal got_hurt
+signal vehicle_changed(riding: bool)
 
 # node references added in inspector
 @export_group("Nodes")
@@ -221,24 +222,27 @@ func _interactable_of(node: Node) -> Interactable:
 	return null
 
 func _update_safe_spot(delta: float) -> void:
-	if in_vehicle:
-		_safe_timer = 0.0  # the Rat Car rides over hazards, so none of that ground counts as safe
-		return
 	_safe_timer += delta
 	if _safe_timer < 0.3 or not is_on_floor():
 		return
 	for i in get_slide_collision_count():
 		if get_slide_collision(i).get_collider() is Rat_Structure:
 			return # a bridge can vanish, so it is not a safe place to return to
+	# A timed hazard is harmless while retracted, but it would hurt again when it extends,
+	# and sending the player back onto it would loop.
+	for hazard in get_tree().get_nodes_in_group("hazards"):
+		if hazard.overlaps_body(self):
+			return
 	_safe_timer = 0.0
 	_safe_before = _safe_now
 	_safe_now = global_position
 
 # Called by hazards. The Rat King cannot faint, so they are put back on safe ground.
 # shortcut: a teleport instead of a physics knockback, so pits and flat hazards share one path.
-func hurt() -> void:
-	if in_vehicle:
-		return  # the Rat Car rolls over floor hazards
+# vehicle_protects: the Rat Car rolls over this hazard (electric floor). Spikes pass false.
+func hurt(vehicle_protects := true) -> void:
+	if in_vehicle and vehicle_protects:
+		return
 	global_position = _safe_before
 	_safe_now = _safe_before
 	velocity = Vector3(0, 3.0, 0)
@@ -294,9 +298,12 @@ func _animate(direction: Vector3) -> void:
 			_step_cooldown = step_interval
 
 # The pointing animation, played when a command is given.
-# Vehicle ability: a pack of rats under the player's feet. Faster, no jumping, floor hazards don't hurt.
+# Vehicle ability: a pack of rats under the player's feet. Faster, no jumping, electric floors don't hurt.
 func set_vehicle(value: bool) -> void:
+	var changed := in_vehicle != value
 	in_vehicle = value
+	if changed:
+		vehicle_changed.emit(value)
 	if _vehicle:
 		_vehicle.queue_free()
 		_vehicle = null

@@ -18,6 +18,12 @@ var has_cheese := false  # taken in the final zone, shows on the hideout table
 var won := false  # the cheese has been brought home at least once
 var last_rat_joined := false  # the 100th rat came out from behind the scientist
 var scientist_gone := false  # Ratazord knocked him out of the way
+var opened_cages := {}  # cage_id -> true, so a cage that was opened stays gone when the area is revisited
+
+
+# Both big cages in the final zone are open, so the last rat can come out from behind the scientist.
+func final_cages_open() -> bool:
+	return opened_cages.has("hall") and opened_cages.has("pit")
 
 var _level: Node
 
@@ -31,11 +37,11 @@ func show_win() -> void:
 	add_child(preload("res://Scripts/win_screen.gd").new())
 
 
-# Testing shortcut from Settings: both wings done, 99 rats in the bank, straight to the final zone.
+# Testing shortcut from Settings: both wings done, the 36 rats the wings give, straight to the final zone.
 func skip_to_final() -> void:
 	zones_done["left"] = true
 	zones_done["right"] = true
-	rat_manager.add_to_bank(maxi(0, 99 - rat_manager.rat_total))
+	rat_manager.add_to_bank(maxi(0, 36 - rat_manager.rat_total))
 	go_to("res://Scenes/levels/final_zone.tscn")
 
 

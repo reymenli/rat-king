@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://c5w3epb1b0b7k"]
+
+[ext_resource type="PackedScene" uid="uid://tqkav5jkoje0" path="res://assets/models/environment/lab/interactables/SM_Button_Anim.glb" id="1_1cmwl"]
+[ext_resource type="Script" path="res://Scripts/sweep_button.gd" id="2_jpjom"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_kefoi"]
+size = Vector3(0.5, 0.5, 0.3)
+
+[node name="SweepButton" type="Node3D" unique_id=1674703406 node_paths=PackedStringArray("animation_player", "label")]
+script = ExtResource("2_jpjom")
+animation_player = NodePath("SM_Button_Anim2/AnimationPlayer")
+label = NodePath("Label3D")
+
+[node name="SM_Button_Anim2" parent="." unique_id=317397462 instance=ExtResource("1_1cmwl")]
+
+[node name="Area3D" type="Area3D" parent="." unique_id=658714798]
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=1429848235]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.15, 0.15)
+shape = SubResource("BoxShape3D_kefoi")
+
+[node name="Label3D" type="Label3D" parent="." unique_id=65706887]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.55, 0.05)
+billboard = 1
+font_size = 96
+outline_size = 24
+
+[editable path="SM_Button_Anim2"]

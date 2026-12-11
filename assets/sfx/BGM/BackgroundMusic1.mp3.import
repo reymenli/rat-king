@@ -12,7 +12,7 @@ dest_files=["res://.godot/imported/BackgroundMusic1.mp3-8fca2cd63cc800e20f2a9b3e
 
 [params]
 
-loop=false
+loop=true
 loop_offset=0
 bpm=0
 beat_count=0
