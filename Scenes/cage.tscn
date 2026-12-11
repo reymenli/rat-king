@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://dnxp5nkga6tk7"]
 
 [ext_resource type="Script" uid="uid://deh1ln1qqlkth" path="res://Scripts/cage.gd" id="1_uc3lg"]
+[ext_resource type="AudioStream" uid="uid://ek7v6616gf6" path="res://assets/sfx/InteractableSFX/CageOpenSFX.mp3" id="2_c4qbs"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_tk89v"]
 size = Vector3(1.24, 0.93, 1.24)
@@ -190,3 +191,9 @@ mesh = SubResource("BoxMesh_ouhf7")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=999965712]
 libraries/ = SubResource("AnimationLibrary_q72n2")
+
+[node name="CageOpenSFX" type="AudioStreamPlayer3D" parent="." unique_id=774477827]
+stream = ExtResource("2_c4qbs")
+volume_db = -5.0
+max_db = -2.0
+bus = &"SFX"

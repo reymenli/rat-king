@@ -24,7 +24,7 @@ const HINT_COLOR := Color(0.62, 0.95, 0.75)
 var _queue: Array = []  # [speaker, text] pairs waiting to be shown
 var _room := ""  # room of the trigger whose lines are playing
 var _voice_player := AudioStreamPlayer.new()
-const VOICE_DIR := "res://assets/audio/voice/"
+const VOICE_DIR := "res://assets/sfx/VoiceOvers/"
 
 
 func _ready() -> void:
