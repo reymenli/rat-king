@@ -5,6 +5,7 @@ extends Node3D
 signal broken
 
 const SIZE := Vector3(1.3, 0.75, 1.3)
+const SHATTER_SFX := preload("res://assets/sfx/InteractableSFX/GlassBreakSFX.ogg")
 
 
 func _ready() -> void:
@@ -33,5 +34,12 @@ func shatter() -> void:
 		tween.tween_property(shard, "rotation", shard.rotation + Vector3(4, 3, 2), 0.6)
 		tween.tween_property(shard, "scale", Vector3.ZERO, 0.6).set_ease(Tween.EASE_IN)
 		tween.chain().tween_callback(shard.queue_free)
+	# the case frees itself right away, so the sound lives on its own player
+	var sfx := AudioStreamPlayer.new()
+	sfx.stream = SHATTER_SFX
+	sfx.bus = &"SFX"
+	sfx.finished.connect(sfx.queue_free)
+	add_sibling(sfx)
+	sfx.play()
 	queue_free()
 	broken.emit()
