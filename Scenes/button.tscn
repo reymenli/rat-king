@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://tqkav5jkoje0" path="res://assets/models/environment/lab/interactables/SM_Button_Anim.glb" id="1_1cmwl"]
 [ext_resource type="Script" uid="uid://b1lsv014gtlcl" path="res://Scripts/timed_button.gd" id="2_jpjom"]
+[ext_resource type="AudioStream" uid="uid://bfx0m8fx2g38" path="res://assets/sfx/InteractableSFX/ButtonPressSFX.mp3" id="3_smycg"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_kefoi"]
 size = Vector3(0.5, 0.5, 0.3)
@@ -25,5 +26,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.55, 0.05)
 billboard = 1
 font_size = 96
 outline_size = 24
+
+[node name="ButtonPressSFX" type="AudioStreamPlayer3D" parent="." unique_id=551391661]
+stream = ExtResource("3_smycg")
+volume_db = -7.0
+max_db = -3.0
+bus = &"SFX"
 
 [editable path="SM_Button_Anim2"]

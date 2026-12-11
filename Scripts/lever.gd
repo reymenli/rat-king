@@ -6,7 +6,8 @@ signal turned_off
 
 @export_group("Nodes")
 @export var animation_player: AnimationPlayer
-@onready var lever_sound: AudioStreamPlayer3D = $Flipped
+@onready var lever_sound: AudioStreamPlayer3D = $Flipped 
+# https://pixabay.com/sound-effects/technology-flashlight-click-2-487811/
 
 @export_group("Animations")
 @export var on_animation: StringName = &"On"

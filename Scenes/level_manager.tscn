@@ -32,3 +32,4 @@ stream = ExtResource("6_pakjl")
 volume_db = -5.0
 max_db = -2.0
 pitch_scale = 3.0
+bus = &"SFX"

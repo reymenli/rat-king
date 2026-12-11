@@ -8,6 +8,7 @@ signal released
 @export_group("Nodes")
 @export var animation_player: AnimationPlayer
 @export var label: Label3D  # shows the seconds left
+@onready var button_press_sfx: AudioStreamPlayer3D = $ButtonPressSFX
 
 @export_group("Button Settings")
 @export_range(1.0, 30.0) var active_seconds := 10.0
@@ -28,6 +29,7 @@ func is_pressed() -> bool:
 func interact(_player: CharacterBody3D) -> void:
 	var was_pressed := is_pressed()
 	_time_left = active_seconds  # pressing again restarts the timer
+	button_press_sfx.play()
 	if not was_pressed:
 		animation_player.play("Press")
 		pressed.emit()
