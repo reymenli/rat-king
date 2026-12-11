@@ -472,11 +472,12 @@ target_spawn = "FromFinal"
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Triggers/PipeToHideout" unique_id=1940712248]
 shape = SubResource("BoxShape3D_kxc3u")
 
-[node name="SayCrack" type="Area3D" parent="Triggers" unique_id=172605237]
+[node name="SayCrack" type="Area3D" parent="Triggers" node_paths=PackedStringArray("unless_broken") unique_id=172605237]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 1.5, 3)
 collision_layer = 0
 collision_mask = 2
 script = ExtResource("16_fqha4")
+unless_broken = NodePath("../../Geometry/SM_Wall_Breakable_2x3")
 lines = PackedStringArray("cracked wall. a big enough fist goes right through that. [aim at the wall, Q, Fist]")
 room = "crack"
 
@@ -923,11 +924,12 @@ room = "chamber"
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Triggers/SayChamber"]
 shape = SubResource("BoxShape3D_chamber")
 
-[node name="SayAlcove" type="Area3D" parent="Triggers"]
+[node name="SayAlcove" type="Area3D" parent="Triggers" node_paths=PackedStringArray("unless_broken")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 1.5, -56.5)
 collision_layer = 0
 collision_mask = 2
 script = ExtResource("16_fqha4")
+unless_broken = NodePath("../../Geometry/CrackedWall")
 lines = PackedStringArray("cracked wall. there\'s a plate behind it, and that door ain\'t opening on its own. [aim at the wall, Q, Fist. then Go To, onto the plate]")
 room = "chamber"
 

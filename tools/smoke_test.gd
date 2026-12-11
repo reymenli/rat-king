@@ -238,6 +238,8 @@ func _initialize() -> void:
 	move_player(Vector3(3, 1, 2.5))
 	await punch(cracked[0])
 	check(not is_instance_valid(cracked[0]), "Giant Fist breaks the cracked wall")
+	await wait(0.2)
+	check(manager._level.get_node_or_null("Triggers/SayCrack") == null, "the cracked wall line does not wait to play about a wall that is already broken")
 
 	# the spike hallway: spikes that stay up hurt on foot and on the Vehicle
 	var hall := manager._level.get_node("Geometry/SpikeHallway") as SpikeHallway
@@ -329,6 +331,7 @@ func _initialize() -> void:
 	await wait(1.0)
 	await punch(cracked_wall)
 	check(not is_instance_valid(cracked_wall), "Giant Fist breaks the cracked wall in front of the plate")
+	check(manager._level.get_node_or_null("Triggers/SayAlcove") == null, "the plate hint does not play once the wall in front of it is broken")
 	await wait(0.2)
 	check(chamber_top == null or not is_instance_valid(chamber_top), "the wall piece above the cracked wall goes with it")
 	await wait(2.0)  # the navmesh is rebaked without the wall

@@ -8,12 +8,17 @@ extends Area3D
 ## Triggers with the same room name don't cut each other off. Leave empty for a trigger
 ## that should cut in on anything still playing.
 @export var room := ""
+## Optional. The line is about this node (a wall to break, say). Once it is gone the trigger goes
+## with it, so the line never plays about something that is already done.
+@export var unless_broken: Node
 
 
 func _ready() -> void:
 	if _key() in _seen():
 		queue_free()
 		return
+	if unless_broken:
+		unless_broken.tree_exited.connect(queue_free)
 	body_entered.connect(_on_body_entered)
 
 
