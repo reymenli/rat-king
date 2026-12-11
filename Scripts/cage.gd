@@ -2,6 +2,7 @@ class_name Cage
 extends Interactable
 # Holds rats until the player opens it with a key. Rat children of this node are the prisoners.
 @onready var cage_open_sfx: AudioStreamPlayer3D = $CageOpenSFX
+#https://pixabay.com/sound-effects/opening-metal-door-199581/
 
 @export_group("Nodes")
 @export var animation_player: AnimationPlayer

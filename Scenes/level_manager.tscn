@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://g3okvmks6pn4" path="res://Scenes/hud.tscn" id="4_oxcqb"]
 [ext_resource type="PackedScene" uid="uid://bgpj2shnyhout" path="res://Scenes/main_menu.tscn" id="5_7stwy"]
 [ext_resource type="AudioStream" uid="uid://bhdgy6j5x7h5k" path="res://assets/sfx/InteractableSFX/PipeSFX.mp3" id="6_pakjl"]
+[ext_resource type="AudioStream" uid="uid://4d18devhf7ah" path="res://assets/sfx/BGM/BackgroundMusic1.mp3" id="7_xvh7w"]
 
 [node name="Level_Manager" type="Node" unique_id=1499788470 node_paths=PackedStringArray("player", "rat_manager", "hud")]
 script = ExtResource("3_uiwsf")
@@ -33,3 +34,10 @@ volume_db = -5.0
 max_db = -2.0
 pitch_scale = 3.0
 bus = &"SFX"
+
+[node name="MainBGM" type="AudioStreamPlayer" parent="." unique_id=205261410]
+process_mode = 3
+stream = ExtResource("7_xvh7w")
+volume_db = -10.0
+autoplay = true
+bus = &"Music"

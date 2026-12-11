@@ -113,7 +113,7 @@ func _next_line() -> void:
 		var path := VOICE_DIR + voice_name + ".ogg"
 		if ResourceLoader.exists(path):
 			_voice_player.stream = load(path)
-			_voice_player.play()
+			_voice_player.play(0.6)
 			break
 
 

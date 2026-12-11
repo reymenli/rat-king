@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bgpj2shnyhout"]
 
 [ext_resource type="Script" uid="uid://5yioxvih4nof" path="res://Scripts/main_menu.gd" id="1_jqq5d"]
+[ext_resource type="AudioStream" uid="uid://cnm4bp56yo8ma" path="res://assets/sfx/BGM/MainMenuMusic.mp3" id="2_48xlc"]
 
 [node name="MainMenu" type="Control" unique_id=832799046]
 layout_mode = 3
@@ -75,76 +76,73 @@ text = "Exit"
 layout_mode = 2
 theme_override_constants/separation = 12
 
-[node name="Volumes" type="VBoxContainer" parent="Center/Rows/Settings"]
+[node name="Volumes" type="VBoxContainer" parent="Center/Rows/Settings" unique_id=544185407]
 layout_mode = 2
 theme_override_constants/separation = 8
 
-[node name="SFX" type="HBoxContainer" parent="Center/Rows/Settings/Volumes"]
+[node name="SFX" type="HBoxContainer" parent="Center/Rows/Settings/Volumes" unique_id=1196308493]
 layout_mode = 2
 theme_override_constants/separation = 16
 
-[node name="Name" type="Label" parent="Center/Rows/Settings/Volumes/SFX"]
+[node name="Name" type="Label" parent="Center/Rows/Settings/Volumes/SFX" unique_id=1180923539]
 custom_minimum_size = Vector2(90, 0)
 layout_mode = 2
 theme_override_font_sizes/font_size = 22
 text = "SFX"
 
-[node name="Slider" type="HSlider" parent="Center/Rows/Settings/Volumes/SFX"]
+[node name="Slider" type="HSlider" parent="Center/Rows/Settings/Volumes/SFX" unique_id=1690834127]
 custom_minimum_size = Vector2(380, 32)
 layout_mode = 2
 size_flags_vertical = 4
-step = 1.0
 value = 100.0
 
-[node name="Value" type="Label" parent="Center/Rows/Settings/Volumes/SFX"]
+[node name="Value" type="Label" parent="Center/Rows/Settings/Volumes/SFX" unique_id=1971386505]
 custom_minimum_size = Vector2(50, 0)
 layout_mode = 2
 theme_override_font_sizes/font_size = 22
 text = "100"
 horizontal_alignment = 2
 
-[node name="Voice" type="HBoxContainer" parent="Center/Rows/Settings/Volumes"]
+[node name="Voice" type="HBoxContainer" parent="Center/Rows/Settings/Volumes" unique_id=395535733]
 layout_mode = 2
 theme_override_constants/separation = 16
 
-[node name="Name" type="Label" parent="Center/Rows/Settings/Volumes/Voice"]
+[node name="Name" type="Label" parent="Center/Rows/Settings/Volumes/Voice" unique_id=458500382]
 custom_minimum_size = Vector2(90, 0)
 layout_mode = 2
 theme_override_font_sizes/font_size = 22
 text = "Voice"
 
-[node name="Slider" type="HSlider" parent="Center/Rows/Settings/Volumes/Voice"]
+[node name="Slider" type="HSlider" parent="Center/Rows/Settings/Volumes/Voice" unique_id=78276131]
 custom_minimum_size = Vector2(380, 32)
 layout_mode = 2
 size_flags_vertical = 4
-step = 1.0
 value = 100.0
 
-[node name="Value" type="Label" parent="Center/Rows/Settings/Volumes/Voice"]
+[node name="Value" type="Label" parent="Center/Rows/Settings/Volumes/Voice" unique_id=973629168]
 custom_minimum_size = Vector2(50, 0)
 layout_mode = 2
 theme_override_font_sizes/font_size = 22
 text = "100"
 horizontal_alignment = 2
 
-[node name="Music" type="HBoxContainer" parent="Center/Rows/Settings/Volumes"]
+[node name="Music" type="HBoxContainer" parent="Center/Rows/Settings/Volumes" unique_id=1540911240]
 layout_mode = 2
 theme_override_constants/separation = 16
 
-[node name="Name" type="Label" parent="Center/Rows/Settings/Volumes/Music"]
+[node name="Name" type="Label" parent="Center/Rows/Settings/Volumes/Music" unique_id=330481924]
 custom_minimum_size = Vector2(90, 0)
 layout_mode = 2
 theme_override_font_sizes/font_size = 22
 text = "Music"
 
-[node name="Slider" type="HSlider" parent="Center/Rows/Settings/Volumes/Music"]
+[node name="Slider" type="HSlider" parent="Center/Rows/Settings/Volumes/Music" unique_id=1915206135]
 custom_minimum_size = Vector2(380, 32)
 layout_mode = 2
 size_flags_vertical = 4
-step = 1.0
 value = 100.0
 
-[node name="Value" type="Label" parent="Center/Rows/Settings/Volumes/Music"]
+[node name="Value" type="Label" parent="Center/Rows/Settings/Volumes/Music" unique_id=496013788]
 custom_minimum_size = Vector2(50, 0)
 layout_mode = 2
 theme_override_font_sizes/font_size = 22
@@ -175,3 +173,7 @@ layout_mode = 2
 size_flags_horizontal = 4
 theme_override_font_sizes/font_size = 28
 text = "Back"
+
+[node name="MainMenuMusic" type="AudioStreamPlayer" parent="." unique_id=270407482]
+stream = ExtResource("2_48xlc")
+bus = &"Music"

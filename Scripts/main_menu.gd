@@ -3,6 +3,9 @@ extends Control
 # With pause_menu on, the same menu is the in-game pause menu: Esc opens and closes it over the
 # frozen game, and it adds Resume and Main Menu.
 
+@onready var main_menu_music: AudioStreamPlayer = $MainMenuMusic
+# https://opengameart.org/content/catchy-swing
+
 const GAME := "res://Scenes/level_manager.tscn"
 const TITLE := "res://Scenes/main_menu.tscn"
 const CONTROLS := """WASD  move        Space  jump
@@ -46,6 +49,7 @@ func _ready() -> void:
 		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 		play.pressed.connect(func() -> void: get_tree().change_scene_to_file(GAME))
 		_show_settings(false)
+		main_menu_music.play()
 
 
 # F11 works on the title screen and, through the pause menu instance, anywhere in the game.
