@@ -2595,7 +2595,7 @@ collision_layer = 0
 collision_mask = 2
 script = ExtResource("18_thes6")
 speaker = "Scientist"
-lines = PackedStringArray("movement in the left wing! cameras! CAMERAS! somebody write this down!!")
+lines = PackedStringArray("K-1's in the left wing, with FRIENDS! cameras! CAMERAS! somebody write this down!!")
 room = "start"
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Triggers/SayArrive" unique_id=787019386]
