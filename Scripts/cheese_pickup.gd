@@ -3,6 +3,8 @@ extends Area3D
 # shows up on the hideout table (trophy_cheese.gd). It can't be taken while the glass case
 # over it is still there (the Giant Fist breaks it).
 
+const HOME_DELAY := 3.0  # seconds to read Rat King's line before heading home
+
 @export var cheese: Node3D
 @export var glass_case: Node3D
 
@@ -30,3 +32,6 @@ func _take() -> void:
 	if cheese:
 		cheese.hide()
 	manager.hud.say("Rat King", ["got it. GOT IT. back to the hideout, boys."], false, "", "Final_Cheese")
+	await manager.get_tree().create_timer(HOME_DELAY).timeout
+	if is_instance_valid(manager) and manager._level and manager._level.name == "FinalZone":
+		manager.go_to.call_deferred("res://Scenes/levels/hideout.tscn", "FromFinal")  # deferred: the level is freed on the way out

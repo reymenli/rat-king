@@ -1,10 +1,9 @@
 extends Area3D
-# The final zone cutscene. Walking up to the scientist: he gloats, then the last rat runs out
-# from behind him and waits. The player has to use Follow to bring it over, which makes 100
-# and unlocks Ratazord.
-# Also restores the room on a return visit (rat already joined, scientist already gone).
-
-const PEEK_SPOT := Vector3(4.4, 0.1, -15.8)  # beside the scientist, in view of the player
+# The final zone's story beats. The last rat is locked in a cage at the start of the hallway
+# and the key is at the end of the hallway's side path. Opening the cage makes 100 rats and
+# unlocks Ratazord. Walking up to the scientist then plays a different exchange depending on
+# whether the rat is already free.
+# Also restores the room on a return visit (rat already freed, scientist already gone).
 
 @export var last_rat: Rat
 
@@ -14,7 +13,12 @@ var _started := false
 func _ready() -> void:
 	var manager := _manager()
 	if manager and manager.last_rat_joined and is_instance_valid(last_rat):
+		var cage := last_rat.get_parent()
 		last_rat.queue_free()
+		if cage is Cage:
+			cage.queue_free()
+	elif manager and is_instance_valid(last_rat):
+		manager.rat_manager.count_changed.connect(_on_count_changed)
 	if manager and manager.scientist_gone:
 		for scientist in get_tree().get_nodes_in_group("scientist"):
 			scientist.queue_free()
@@ -27,27 +31,25 @@ func _manager() -> Level_Manager:
 
 func _on_body_entered(body: Node3D) -> void:
 	var manager := _manager()
-	if _started or not body.is_in_group("player") or manager == null or manager.last_rat_joined or manager.scientist_gone:
+	if _started or not body.is_in_group("player") or manager == null or manager.scientist_gone:
 		return
 	_started = true
+	if manager.last_rat_joined:
+		# no voice clips for these two lines yet
+		manager.hud.say("Scientist", [
+			"a HUNDRED?! that's... that's not possible! STAY BACK, K-1! nobody touches the cheese!"], true, "", "")
+		manager.hud.say("Rat King", [
+			"all hundred of us, four-eyes. you're in the way. [Q, Ratazord]"], false, "", "")
+		return
 	manager.hud.say("Scientist", [
 		"STOP right there, K-1! nobody gets past ME. nobody touches the cheese!"], true, "", "Final_Encounter_1")
-	if not is_instance_valid(last_rat):
-		return
-	last_rat.process_mode = Node.PROCESS_MODE_INHERIT
-	await get_tree().create_timer(1.5).timeout
-	if not is_instance_valid(last_rat):
-		return
-	last_rat.move_to(PEEK_SPOT)  # scurries out from behind his legs and waits there
-	last_rat.make_wild()  # glows, and E or Follow recruits it like any free rat
-	manager.rat_manager.count_changed.connect(_on_count_changed)
 	manager.hud.say("Rat King", [
-		"huh? one of my guys was hidin back there the whole time. c'mere, kid. [E]"], false, "", "Final_Encounter_2")
+		"we're still one guy short. he's locked in that cage back at the start of the hall. the key's gotta be on that side path."], false, "", "")
 
 
-# Rat_Manager.recruit takes the rat out of "wild_rats" (or frees it when the line is full).
+# Rat_Manager.recruit takes the rat out of the cage (or frees it when the line is full).
 func _on_count_changed(_total: int) -> void:
-	if is_instance_valid(last_rat) and last_rat.is_in_group("wild_rats"):
+	if is_instance_valid(last_rat) and not last_rat.is_queued_for_deletion() and last_rat.get_parent() is Cage:
 		return
 	var manager := _manager()
 	manager.rat_manager.count_changed.disconnect(_on_count_changed)
