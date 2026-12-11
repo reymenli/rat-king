@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://caglgredcegtx" path="res://assets/models/environment/lab/interactables/SM_Door_Sliding.glb" id="1_bqict"]
 [ext_resource type="Script" uid="uid://cigmidvfxlpjx" path="res://Scripts/sliding_door.gd" id="1_c0sr0"]
+[ext_resource type="AudioStream" uid="uid://blyecyh2600xa" path="res://assets/sfx/InteractableSFX/GateOpenCloseSFX.mp3" id="3_nm6k2"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_c0sr0"]
 size = Vector3(0.58000004, 2.18, 0.09)
@@ -15,7 +16,7 @@ animation_player = NodePath("SM_Door_Sliding2/AnimationPlayer")
 
 [node name="SM_Door_Sliding2" parent="." unique_id=92562155 instance=ExtResource("1_bqict")]
 
-[node name="Door_Leaf_L" parent="SM_Door_Sliding2/SM_Door_Sliding" parent_id_path=PackedInt32Array(92562155, 2093735180) index="1" unique_id=288496682]
+[node name="Door_Leaf_L" parent="SM_Door_Sliding2/SM_Door_Sliding" parent_id_path=PackedInt32Array(92562155, 714580397) index="1" unique_id=1059616025]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.88, 0, 0)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="SM_Door_Sliding2/SM_Door_Sliding/Door_Leaf_L" index="0" unique_id=1096691698]
@@ -24,7 +25,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.09, 0)
 [node name="CollisionShape3D" type="CollisionShape3D" parent="SM_Door_Sliding2/SM_Door_Sliding/Door_Leaf_L/StaticBody3D" unique_id=29675828]
 shape = SubResource("BoxShape3D_c0sr0")
 
-[node name="Door_Leaf_R" parent="SM_Door_Sliding2/SM_Door_Sliding" parent_id_path=PackedInt32Array(92562155, 2093735180) index="2" unique_id=664504423]
+[node name="Door_Leaf_R" parent="SM_Door_Sliding2/SM_Door_Sliding" parent_id_path=PackedInt32Array(92562155, 714580397) index="2" unique_id=1158979298]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.88, 0, 0)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="SM_Door_Sliding2/SM_Door_Sliding/Door_Leaf_R" index="0" unique_id=668169045]
@@ -32,5 +33,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.9802322e-08, 1.09, 0)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="SM_Door_Sliding2/SM_Door_Sliding/Door_Leaf_R/StaticBody3D" unique_id=638404514]
 shape = SubResource("BoxShape3D_nm6k2")
+
+[node name="Open_CloseSFX" type="AudioStreamPlayer3D" parent="." unique_id=1018544083]
+stream = ExtResource("3_nm6k2")
+volume_db = -7.0
+max_db = 0.0
+bus = &"SFX"
 
 [editable path="SM_Door_Sliding2"]

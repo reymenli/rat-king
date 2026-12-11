@@ -14,6 +14,8 @@ extends Node3D
 @export var close_animation: StringName = &"Close"
 
 var is_open := false
+@onready var open_close_sfx: AudioStreamPlayer3D = $Open_CloseSFX  
+#https://pixabay.com/sound-effects/search/piston/ Steam Burst
 
 func _ready() -> void:
 	if plates.is_empty() and levers.is_empty() and buttons.is_empty():
@@ -58,6 +60,7 @@ func _update() -> void:
 
 	is_open = should_open
 	animation_player.play(open_animation if is_open else close_animation)
+	open_close_sfx.play()
 
 func _all_satisfied() -> bool:
 	for plate in plates:
