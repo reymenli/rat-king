@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bgpj2shnyhout"]
 
 [ext_resource type="Script" uid="uid://5yioxvih4nof" path="res://Scripts/main_menu.gd" id="1_jqq5d"]
+[ext_resource type="Texture2D" uid="uid://dgkhmdyjph2l0" path="res://assets/MainMenuBG2.png" id="2_1ehe0"]
 [ext_resource type="AudioStream" uid="uid://cnm4bp56yo8ma" path="res://assets/sfx/BGM/MainMenuMusic.mp3" id="2_48xlc"]
 
 [node name="MainMenu" type="Control" unique_id=832799046]
@@ -20,6 +21,16 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 color = Color(0.05, 0.06, 0.1, 1)
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1636347009]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_1ehe0")
+expand_mode = 3
 
 [node name="Center" type="CenterContainer" parent="." unique_id=349817423]
 layout_mode = 1
