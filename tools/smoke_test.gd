@@ -209,10 +209,10 @@ func _initialize() -> void:
 	await wait(0.2)
 	check(manager.dialogue_seen.has("Hideout/SayHome") and manager._level.get_node_or_null("Triggers/SayHome") == null, "hideout lines do not replay on a second visit")
 
-	# Settings skip button: 99 rats and straight to the final zone
+	# Settings skip button: the 36 rats the wings give, straight to the final zone
 	manager.skip_to_final()
 	await wait(0.5)
-	check(manager._level.name == "FinalZone" and rat_manager.rat_total >= 99, "skip to the cheese gives 99 rats and loads the final zone")
+	check(manager._level.name == "FinalZone" and rat_manager.rat_total >= 36, "skip to the cheese gives the wings' 36 rats and loads the final zone")
 
 	# Vehicle: faster, can't be hurt by floor hazards, Follow gets off
 	rat_manager.command(Rat_Manager.COMMAND.VEHICLE)
@@ -233,7 +233,7 @@ func _initialize() -> void:
 
 	# Giant Fist breaks the cracked wall into the hall
 	var cracked := get_nodes_in_group("breakable").filter(func(n: Node) -> bool: return n.name != "GlassCase")
-	cracked = cracked.filter(func(n: Node) -> bool: return n.name != "CrackedWall")  # the chamber has its own, tested later
+	cracked = cracked.filter(func(n: Node) -> bool: return n.name != "CrackedWall" and n.name != "PitCrackedWall")  # the chamber and the pit hall have their own, tested later
 	check(cracked.size() == 1, "the final zone has one cracked wall at the hallway entrance")
 	move_player(Vector3(3, 1, 2.5))
 	await punch(cracked[0])
@@ -277,12 +277,16 @@ func _initialize() -> void:
 	lever_b.interact(player)
 	await wait(0.5)
 	check(door.is_open, "lever B opens the door")
-	var cage := manager._level.get_node("Interactables/LastRatCage") as Cage
+	var cage := manager._level.get_node("Interactables/HallCage") as Cage
+	var rats_before := rat_manager.rat_total
 	cage.interact(player)  # no key yet
-	check(player.keys == 0 and rat_manager.rat_total == 99, "the last rat's cage needs a key")
+	check(player.keys == 0 and rat_manager.rat_total == rats_before, "the hallway cage needs a key")
 	move_player(Vector3(10.7, 1, -23.6))  # the key, at the end of the side path
 	await wait(0.3)
 	check(player.keys == 1, "the key at the end of the side path is picked up")
+	await cage.interact(player)
+	await wait(1.5)
+	check(rat_manager.rat_total == rats_before + 31 and player.keys == 0 and manager.opened_cages.has("hall"), "the key opens the hallway cage: its 31 rats join")
 
 	await wait(11.0)  # rats that fainted following the player into the spikes rejoin
 
@@ -340,21 +344,100 @@ func _initialize() -> void:
 	await wait(7.0)
 	check(chamber_plate.is_pressed() and chamber_door.is_open, "rats sent onto the plate hold the chamber door open")
 	hurt_count = hurts[0]
-	move_player(Vector3(3, 1, -58))  # the landing in front of the door
-	move_player(Vector3(3, 1, -64), false)  # the electric floor past the door
+	# past the plate door: electric floor on the way west
+	hurt_count = hurts[0]
+	move_player(Vector3(-3, 1, -55))  # the plate alcove
+	move_player(Vector3(-8, 1, -55), false)  # the electric corridor beyond the door
 	await wait(0.5)
-	check(hurts[0] > hurt_count, "the electric floor past the chamber door hurts on foot")
+	check(hurts[0] > hurt_count, "the electric corridor past the plate door hurts on foot")
+	rat_manager.command(Rat_Manager.COMMAND.VEHICLE)
+	hurt_count = hurts[0]
+	move_player(Vector3(-8, 1, -55))
+	await wait(0.5)
+	check(hurts[0] == hurt_count and player.in_vehicle, "the Vehicle rolls over the electric corridor")
+	move_player(Vector3(-14, 1, -48))  # off the electric floor
+	rat_manager.command(Rat_Manager.COMMAND.FOLLOW)
+	await wait(1.0)
 
-	# the scientist blocks the way, the last rat is caged beside him and the key opens it
-	move_player(Vector3(3, 1, -70.5))
+	# the west corridor: a cracked wall hides the key room, a Stack reaches the key
+	var pit_wall := manager._level.get_node("Geometry/PitCrackedWall") as Node3D
+	var pit_cage := manager._level.get_node("Interactables/PitCage") as Cage
+	check(rat_manager.rat_total >= 67, "the wings and the hallway cage give at least 67 rats before the climb")
+	pit_cage.interact(player)
+	check(rat_manager.rat_total < 99 and not manager.opened_cages.has("pit"), "the second cage needs a key")
+	move_player(Vector3(-14, 1, -47))
+	await punch(pit_wall)
+	check(not is_instance_valid(pit_wall), "Giant Fist breaks the cracked wall into the key room")
+	await wait(2.0)  # the navmesh is rebaked without the wall
+	var down := PhysicsRayQueryParameters3D.create(Vector3(-19, 4, -46), Vector3(-19, -0.5, -46), 1)
+	var ledge_hit := player.get_world_3d().direct_space_state.intersect_ray(down)
+	check(not ledge_hit.is_empty() and absf(ledge_hit.position.y - 1.5) < 0.3, "the key sits on a ledge about 1.5 m up")
+	move_player(Vector3(-17.2, 1, -46))
+	await wait(0.3)
+	rat_manager.command(Rat_Manager.COMMAND.STACK)
+	await wait(1.0)
+	check(player.global_position.y > 1.5 and rat_manager.structures.size() == 1, "a Stack lifts the Rat King to ledge height")
+	move_player(Vector3(-19, 2.5, -46))
+	await wait(0.3)
+	check(player.keys == 1, "the key on the ledge is picked up")
+	rat_manager.command(Rat_Manager.COMMAND.FOLLOW)
+	await wait(1.0)
+
+	# the staircase: three steps, each one reached with a Stack
+	player.camera_pivot.rotation = Vector3(0, PI, 0)  # facing south, up the corridor
+	var steps := [[-44.6, 1.2], [-38.6, 2.4], [-32.6, 3.6]]  # where to stack, and how high the step is
+	var base := 0.0
+	for st in steps:
+		var ray := PhysicsRayQueryParameters3D.create(Vector3(-14, 8, st[0] + 1.2), Vector3(-14, -2, st[0] + 1.2), 1)
+		var step_hit := player.get_world_3d().direct_space_state.intersect_ray(ray)
+		check(not step_hit.is_empty() and absf(step_hit.position.y - st[1]) < 0.1, "the step beyond z=%s is %s m up" % [st[0], st[1]])
+		move_player(Vector3(-14, base + 0.9, st[0]))
+		await wait(0.4)
+		rat_manager.command(Rat_Manager.COMMAND.STACK)
+		await wait(1.0)
+		check(rat_manager.structures.size() == 1 and player.global_position.y - 0.85 > base + 0.9, "a Stack gets the Rat King up to the %s m step" % st[1])
+		rat_manager.command(Rat_Manager.COMMAND.FOLLOW)
+		await wait(0.8)
+		base = st[1]
+	move_player(Vector3(-14, 3.6 + 0.9, -28))
+	await wait(0.4)
+	await pit_cage.interact(player)
+	await wait(1.5)
+	check(manager.opened_cages.has("pit") and manager.final_cages_open() and player.keys == 0, "the key opens the second cage at the top of the stairs")
+	check(rat_manager.rat_total >= 99, "both cages together give 99 rats")
+
+	# four Bridges in a row cross the gap and the spike hallway
+	player.camera_pivot.rotation = Vector3(0, -PI / 2.0, 0)  # facing east
+	move_player(Vector3(-12.4, 3.6 + 0.9, -19))
+	await wait(0.4)
+	hurt_count = hurts[0]
+	for g in 4:
+		var at_x := -12.4 + 6.8 * g
+		if g > 0:
+			move_player(Vector3(at_x, 3.6 + 0.9, -19), false)  # the far end of the last Bridge
+			await wait(0.4)
+		rat_manager.command(Rat_Manager.COMMAND.BRIDGE)
+		await wait(1.2)
+		check(rat_manager.structures.size() == g + 1, "Bridge %d of 4 is built" % (g + 1))
+		move_player(Vector3(at_x + 3.5, 3.6 + 0.9, -19), false)  # mid bridge
+		await wait(0.6)
+		check(hurts[0] == hurt_count and player.global_position.y > 3.5, "Bridge %d holds the Rat King over the spikes" % (g + 1))
+	move_player(Vector3(-12.4 + 6.8 * 4 - 0.3, 3.6 + 0.9, -19), false)
+	await wait(0.5)
+	check(player.global_position.x > 13.5 and player.is_on_floor(), "four Bridges reach the east platform")
+
+	# the scientist blocks the way, the last rat comes out from behind him and waits for Follow
+	rat_manager.command(Rat_Manager.COMMAND.FOLLOW)
+	move_player(Vector3(17, 3.6 + 0.9, -19))
 	await wait(5.0)
-	check(rat_manager.rat_total == 99 and not manager.last_rat_joined, "the last rat stays caged beside the scientist")
-	await cage.interact(player)
+	var last_rat := manager._level.get_node("Rats/LastRat") as Rat
+	check(last_rat.is_in_group("wild_rats") and not manager.last_rat_joined, "the last rat comes out from behind the scientist and waits")
+	rat_manager.command(Rat_Manager.COMMAND.FOLLOW)
 	await wait(0.5)
-	check(rat_manager.rat_total == 100 and manager.last_rat_joined and player.keys == 0, "the key opens the cage: 100 rats")
-	move_player(Vector3(3, 1, -71), false)
+	check(rat_manager.rat_total >= 100 and manager.last_rat_joined, "Follow brings the last rat over: 100 rats")
+	move_player(Vector3(18.4, 3.6 + 0.9, -19), false)
 	await wait(0.5)
-	check(player.global_position.z > -72.5, "the scientist blocks the way to the cheese")
+	check(player.global_position.x < 19.2, "the scientist blocks the way to the cheese")
 
 	# Ratazord smacks him out of the way
 	rat_manager.command(Rat_Manager.COMMAND.RATAZORD)
@@ -366,7 +449,7 @@ func _initialize() -> void:
 	await wait(2.0)
 
 	# take the cheese, bring it home, win (every time it's touched)
-	move_player(Vector3(3, 1, -73.9))  # next to the glass case, inside the pickup area
+	move_player(Vector3(22.1, 3.6 + 0.9, -19))  # next to the glass case, inside the pickup area
 	await wait(0.3)
 	check(not manager.has_cheese, "the glass case keeps the cheese out of reach")
 	var glass := manager._level.get_node("Geometry/CheeseCase/GlassCase") as Node3D

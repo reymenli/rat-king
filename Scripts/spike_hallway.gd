@@ -73,6 +73,16 @@ enum Mode { IDLE, COUNTDOWN, SWEEP }
 	set(value):
 		wall_layers = value
 		_refresh_preview()
+## Rows with a doorway through both side walls, and which wall layers are left out there
+## (0 is the lowest). The level builds the floor that leads to it.
+@export var opening_rows: PackedInt32Array = []:
+	set(value):
+		opening_rows = value
+		_refresh_preview()
+@export var opening_layers: PackedInt32Array = []:
+	set(value):
+		opening_layers = value
+		_refresh_preview()
 ## Columns where the level supplies its own wall, so the shell leaves a gap.
 @export var start_open_cols: PackedInt32Array = []:
 	set(value):
@@ -368,6 +378,8 @@ func _build_shell() -> void:
 	for r in _h:
 		var z := -(r * TILE + TILE * 0.5)
 		for layer in wall_layers:
+			if r in opening_rows and layer in opening_layers:
+				continue
 			var y := layer * WALL_HEIGHT
 			shell.add_child(_place(WALL_MODEL, Vector3(0.0, y, z), PI * 0.5))
 			shell.add_child(_place(WALL_MODEL, Vector3(_w * TILE, y, z), PI * 0.5))

@@ -1,24 +1,22 @@
 extends Area3D
-# The final zone's story beats. The last rat is locked in a cage at the start of the hallway
-# and the key is at the end of the hallway's side path. Opening the cage makes 100 rats and
-# unlocks Ratazord. Walking up to the scientist then plays a different exchange depending on
-# whether the rat is already free.
-# Also restores the room on a return visit (rat already freed, scientist already gone).
+# The final zone's story beats. The two big cages (one at the start of the spike hallway, one at
+# the end of the pit hall) hold the rats the wings did not. Once both are open the last rat is
+# hiding behind the scientist: he gloats, the rat scurries out, and recruiting it makes 100 and
+# unlocks Ratazord.
+# Also restores the room on a return visit (rat already joined, scientist already gone).
 
 @export var last_rat: Rat
+## Where the last rat waits once it comes out from behind the scientist.
+@export var peek_spot: Marker3D
 
-var _started := false
+var _gloated := false
+var _rat_out := false
 
 
 func _ready() -> void:
 	var manager := _manager()
 	if manager and manager.last_rat_joined and is_instance_valid(last_rat):
-		var cage := last_rat.get_parent()
 		last_rat.queue_free()
-		if cage is Cage:
-			cage.queue_free()
-	elif manager and is_instance_valid(last_rat):
-		manager.rat_manager.count_changed.connect(_on_count_changed)
 	if manager and manager.scientist_gone:
 		for scientist in get_tree().get_nodes_in_group("scientist"):
 			scientist.queue_free()
@@ -31,28 +29,48 @@ func _manager() -> Level_Manager:
 
 func _on_body_entered(body: Node3D) -> void:
 	var manager := _manager()
-	if _started or not body.is_in_group("player") or manager == null or manager.scientist_gone:
+	if not body.is_in_group("player") or manager == null or manager.scientist_gone or _rat_out:
 		return
-	_started = true
 	if manager.last_rat_joined:
-		# no voice clips for these two lines yet
-		manager.hud.say("Scientist", [
-			"a HUNDRED?! that's... that's not possible! STAY BACK, K-1! nobody touches the cheese!"], true, "", "")
-		manager.hud.say("Rat King", [
-			"all hundred of us, four-eyes. you're in the way. [Q, Ratazord]"], false, "", "")
+		if not _gloated:
+			_gloated = true
+			# no voice clip for this line yet; the Rat King only speaks lines that are recorded
+			manager.hud.say("Scientist", [
+				"a HUNDRED?! that's... that's not possible! STAY BACK, K-1! nobody touches the cheese!"], true, "", "")
 		return
-	manager.hud.say("Scientist", [
-		"STOP right there, K-1! nobody gets past ME. nobody touches the cheese!"], true, "", "Final_Encounter_1")
+	var ready_to_go := manager.final_cages_open() and is_instance_valid(last_rat)
+	if not _gloated:
+		_gloated = true
+		manager.hud.say("Scientist", [
+			"STOP right there, K-1! nobody gets past ME. nobody touches the cheese!"], true, "", "Final_Encounter_1")
+	if ready_to_go:
+		_bring_out_last_rat(manager)
+
+
+# The rat scurries out from behind his legs and waits beside the player's side of the room.
+func _bring_out_last_rat(manager: Level_Manager) -> void:
+	_rat_out = true
+	last_rat.process_mode = Node.PROCESS_MODE_INHERIT
+	await get_tree().create_timer(1.5).timeout
+	if not is_instance_valid(last_rat):
+		return
+	if peek_spot:
+		last_rat.move_to(peek_spot.global_position)
+	last_rat.make_wild()  # glows, and E or Follow recruits it like any free rat
+	manager.rat_manager.count_changed.connect(_on_count_changed)
 	manager.hud.say("Rat King", [
-		"we're still one guy short. he's locked in that cage back at the start of the hall. the key's gotta be on that side path."], false, "", "")
+		"huh? one of my guys was hidin back there the whole time. c'mere, kid. [E]"], false, "", "Final_Encounter_2")
 
 
-# Rat_Manager.recruit takes the rat out of the cage (or frees it when the line is full).
+# Rat_Manager.recruit takes the rat out of "wild_rats" (or frees it when the line is full).
 func _on_count_changed(_total: int) -> void:
-	if is_instance_valid(last_rat) and not last_rat.is_queued_for_deletion() and last_rat.get_parent() is Cage:
+	if is_instance_valid(last_rat) and last_rat.is_in_group("wild_rats"):
 		return
 	var manager := _manager()
 	manager.rat_manager.count_changed.disconnect(_on_count_changed)
 	manager.last_rat_joined = true
+	var short := Rat_Manager.RATAZORD_RATS - manager.rat_manager.rat_total
+	if short > 0:
+		manager.rat_manager.add_to_bank(short)  # a wing rat was missed: the last one makes up the difference
 	manager.hud.say("Rat King", [
 		"that makes a hundred. ok four-eyes, time for somethin BIG. [Q, Ratazord]"], false, "", "Final_Encounter_3")

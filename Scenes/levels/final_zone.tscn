@@ -27,6 +27,7 @@
 [ext_resource type="PackedScene" uid="uid://dwcc2nhox7xa7" path="res://Scenes/electric_hazard.tscn" id="30_electric"]
 [ext_resource type="PackedScene" uid="uid://bnvju1w343a8u" path="res://Scenes/pressure_plate.tscn" id="31_plate"]
 [ext_resource type="Script" path="res://Scripts/linked_break.gd" id="32_linked"]
+[ext_resource type="PackedScene" path="res://Scenes/spikes.tscn" id="33_spikes"]
 
 [sub_resource type="NavigationMesh" id="NavigationMesh_4m6hp"]
 geometry_parsed_geometry_type = 1
@@ -185,108 +186,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -46)
 [node name="SM_Wall_2x34" parent="Geometry" unique_id=871978133 instance=ExtResource("2_150ej")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 3, -46)
 
-[node name="SM_Floor_2x17" parent="Geometry" unique_id=1733234207 instance=ExtResource("1_w8mfx")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -75)
-
-[node name="SM_Wall_2x40" parent="Geometry" unique_id=563215302 instance=ExtResource("2_150ej")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, -75)
-
-[node name="SM_Wall_2x41" parent="Geometry" unique_id=569363179 instance=ExtResource("2_150ej")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 3, -75)
-
-[node name="SM_Wall_2x42" parent="Geometry" unique_id=14572546 instance=ExtResource("2_150ej")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -76)
-
-[node name="SM_Wall_2x43" parent="Geometry" unique_id=728936020 instance=ExtResource("2_150ej")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 3, -76)
-
-[node name="SM_Floor_2x18" parent="Geometry" unique_id=1708060909 instance=ExtResource("1_w8mfx")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -73)
-
-[node name="SM_Wall_2x44" parent="Geometry" unique_id=265982611 instance=ExtResource("2_150ej")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, -73)
-
-[node name="SM_Wall_2x45" parent="Geometry" unique_id=1261428950 instance=ExtResource("2_150ej")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 3, -73)
-
-[node name="SM_Floor_2x19" parent="Geometry" unique_id=1065275791 instance=ExtResource("1_w8mfx")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -71)
-
-[node name="SM_Wall_2x46" parent="Geometry" unique_id=1839228249 instance=ExtResource("2_150ej")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, -71)
-
-[node name="SM_Wall_2x47" parent="Geometry" unique_id=1468563767 instance=ExtResource("2_150ej")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 3, -71)
-
-[node name="SM_Floor_2x20" parent="Geometry" unique_id=1234744007 instance=ExtResource("1_w8mfx")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -69)
-
-[node name="SM_Wall_2x48" parent="Geometry" unique_id=452615821 instance=ExtResource("2_150ej")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, -69)
-
-[node name="SM_Wall_2x49" parent="Geometry" unique_id=1035550702 instance=ExtResource("2_150ej")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 3, -69)
-
-[node name="SM_Floor_2x21" parent="Geometry" unique_id=742788632 instance=ExtResource("1_w8mfx")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -75)
-
-[node name="SM_Wall_2x50" parent="Geometry" unique_id=532769675 instance=ExtResource("2_150ej")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -76)
-
-[node name="SM_Wall_2x51" parent="Geometry" unique_id=1510729680 instance=ExtResource("2_150ej")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 3, -76)
-
-[node name="SM_Floor_2x22" parent="Geometry" unique_id=2058031458 instance=ExtResource("1_w8mfx")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -73)
-
-[node name="SM_Floor_2x23" parent="Geometry" unique_id=1455372623 instance=ExtResource("1_w8mfx")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -71)
-
-[node name="SM_Floor_2x24" parent="Geometry" unique_id=415401152 instance=ExtResource("1_w8mfx")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -69)
-
-[node name="SM_Floor_2x25" parent="Geometry" unique_id=829271749 instance=ExtResource("1_w8mfx")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -75)
-
-[node name="SM_Wall_2x52" parent="Geometry" unique_id=1027589143 instance=ExtResource("2_150ej")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 0, -75)
-
-[node name="SM_Wall_2x53" parent="Geometry" unique_id=1838242718 instance=ExtResource("2_150ej")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 3, -75)
-
-[node name="SM_Wall_2x54" parent="Geometry" unique_id=45059413 instance=ExtResource("2_150ej")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -76)
-
-[node name="SM_Wall_2x55" parent="Geometry" unique_id=1804887755 instance=ExtResource("2_150ej")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 3, -76)
-
-[node name="SM_Floor_2x26" parent="Geometry" unique_id=2030617329 instance=ExtResource("1_w8mfx")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -73)
-
-[node name="SM_Wall_2x56" parent="Geometry" unique_id=464648074 instance=ExtResource("2_150ej")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 0, -73)
-
-[node name="SM_Wall_2x57" parent="Geometry" unique_id=325439051 instance=ExtResource("2_150ej")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 3, -73)
-
-[node name="SM_Floor_2x27" parent="Geometry" unique_id=622924993 instance=ExtResource("1_w8mfx")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -71)
-
-[node name="SM_Wall_2x58" parent="Geometry" unique_id=710126128 instance=ExtResource("2_150ej")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 0, -71)
-
-[node name="SM_Wall_2x59" parent="Geometry" unique_id=698100975 instance=ExtResource("2_150ej")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 3, -71)
-
-[node name="SM_Floor_2x28" parent="Geometry" unique_id=1587858886 instance=ExtResource("1_w8mfx")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -69)
-
-[node name="SM_Wall_2x60" parent="Geometry" unique_id=1313737791 instance=ExtResource("2_150ej")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 0, -69)
-
-[node name="SM_Wall_2x61" parent="Geometry" unique_id=1983399733 instance=ExtResource("2_150ej")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6, 3, -69)
-
 [node name="SM_Hide_TubeWall_6x4" parent="Geometry" unique_id=941956317 instance=ExtResource("3_kxbuf")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 3, 0, 6)
 
@@ -300,7 +199,7 @@ material_override = ExtResource("18_3y456")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 0)
 
 [node name="CheeseCase" parent="Geometry" unique_id=364381751 instance=ExtResource("6_h0da0")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -75)
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 23, 3.6, -19)
 
 [node name="Lintel1" type="MeshInstance3D" parent="Geometry" unique_id=657331596]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 3, 0)
@@ -312,6 +211,8 @@ script = ExtResource("23_hall")
 layout = PackedStringArray(".........", ".........", ".........", "####.####", "####M####", "#MMMM####", "#M#######", "#MMMMMMM#", "#######M#", "#MMMMMMM#", "#M#######", "#MMMMSSS.", "####M####", "####M####", "####M####", "####M####", "####M####", "####M####", "####M####", "####.####", ".........", ".........", ".........")
 side_lever = NodePath("../../Interactables/LeverA")
 show_ceiling = false
+opening_rows = PackedInt32Array(9)
+opening_layers = PackedInt32Array(1)
 start_open_cols = PackedInt32Array(3, 4, 5)
 end_open_cols = PackedInt32Array(3, 4, 5)
 
@@ -366,42 +267,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 4.5, 3)
 [node name="SM_Ceiling_2x10" parent="Ceilings" unique_id=447887403 instance=ExtResource("7_osknm")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 4.5, 5)
 
-[node name="SM_Ceiling_2x29" parent="Ceilings" unique_id=206486151 instance=ExtResource("7_osknm")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 4.5, -75)
-
-[node name="SM_Ceiling_2x30" parent="Ceilings" unique_id=103718515 instance=ExtResource("7_osknm")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 4.5, -73)
-
-[node name="SM_Ceiling_2x31" parent="Ceilings" unique_id=1832540482 instance=ExtResource("7_osknm")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 4.5, -71)
-
-[node name="SM_Ceiling_2x32" parent="Ceilings" unique_id=1016395802 instance=ExtResource("7_osknm")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 4.5, -69)
-
-[node name="SM_Ceiling_2x33" parent="Ceilings" unique_id=1739877224 instance=ExtResource("7_osknm")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 4.5, -75)
-
-[node name="SM_Ceiling_2x34" parent="Ceilings" unique_id=1378767948 instance=ExtResource("7_osknm")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 4.5, -73)
-
-[node name="SM_Ceiling_2x35" parent="Ceilings" unique_id=30029965 instance=ExtResource("7_osknm")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 4.5, -71)
-
-[node name="SM_Ceiling_2x36" parent="Ceilings" unique_id=97208822 instance=ExtResource("7_osknm")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 4.5, -69)
-
-[node name="SM_Ceiling_2x37" parent="Ceilings" unique_id=2029370782 instance=ExtResource("7_osknm")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 4.5, -75)
-
-[node name="SM_Ceiling_2x38" parent="Ceilings" unique_id=77970694 instance=ExtResource("7_osknm")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 4.5, -73)
-
-[node name="SM_Ceiling_2x39" parent="Ceilings" unique_id=1098970972 instance=ExtResource("7_osknm")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 4.5, -71)
-
-[node name="SM_Ceiling_2x40" parent="Ceilings" unique_id=1875403875 instance=ExtResource("7_osknm")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 4.5, -69)
-
 [node name="Interactables" type="Node3D" parent="." unique_id=917118442]
 
 [node name="LeverA" parent="Interactables" unique_id=1789599026 instance=ExtResource("24_lever")]
@@ -430,24 +295,23 @@ transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 11.88, 1.2, -21.3)
 hallway = NodePath("../../Geometry/SpikeHallway")
 
 [node name="ToxicSign" parent="Interactables" unique_id=1936915735 instance=ExtResource("19_8m8tj")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 2.7, -75.86)
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 23.9, 6.3, -19)
 
 [node name="Cheese" parent="Interactables" unique_id=2099149612 instance=ExtResource("12_5bpbx")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.5, 1.05, -75)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23, 4.65, -18.5)
 
 [node name="Key" parent="Interactables" unique_id=664539746 instance=ExtResource("28_key")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.7, 0.9, -23.6)
 
-[node name="LastRatCage" parent="Interactables" unique_id=1884846879 instance=ExtResource("29_cage")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 9.6, 0, -4.2)
+[node name="HallCage" parent="Interactables" unique_id=1884846879 instance=ExtResource("29_cage")]
+transform = Transform3D(0, 0, -1.6, 0, 1.6, 0, 1.6, 0, 0, 9.6, 0, -4.2)
+bank_rats = 31
+crowd_rats = 30
+cage_id = &"hall"
 prompt_text = "Open cage (needs a key)"
 
-[node name="LastRat" parent="Interactables/LastRatCage" unique_id=212088718 instance=ExtResource("14_lyxbn")]
-process_mode = 4
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.06, 0)
-
 [node name="Scientist" parent="Interactables" unique_id=286414114 groups=["scientist"] instance=ExtResource("13_sqi2q")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -73)
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 20, 3.6, -19)
 
 [node name="Guard" type="StaticBody3D" parent="Interactables/Scientist" unique_id=388075245]
 collision_layer = 16
@@ -484,30 +348,10 @@ room = "crack"
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Triggers/SayCrack" unique_id=1339093906]
 shape = SubResource("BoxShape3D_6h32r")
 
-[node name="SayHall" type="Area3D" parent="Triggers" unique_id=774088336]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 1.5, -1)
-collision_layer = 0
-collision_mask = 2
-script = ExtResource("16_fqha4")
-lines = PackedStringArray("spikes the whole way, and the safe stretch won\'t wait. too long to walk. boys, gimme a ride. [Q, Vehicle. Follow gets off]")
-room = "hall"
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Triggers/SayHall" unique_id=1055472841]
-shape = SubResource("BoxShape3D_28nj8")
-
-[node name="SayCage" type="Area3D" parent="Triggers" unique_id=774088399]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.5, 1.5, -4)
-collision_layer = 0
-collision_mask = 2
-script = ExtResource("16_fqha4")
-lines = PackedStringArray("hey, that\'s one of my guys in that cage. ninety-nine rats. one more and we can pull off Ratazord. we gotta save our guy. there\'s gotta be a key around here somewhere. [E on the cage]")
-room = "hall"
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Triggers/SayCage" unique_id=1055472899]
-shape = SubResource("BoxShape3D_saycage")
 
 [node name="CheesePickup" type="Area3D" parent="Triggers" unique_id=454107111 node_paths=PackedStringArray("cheese", "glass_case")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 1, -75)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23, 4.6, -19)
 collision_layer = 0
 collision_mask = 2
 script = ExtResource("17_3ih6a")
@@ -517,12 +361,13 @@ glass_case = NodePath("../../Geometry/CheeseCase/GlassCase")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Triggers/CheesePickup" unique_id=159848988]
 shape = SubResource("BoxShape3D_4hncx")
 
-[node name="Encounter" type="Area3D" parent="Triggers" unique_id=1284970155 node_paths=PackedStringArray("last_rat")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 1.5, -70.5)
+[node name="Encounter" type="Area3D" parent="Triggers" unique_id=1284970155 node_paths=PackedStringArray("last_rat", "peek_spot")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 17.5, 5.1, -19)
 collision_layer = 0
 collision_mask = 2
 script = ExtResource("18_c2bj7")
-last_rat = NodePath("../../Interactables/LastRatCage/LastRat")
+last_rat = NodePath("../../Rats/LastRat")
+peek_spot = NodePath("../../PeekSpot")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Triggers/Encounter" unique_id=1826347863]
 shape = SubResource("BoxShape3D_dt84v")
@@ -537,29 +382,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 4, 3)
 light_color = Color(0.9, 0.96, 1, 1)
 light_energy = 1.5
 omni_range = 9.0
-
-[node name="SM_Light_Fluorescent_1_2m5" parent="Lights" unique_id=592455128 instance=ExtResource("19_ngmi2")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 4.5, -73)
-
-[node name="OmniLight3D4" type="OmniLight3D" parent="Lights" unique_id=613314962]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 4, -73)
-light_color = Color(0.9, 0.96, 1, 1)
-light_energy = 1.5
-omni_range = 9.0
-
-[node name="SM_Light_Fluorescent_1_2m6" parent="Lights" unique_id=1444684242 instance=ExtResource("19_ngmi2")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 4.5, -69)
-
-[node name="OmniLight3D5" type="OmniLight3D" parent="Lights" unique_id=1162719248]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 4, -69)
-light_color = Color(0.9, 0.96, 1, 1)
-light_energy = 1.5
-omni_range = 9.0
-
-[node name="OmniLight3D6" type="OmniLight3D" parent="Lights" unique_id=1521278559]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 2.2, -75)
-light_color = Color(1, 0.85, 0.3, 1)
-light_energy = 3.0
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=2024996514]
 environment = SubResource("Environment_uh3ce")
@@ -725,7 +547,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 3, -60)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 3, -60)
 
 [node name="ChamberDoorWall" parent="Geometry" instance=ExtResource("27_walldoor")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -60)
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -4, 0, -55)
 
 [node name="AlcoveWallN46" parent="Geometry" instance=ExtResource("2_150ej")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, -54)
@@ -750,12 +572,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 3, -54)
 
 [node name="AlcoveWallS53" parent="Geometry" instance=ExtResource("2_150ej")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 3, -58)
-
-[node name="AlcoveWallW54" parent="Geometry" instance=ExtResource("2_150ej")]
-transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -4, 0, -55)
-
-[node name="AlcoveWallW55" parent="Geometry" instance=ExtResource("2_150ej")]
-transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -4, 3, -55)
 
 [node name="AlcoveWallW56" parent="Geometry" instance=ExtResource("2_150ej")]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -4, 0, -57)
@@ -903,7 +719,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, -56)
 rats_needed = 3
 
 [node name="ChamberDoor" parent="Interactables" node_paths=PackedStringArray("plates") instance=ExtResource("25_door")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -60)
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -4, 0, -55)
 plates = [NodePath("../ChamberPlate")]
 
 [node name="ElectricNoGo" type="NavigationObstacle3D" parent="Geometry"]
@@ -918,7 +734,8 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 1.5, -48)
 collision_layer = 0
 collision_mask = 2
 script = ExtResource("16_fqha4")
-lines = PackedStringArray("electric floor the whole way across. good thing the Car doesn\'t care. [Q, Vehicle. Follow gets off]")
+lines = PackedStringArray("floor\'s live the whole way. too long for a bridge. boys, gimme a ride. [Q, Vehicle. Follow gets off]")
+voice = "FinalZone_SayHall"
 room = "chamber"
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Triggers/SayChamber"]
@@ -930,144 +747,1150 @@ collision_layer = 0
 collision_mask = 2
 script = ExtResource("16_fqha4")
 unless_broken = NodePath("../../Geometry/CrackedWall")
-lines = PackedStringArray("cracked wall. there\'s a plate behind it, and that door ain\'t opening on its own. [aim at the wall, Q, Fist. then Go To, onto the plate]")
+lines = PackedStringArray("another one. fist it.")
+voice = "FinalZone_SayCrack2"
 room = "chamber"
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Triggers/SayAlcove"]
 shape = SubResource("BoxShape3D_chamber")
 
-[node name="CorridorElectric1" parent="Interactables" instance=ExtResource("30_electric")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -61)
+[node name="ClimbFloor0" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19, 0, -47)
 
-[node name="CorridorElectric2" parent="Interactables" instance=ExtResource("30_electric")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -63)
+[node name="ClimbWall1" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -20, 0, -47)
 
-[node name="CorridorElectric3" parent="Interactables" instance=ExtResource("30_electric")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -65)
+[node name="ClimbWall2" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -20, 3, -47)
 
-[node name="CorridorElectric4" parent="Interactables" instance=ExtResource("30_electric")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -67)
+[node name="ClimbWall3" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19, 0, -48)
 
-[node name="CorridorCeiling5" parent="Ceilings" instance=ExtResource("7_osknm")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 4.5, -61)
+[node name="ClimbWall4" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19, 3, -48)
 
-[node name="CorridorCeiling6" parent="Ceilings" instance=ExtResource("7_osknm")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 4.5, -63)
+[node name="ClimbFloor5" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19, 0, -45)
 
-[node name="CorridorCeiling7" parent="Ceilings" instance=ExtResource("7_osknm")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 4.5, -65)
+[node name="ClimbWall6" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -20, 0, -45)
 
-[node name="CorridorCeiling8" parent="Ceilings" instance=ExtResource("7_osknm")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 4.5, -67)
+[node name="ClimbWall7" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -20, 3, -45)
 
-[node name="CorridorElectric9" parent="Interactables" instance=ExtResource("30_electric")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -61)
+[node name="ClimbWall8" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19, 0, -44)
 
-[node name="CorridorElectric10" parent="Interactables" instance=ExtResource("30_electric")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -63)
+[node name="ClimbWall9" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19, 3, -44)
 
-[node name="CorridorElectric11" parent="Interactables" instance=ExtResource("30_electric")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -65)
+[node name="ClimbFloor10" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17, 0, -47)
 
-[node name="CorridorElectric12" parent="Interactables" instance=ExtResource("30_electric")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -67)
+[node name="ClimbWall11" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17, 0, -48)
 
-[node name="CorridorCeiling13" parent="Ceilings" instance=ExtResource("7_osknm")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 4.5, -61)
+[node name="ClimbWall12" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17, 3, -48)
 
-[node name="CorridorCeiling14" parent="Ceilings" instance=ExtResource("7_osknm")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 4.5, -63)
+[node name="ClimbFloor13" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17, 0, -45)
 
-[node name="CorridorCeiling15" parent="Ceilings" instance=ExtResource("7_osknm")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 4.5, -65)
+[node name="ClimbWall14" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17, 0, -44)
 
-[node name="CorridorCeiling16" parent="Ceilings" instance=ExtResource("7_osknm")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 4.5, -67)
+[node name="ClimbWall15" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17, 3, -44)
 
-[node name="CorridorElectric17" parent="Interactables" instance=ExtResource("30_electric")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -61)
+[node name="ClimbFloor16" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 0, -55)
 
-[node name="CorridorElectric18" parent="Interactables" instance=ExtResource("30_electric")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -63)
+[node name="ClimbWall17" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16, 0, -55)
 
-[node name="CorridorElectric19" parent="Interactables" instance=ExtResource("30_electric")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -65)
+[node name="ClimbWall18" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16, 3, -55)
 
-[node name="CorridorElectric20" parent="Interactables" instance=ExtResource("30_electric")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -67)
+[node name="ClimbWall19" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 0, -56)
 
-[node name="CorridorCeiling21" parent="Ceilings" instance=ExtResource("7_osknm")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 4.5, -61)
+[node name="ClimbWall20" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 3, -56)
 
-[node name="CorridorCeiling22" parent="Ceilings" instance=ExtResource("7_osknm")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 4.5, -63)
+[node name="ClimbFloor21" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 0, -53)
 
-[node name="CorridorCeiling23" parent="Ceilings" instance=ExtResource("7_osknm")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 4.5, -65)
+[node name="ClimbWall22" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16, 0, -53)
 
-[node name="CorridorCeiling24" parent="Ceilings" instance=ExtResource("7_osknm")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 4.5, -67)
+[node name="ClimbWall23" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16, 3, -53)
 
-[node name="CorridorWallW25" parent="Geometry" instance=ExtResource("2_150ej")]
-transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 0, -61)
+[node name="ClimbFloor24" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 0, -51)
 
-[node name="CorridorWallE26" parent="Geometry" instance=ExtResource("2_150ej")]
-transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 6, 0, -61)
+[node name="ClimbWall25" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16, 0, -51)
 
-[node name="CorridorWallW27" parent="Geometry" instance=ExtResource("2_150ej")]
-transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 3, -61)
+[node name="ClimbWall26" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16, 3, -51)
 
-[node name="CorridorWallE28" parent="Geometry" instance=ExtResource("2_150ej")]
-transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 6, 3, -61)
+[node name="ClimbFloor27" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 0, -49)
 
-[node name="CorridorWallW29" parent="Geometry" instance=ExtResource("2_150ej")]
-transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 0, -63)
+[node name="ClimbWall28" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16, 0, -49)
 
-[node name="CorridorWallE30" parent="Geometry" instance=ExtResource("2_150ej")]
-transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 6, 0, -63)
+[node name="ClimbWall29" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16, 3, -49)
 
-[node name="CorridorWallW31" parent="Geometry" instance=ExtResource("2_150ej")]
-transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 3, -63)
+[node name="ClimbFloor30" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 0, -47)
 
-[node name="CorridorWallE32" parent="Geometry" instance=ExtResource("2_150ej")]
-transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 6, 3, -63)
+[node name="ClimbFloor31" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 0, -45)
 
-[node name="CorridorWallW33" parent="Geometry" instance=ExtResource("2_150ej")]
-transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 0, -65)
+[node name="ClimbFloor32" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 1.2, -43)
 
-[node name="CorridorWallE34" parent="Geometry" instance=ExtResource("2_150ej")]
-transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 6, 0, -65)
+[node name="ClimbWall33" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16, 0, -43)
 
-[node name="CorridorWallW35" parent="Geometry" instance=ExtResource("2_150ej")]
-transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 3, -65)
+[node name="ClimbWall34" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16, 3, -43)
 
-[node name="CorridorWallE36" parent="Geometry" instance=ExtResource("2_150ej")]
-transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 6, 3, -65)
+[node name="ClimbRiser35" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, -1.8, -44)
 
-[node name="CorridorWallW37" parent="Geometry" instance=ExtResource("2_150ej")]
-transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 0, -67)
+[node name="ClimbFloor36" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 1.2, -41)
 
-[node name="CorridorWallE38" parent="Geometry" instance=ExtResource("2_150ej")]
-transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 6, 0, -67)
+[node name="ClimbWall37" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16, 0, -41)
 
-[node name="CorridorWallW39" parent="Geometry" instance=ExtResource("2_150ej")]
-transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 3, -67)
+[node name="ClimbWall38" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16, 3, -41)
 
-[node name="CorridorWallE40" parent="Geometry" instance=ExtResource("2_150ej")]
-transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 6, 3, -67)
+[node name="ClimbFloor39" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 1.2, -39)
 
-[node name="CorridorLight41" parent="Lights" instance=ExtResource("19_ngmi2")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 4.5, -64)
+[node name="ClimbWall40" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16, 0, -39)
 
-[node name="CorridorOmni" type="OmniLight3D" parent="Lights"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 4, -64)
+[node name="ClimbWall41" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16, 3, -39)
+
+[node name="ClimbFloor42" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 2.4, -37)
+
+[node name="ClimbWall43" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16, 0, -37)
+
+[node name="ClimbWall44" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16, 3, -37)
+
+[node name="ClimbRiser45" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, -0.6, -38)
+
+[node name="ClimbFloor46" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 2.4, -35)
+
+[node name="ClimbWall47" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16, 0, -35)
+
+[node name="ClimbWall48" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16, 3, -35)
+
+[node name="ClimbFloor49" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 2.4, -33)
+
+[node name="ClimbWall50" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16, 0, -33)
+
+[node name="ClimbWall51" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16, 3, -33)
+
+[node name="ClimbFloor52" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 3.6, -31)
+
+[node name="ClimbWall53" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16, 0, -31)
+
+[node name="ClimbWall54" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16, 3, -31)
+
+[node name="ClimbWall55" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16, 6, -31)
+
+[node name="ClimbRiser56" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 0.6, -32)
+
+[node name="ClimbFloor57" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 3.6, -29)
+
+[node name="ClimbWall58" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16, 0, -29)
+
+[node name="ClimbWall59" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16, 3, -29)
+
+[node name="ClimbWall60" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16, 6, -29)
+
+[node name="ClimbFloor61" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 3.6, -27)
+
+[node name="ClimbWall62" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16, 0, -27)
+
+[node name="ClimbWall63" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16, 3, -27)
+
+[node name="ClimbWall64" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16, 6, -27)
+
+[node name="ClimbFloor65" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 3.6, -25)
+
+[node name="ClimbWall66" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16, 0, -25)
+
+[node name="ClimbWall67" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16, 3, -25)
+
+[node name="ClimbWall68" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16, 6, -25)
+
+[node name="ClimbFloor69" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 3.6, -23)
+
+[node name="ClimbWall70" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16, 0, -23)
+
+[node name="ClimbWall71" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16, 3, -23)
+
+[node name="ClimbWall72" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16, 6, -23)
+
+[node name="ClimbFloor73" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 3.6, -21)
+
+[node name="ClimbWall74" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16, 0, -21)
+
+[node name="ClimbWall75" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16, 3, -21)
+
+[node name="ClimbWall76" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16, 6, -21)
+
+[node name="ClimbFloor77" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 3.6, -19)
+
+[node name="ClimbWall78" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16, 0, -19)
+
+[node name="ClimbWall79" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16, 3, -19)
+
+[node name="ClimbWall80" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16, 6, -19)
+
+[node name="ClimbWall81" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 0, -18)
+
+[node name="ClimbWall82" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 3, -18)
+
+[node name="ClimbWall83" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 6, -18)
+
+[node name="ClimbFloor84" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 0, -55)
+
+[node name="ClimbWall85" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 0, -56)
+
+[node name="ClimbWall86" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 3, -56)
+
+[node name="ClimbFloor87" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 0, -53)
+
+[node name="ClimbWall88" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -12, 0, -53)
+
+[node name="ClimbWall89" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -12, 3, -53)
+
+[node name="ClimbFloor90" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 0, -51)
+
+[node name="ClimbWall91" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -12, 0, -51)
+
+[node name="ClimbWall92" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -12, 3, -51)
+
+[node name="ClimbFloor93" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 0, -49)
+
+[node name="ClimbWall94" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -12, 0, -49)
+
+[node name="ClimbWall95" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -12, 3, -49)
+
+[node name="ClimbFloor96" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 0, -47)
+
+[node name="ClimbWall97" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -12, 0, -47)
+
+[node name="ClimbWall98" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -12, 3, -47)
+
+[node name="ClimbFloor99" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 0, -45)
+
+[node name="ClimbWall100" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -12, 0, -45)
+
+[node name="ClimbWall101" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -12, 3, -45)
+
+[node name="ClimbFloor102" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 1.2, -43)
+
+[node name="ClimbWall103" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -12, 0, -43)
+
+[node name="ClimbWall104" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -12, 3, -43)
+
+[node name="ClimbRiser105" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, -1.8, -44)
+
+[node name="ClimbFloor106" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 1.2, -41)
+
+[node name="ClimbWall107" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -12, 0, -41)
+
+[node name="ClimbWall108" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -12, 3, -41)
+
+[node name="ClimbFloor109" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 1.2, -39)
+
+[node name="ClimbWall110" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -12, 0, -39)
+
+[node name="ClimbWall111" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -12, 3, -39)
+
+[node name="ClimbFloor112" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 2.4, -37)
+
+[node name="ClimbWall113" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -12, 0, -37)
+
+[node name="ClimbWall114" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -12, 3, -37)
+
+[node name="ClimbRiser115" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, -0.6, -38)
+
+[node name="ClimbFloor116" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 2.4, -35)
+
+[node name="ClimbWall117" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -12, 0, -35)
+
+[node name="ClimbWall118" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -12, 3, -35)
+
+[node name="ClimbFloor119" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 2.4, -33)
+
+[node name="ClimbWall120" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -12, 0, -33)
+
+[node name="ClimbWall121" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -12, 3, -33)
+
+[node name="ClimbFloor122" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 3.6, -31)
+
+[node name="ClimbWall123" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -12, 0, -31)
+
+[node name="ClimbWall124" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -12, 3, -31)
+
+[node name="ClimbWall125" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -12, 6, -31)
+
+[node name="ClimbRiser126" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 0.6, -32)
+
+[node name="ClimbFloor127" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 3.6, -29)
+
+[node name="ClimbWall128" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -12, 0, -29)
+
+[node name="ClimbWall129" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -12, 3, -29)
+
+[node name="ClimbWall130" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -12, 6, -29)
+
+[node name="ClimbFloor131" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 3.6, -27)
+
+[node name="ClimbWall132" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -12, 0, -27)
+
+[node name="ClimbWall133" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -12, 3, -27)
+
+[node name="ClimbWall134" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -12, 6, -27)
+
+[node name="ClimbFloor135" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 3.6, -25)
+
+[node name="ClimbWall136" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -12, 0, -25)
+
+[node name="ClimbWall137" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -12, 3, -25)
+
+[node name="ClimbWall138" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -12, 6, -25)
+
+[node name="ClimbFloor139" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 3.6, -23)
+
+[node name="ClimbWall140" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -12, 0, -23)
+
+[node name="ClimbWall141" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -12, 3, -23)
+
+[node name="ClimbWall142" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -12, 6, -23)
+
+[node name="ClimbFloor143" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 3.6, -21)
+
+[node name="ClimbWall144" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -12, 0, -21)
+
+[node name="ClimbWall145" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -12, 3, -21)
+
+[node name="ClimbWall146" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -12, 6, -21)
+
+[node name="ClimbFloor147" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 3.6, -19)
+
+[node name="ClimbWall148" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 0, -18)
+
+[node name="ClimbWall149" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 3, -18)
+
+[node name="ClimbWall150" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 6, -18)
+
+[node name="ClimbFloor151" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, 0, -55)
+
+[node name="ClimbWall152" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, 0, -56)
+
+[node name="ClimbWall153" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, 3, -56)
+
+[node name="ClimbWall154" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, 0, -54)
+
+[node name="ClimbWall155" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, 3, -54)
+
+[node name="ClimbFloor156" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 0, -55)
+
+[node name="ClimbWall157" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 0, -56)
+
+[node name="ClimbWall158" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 3, -56)
+
+[node name="ClimbWall159" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 0, -54)
+
+[node name="ClimbWall160" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 3, -54)
+
+[node name="ClimbFloor161" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 0, -55)
+
+[node name="ClimbWall162" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 0, -56)
+
+[node name="ClimbWall163" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 3, -56)
+
+[node name="ClimbWall164" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 0, -54)
+
+[node name="ClimbWall165" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 3, -54)
+
+[node name="ClimbFloor166" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, -55)
+
+[node name="ClimbWall167" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, -56)
+
+[node name="ClimbWall168" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 3, -56)
+
+[node name="ClimbWall169" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, -54)
+
+[node name="ClimbWall170" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 3, -54)
+
+[node name="ClimbFloor171" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 3.6, -19)
+
+[node name="ClimbWall172" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 0, -20)
+
+[node name="ClimbWall173" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 3, -20)
+
+[node name="ClimbWall174" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 6, -20)
+
+[node name="ClimbWall175" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 0, -18)
+
+[node name="ClimbWall176" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 3, -18)
+
+[node name="ClimbWall177" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 6, -18)
+
+[node name="ClimbFloor178" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, 3.6, -19)
+
+[node name="ClimbWall179" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, 0, -20)
+
+[node name="ClimbWall180" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, 3, -20)
+
+[node name="ClimbWall181" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, 6, -20)
+
+[node name="ClimbWall182" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, 0, -18)
+
+[node name="ClimbWall183" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, 3, -18)
+
+[node name="ClimbWall184" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, 6, -18)
+
+[node name="ClimbFloor185" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, 3.6, -23)
+
+[node name="ClimbWall186" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 16, 0, -23)
+
+[node name="ClimbWall187" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 16, 3, -23)
+
+[node name="ClimbWall188" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 16, 6, -23)
+
+[node name="ClimbWall189" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, 0, -24)
+
+[node name="ClimbWall190" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, 3, -24)
+
+[node name="ClimbWall191" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, 6, -24)
+
+[node name="ClimbFloor192" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, 3.6, -21)
+
+[node name="ClimbWall193" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 16, 0, -21)
+
+[node name="ClimbWall194" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 16, 3, -21)
+
+[node name="ClimbWall195" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 16, 6, -21)
+
+[node name="ClimbFloor196" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, 3.6, -19)
+
+[node name="ClimbFloor197" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, 3.6, -17)
+
+[node name="ClimbWall198" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 16, 0, -17)
+
+[node name="ClimbWall199" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 16, 3, -17)
+
+[node name="ClimbWall200" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 16, 6, -17)
+
+[node name="ClimbFloor201" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, 3.6, -15)
+
+[node name="ClimbWall202" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 16, 0, -15)
+
+[node name="ClimbWall203" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 16, 3, -15)
+
+[node name="ClimbWall204" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 16, 6, -15)
+
+[node name="ClimbWall205" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, 0, -14)
+
+[node name="ClimbWall206" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, 3, -14)
+
+[node name="ClimbWall207" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, 6, -14)
+
+[node name="ClimbFloor208" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, 3.6, -23)
+
+[node name="ClimbWall209" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, 0, -24)
+
+[node name="ClimbWall210" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, 3, -24)
+
+[node name="ClimbWall211" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, 6, -24)
+
+[node name="ClimbFloor212" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, 3.6, -21)
+
+[node name="ClimbFloor213" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, 3.6, -19)
+
+[node name="ClimbFloor214" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, 3.6, -17)
+
+[node name="ClimbFloor215" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, 3.6, -15)
+
+[node name="ClimbWall216" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, 0, -14)
+
+[node name="ClimbWall217" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, 3, -14)
+
+[node name="ClimbWall218" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, 6, -14)
+
+[node name="ClimbFloor219" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21, 3.6, -23)
+
+[node name="ClimbWall220" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21, 0, -24)
+
+[node name="ClimbWall221" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21, 3, -24)
+
+[node name="ClimbWall222" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21, 6, -24)
+
+[node name="ClimbFloor223" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21, 3.6, -21)
+
+[node name="ClimbFloor224" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21, 3.6, -19)
+
+[node name="ClimbFloor225" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21, 3.6, -17)
+
+[node name="ClimbFloor226" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21, 3.6, -15)
+
+[node name="ClimbWall227" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21, 0, -14)
+
+[node name="ClimbWall228" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21, 3, -14)
+
+[node name="ClimbWall229" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21, 6, -14)
+
+[node name="ClimbFloor230" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23, 3.6, -23)
+
+[node name="ClimbWall231" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 24, 0, -23)
+
+[node name="ClimbWall232" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 24, 3, -23)
+
+[node name="ClimbWall233" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 24, 6, -23)
+
+[node name="ClimbWall234" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23, 0, -24)
+
+[node name="ClimbWall235" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23, 3, -24)
+
+[node name="ClimbWall236" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23, 6, -24)
+
+[node name="ClimbFloor237" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23, 3.6, -21)
+
+[node name="ClimbWall238" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 24, 0, -21)
+
+[node name="ClimbWall239" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 24, 3, -21)
+
+[node name="ClimbWall240" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 24, 6, -21)
+
+[node name="ClimbFloor241" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23, 3.6, -19)
+
+[node name="ClimbWall242" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 24, 0, -19)
+
+[node name="ClimbWall243" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 24, 3, -19)
+
+[node name="ClimbWall244" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 24, 6, -19)
+
+[node name="ClimbFloor245" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23, 3.6, -17)
+
+[node name="ClimbWall246" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 24, 0, -17)
+
+[node name="ClimbWall247" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 24, 3, -17)
+
+[node name="ClimbWall248" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 24, 6, -17)
+
+[node name="ClimbFloor249" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23, 3.6, -15)
+
+[node name="ClimbWall250" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 24, 0, -15)
+
+[node name="ClimbWall251" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 24, 3, -15)
+
+[node name="ClimbWall252" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 24, 6, -15)
+
+[node name="ClimbWall253" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23, 0, -14)
+
+[node name="ClimbWall254" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23, 3, -14)
+
+[node name="ClimbWall255" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23, 6, -14)
+
+[node name="PitCrackedWall" parent="Geometry" groups=["breakable"] instance=ExtResource("5_ax6jo")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16, 0, -47)
+
+[node name="PitCrackedTop" parent="Geometry" node_paths=PackedStringArray("break_with") instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16, 3, -47)
+script = ExtResource("32_linked")
+break_with = NodePath("../PitCrackedWall")
+
+[node name="KeyRoomWall256" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16, 0, -45)
+
+[node name="KeyRoomWall257" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16, 3, -45)
+
+[node name="DoorTopWall" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -4, 3, -55)
+
+[node name="ChamberSouthWall" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -60)
+
+[node name="StubSpikes11" parent="Interactables" instance=ExtResource("33_spikes")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, -1, -19)
+
+[node name="StubWallN11_0" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, -3, -18)
+
+[node name="StubWallS11_0" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, -3, -20)
+
+[node name="StubWallN11_3" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, 0, -18)
+
+[node name="StubWallS11_3" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, 0, -20)
+
+[node name="StubWallN11_6" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, 3, -18)
+
+[node name="StubWallS11_6" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, 3, -20)
+
+[node name="StubWallN11_9" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, 6, -18)
+
+[node name="StubWallS11_9" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, 6, -20)
+
+[node name="StubSpikes9" parent="Interactables" instance=ExtResource("33_spikes")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, -1, -19)
+
+[node name="StubWallN9_0" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, -3, -18)
+
+[node name="StubWallS9_0" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, -3, -20)
+
+[node name="StubWallN9_3" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 0, -18)
+
+[node name="StubWallS9_3" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 0, -20)
+
+[node name="StubWallN9_6" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 3, -18)
+
+[node name="StubWallS9_6" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 3, -20)
+
+[node name="StubWallN9_9" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 6, -18)
+
+[node name="StubWallS9_9" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 6, -20)
+
+[node name="StubSpikes7" parent="Interactables" instance=ExtResource("33_spikes")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, -1, -19)
+
+[node name="StubWallN7_0" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, -3, -18)
+
+[node name="StubWallS7_0" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, -3, -20)
+
+[node name="StubWallN7_3" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 0, -18)
+
+[node name="StubWallS7_3" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 0, -20)
+
+[node name="StubWallN7_6" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 3, -18)
+
+[node name="StubWallS7_6" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 3, -20)
+
+[node name="StubWallN7_9" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 6, -18)
+
+[node name="StubWallS7_9" parent="Geometry" instance=ExtResource("2_150ej")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 6, -20)
+
+[node name="StubNoGo" type="NavigationObstacle3D" parent="Geometry"]
+height = 2.0
+vertices = PackedVector3Array(-12, 0, -18, -6, 0, -18, -6, 0, -20, -12, 0, -20)
+affect_navigation_mesh = true
+carve_navigation_mesh = true
+avoidance_enabled = false
+
+[node name="KeyLedge47" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19, 1.5, -47)
+
+[node name="KeyLedge45" parent="Geometry" instance=ExtResource("1_w8mfx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19, 1.5, -45)
+
+[node name="PitKey" parent="Interactables" instance=ExtResource("28_key")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19, 2.3, -46)
+
+[node name="PitCage" parent="Interactables" instance=ExtResource("29_cage")]
+transform = Transform3D(-2, 0, 0, 0, 2, 0, 0, 0, -2, -14, 3.6, -26.5)
+bank_rats = 32
+crowd_rats = 36
+cage_id = &"pit"
+prompt_text = "Open cage (needs a key)"
+
+[node name="TrailElectric0" parent="Interactables" instance=ExtResource("30_electric")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, -55)
+
+[node name="TrailElectric1" parent="Interactables" instance=ExtResource("30_electric")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 0, -55)
+
+[node name="TrailElectric2" parent="Interactables" instance=ExtResource("30_electric")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 0, -55)
+
+[node name="TrailElectric3" parent="Interactables" instance=ExtResource("30_electric")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, 0, -55)
+
+[node name="TrailElectric4" parent="Interactables" instance=ExtResource("30_electric")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 0, -55)
+
+[node name="TrailElectric5" parent="Interactables" instance=ExtResource("30_electric")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 0, -53)
+
+[node name="TrailElectric6" parent="Interactables" instance=ExtResource("30_electric")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 0, -51)
+
+[node name="TrailElectric7" parent="Interactables" instance=ExtResource("30_electric")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 0, -55)
+
+[node name="TrailElectric8" parent="Interactables" instance=ExtResource("30_electric")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 0, -53)
+
+[node name="TrailElectric9" parent="Interactables" instance=ExtResource("30_electric")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 0, -51)
+
+[node name="TrailNoGo" type="NavigationObstacle3D" parent="Geometry"]
+height = 2.0
+vertices = PackedVector3Array(-12, 0, -54, -4, 0, -54, -4, 0, -56, -12, 0, -56)
+affect_navigation_mesh = true
+carve_navigation_mesh = true
+avoidance_enabled = false
+
+[node name="TrailNoGo2" type="NavigationObstacle3D" parent="Geometry"]
+height = 2.0
+vertices = PackedVector3Array(-16, 0, -50, -12, 0, -50, -12, 0, -56, -16, 0, -56)
+affect_navigation_mesh = true
+carve_navigation_mesh = true
+avoidance_enabled = false
+
+[node name="ClimbCeiling258" parent="Ceilings" instance=ExtResource("7_osknm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19, 4.5, -47)
+
+[node name="ClimbCeiling259" parent="Ceilings" instance=ExtResource("7_osknm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19, 4.5, -45)
+
+[node name="ClimbCeiling260" parent="Ceilings" instance=ExtResource("7_osknm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17, 4.5, -47)
+
+[node name="ClimbCeiling261" parent="Ceilings" instance=ExtResource("7_osknm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17, 4.5, -45)
+
+[node name="ClimbCeiling262" parent="Ceilings" instance=ExtResource("7_osknm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 4.5, -55)
+
+[node name="ClimbCeiling263" parent="Ceilings" instance=ExtResource("7_osknm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 4.5, -53)
+
+[node name="ClimbCeiling264" parent="Ceilings" instance=ExtResource("7_osknm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 4.5, -51)
+
+[node name="ClimbCeiling265" parent="Ceilings" instance=ExtResource("7_osknm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 4.5, -49)
+
+[node name="ClimbCeiling266" parent="Ceilings" instance=ExtResource("7_osknm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 4.5, -47)
+
+[node name="ClimbCeiling267" parent="Ceilings" instance=ExtResource("7_osknm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 4.5, -45)
+
+[node name="ClimbCeiling268" parent="Ceilings" instance=ExtResource("7_osknm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 4.5, -55)
+
+[node name="ClimbCeiling269" parent="Ceilings" instance=ExtResource("7_osknm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 4.5, -53)
+
+[node name="ClimbCeiling270" parent="Ceilings" instance=ExtResource("7_osknm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 4.5, -51)
+
+[node name="ClimbCeiling271" parent="Ceilings" instance=ExtResource("7_osknm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 4.5, -49)
+
+[node name="ClimbCeiling272" parent="Ceilings" instance=ExtResource("7_osknm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 4.5, -47)
+
+[node name="ClimbCeiling273" parent="Ceilings" instance=ExtResource("7_osknm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 4.5, -45)
+
+[node name="ClimbCeiling274" parent="Ceilings" instance=ExtResource("7_osknm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, 4.5, -55)
+
+[node name="ClimbCeiling275" parent="Ceilings" instance=ExtResource("7_osknm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 4.5, -55)
+
+[node name="ClimbCeiling276" parent="Ceilings" instance=ExtResource("7_osknm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 4.5, -55)
+
+[node name="ClimbCeiling277" parent="Ceilings" instance=ExtResource("7_osknm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 4.5, -55)
+
+[node name="ClimbCeiling278" parent="Ceilings" instance=ExtResource("7_osknm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, 8.1, -23)
+
+[node name="ClimbCeiling279" parent="Ceilings" instance=ExtResource("7_osknm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, 8.1, -21)
+
+[node name="ClimbCeiling280" parent="Ceilings" instance=ExtResource("7_osknm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, 8.1, -19)
+
+[node name="ClimbCeiling281" parent="Ceilings" instance=ExtResource("7_osknm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, 8.1, -17)
+
+[node name="ClimbCeiling282" parent="Ceilings" instance=ExtResource("7_osknm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, 8.1, -15)
+
+[node name="ClimbCeiling283" parent="Ceilings" instance=ExtResource("7_osknm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, 8.1, -23)
+
+[node name="ClimbCeiling284" parent="Ceilings" instance=ExtResource("7_osknm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, 8.1, -21)
+
+[node name="ClimbCeiling285" parent="Ceilings" instance=ExtResource("7_osknm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, 8.1, -19)
+
+[node name="ClimbCeiling286" parent="Ceilings" instance=ExtResource("7_osknm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, 8.1, -17)
+
+[node name="ClimbCeiling287" parent="Ceilings" instance=ExtResource("7_osknm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, 8.1, -15)
+
+[node name="ClimbCeiling288" parent="Ceilings" instance=ExtResource("7_osknm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21, 8.1, -23)
+
+[node name="ClimbCeiling289" parent="Ceilings" instance=ExtResource("7_osknm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21, 8.1, -21)
+
+[node name="ClimbCeiling290" parent="Ceilings" instance=ExtResource("7_osknm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21, 8.1, -19)
+
+[node name="ClimbCeiling291" parent="Ceilings" instance=ExtResource("7_osknm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21, 8.1, -17)
+
+[node name="ClimbCeiling292" parent="Ceilings" instance=ExtResource("7_osknm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21, 8.1, -15)
+
+[node name="ClimbCeiling293" parent="Ceilings" instance=ExtResource("7_osknm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23, 8.1, -23)
+
+[node name="ClimbCeiling294" parent="Ceilings" instance=ExtResource("7_osknm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23, 8.1, -21)
+
+[node name="ClimbCeiling295" parent="Ceilings" instance=ExtResource("7_osknm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23, 8.1, -19)
+
+[node name="ClimbCeiling296" parent="Ceilings" instance=ExtResource("7_osknm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23, 8.1, -17)
+
+[node name="ClimbCeiling297" parent="Ceilings" instance=ExtResource("7_osknm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23, 8.1, -15)
+
+[node name="ClimbLightA" parent="Lights" instance=ExtResource("19_ngmi2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 4.5, -55)
+
+[node name="ClimbLightAOmni" type="OmniLight3D" parent="Lights"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 4, -55)
 light_color = Color(0.9, 0.96, 1, 1)
 light_energy = 1.5
 omni_range = 9.0
 
-[node name="ElectricNoGo2" type="NavigationObstacle3D" parent="Geometry"]
-height = 2.0
-vertices = PackedVector3Array(0, 0, -60, 6, 0, -60, 6, 0, -68, 0, 0, -68)
-affect_navigation_mesh = true
-carve_navigation_mesh = true
-avoidance_enabled = false
+[node name="ClimbLightB" parent="Lights" instance=ExtResource("19_ngmi2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 4.5, -51)
+
+[node name="ClimbLightBOmni" type="OmniLight3D" parent="Lights"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 4, -51)
+light_color = Color(0.9, 0.96, 1, 1)
+light_energy = 1.5
+omni_range = 9.0
+
+[node name="ClimbLightC" parent="Lights" instance=ExtResource("19_ngmi2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 4.5, -47)
+
+[node name="ClimbLightCOmni" type="OmniLight3D" parent="Lights"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 4, -47)
+light_color = Color(0.9, 0.96, 1, 1)
+light_energy = 1.5
+omni_range = 9.0
+
+[node name="ClimbLightD" parent="Lights" instance=ExtResource("19_ngmi2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 4.1, -46)
+
+[node name="ClimbLightDOmni" type="OmniLight3D" parent="Lights"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 3.6, -46)
+light_color = Color(0.9, 0.96, 1, 1)
+light_energy = 1.2
+omni_range = 6.0
+
+[node name="ClimbLightEOmni" type="OmniLight3D" parent="Lights"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 2.7, -41)
+light_color = Color(0.9, 0.96, 1, 1)
+light_energy = 2.0
+omni_range = 9.0
+
+[node name="ClimbLightFOmni" type="OmniLight3D" parent="Lights"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 3.9, -35)
+light_color = Color(0.9, 0.96, 1, 1)
+light_energy = 2.0
+omni_range = 9.0
+
+[node name="ClimbLightGOmni" type="OmniLight3D" parent="Lights"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 5.1, -27)
+light_color = Color(0.9, 0.96, 1, 1)
+light_energy = 2.0
+omni_range = 9.0
+
+[node name="ClimbLightHOmni" type="OmniLight3D" parent="Lights"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 5.1, -19)
+light_color = Color(0.9, 0.96, 1, 1)
+light_energy = 1.5
+omni_range = 6.0
+
+[node name="RoomLightA" parent="Lights" instance=ExtResource("19_ngmi2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 8.6, -19)
+
+[node name="RoomLightAOmni" type="OmniLight3D" parent="Lights"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 8.1, -19)
+light_color = Color(0.9, 0.96, 1, 1)
+light_energy = 1.5
+omni_range = 9.0
+
+[node name="RoomLightB" parent="Lights" instance=ExtResource("19_ngmi2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 8.6, -19)
+
+[node name="RoomLightBOmni" type="OmniLight3D" parent="Lights"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 8.1, -19)
+light_color = Color(0.9, 0.96, 1, 1)
+light_energy = 1.5
+omni_range = 9.0
+
+[node name="PeekSpot" type="Marker3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.3, 3.7, -20)
+
+[node name="LastRat" parent="Rats" instance=ExtResource("14_lyxbn")]
+process_mode = 4
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.6, 3.7, -19.4)

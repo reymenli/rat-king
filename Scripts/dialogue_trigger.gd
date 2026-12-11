@@ -11,6 +11,9 @@ extends Area3D
 ## Optional. The line is about this node (a wall to break, say). Once it is gone the trigger goes
 ## with it, so the line never plays about something that is already done.
 @export var unless_broken: Node
+## Optional. Plays this recording (name in assets/sfx/VoiceOvers, no _1 or .ogg) instead of the
+## one named after the trigger, so a line can reuse a clip recorded for another room.
+@export var voice := ""
 
 
 func _ready() -> void:
@@ -34,5 +37,5 @@ func _seen() -> Dictionary:
 func _on_body_entered(body: Node3D) -> void:
 	if body.is_in_group("player"):
 		_seen()[_key()] = true
-		(get_tree().get_first_node_in_group("hud") as HUD).say(speaker, lines, true, room, "%s_%s" % [owner.name if owner else "", name])
+		(get_tree().get_first_node_in_group("hud") as HUD).say(speaker, lines, true, room, voice if voice != "" else "%s_%s" % [owner.name if owner else "", name])
 		queue_free()

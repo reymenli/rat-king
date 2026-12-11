@@ -330,10 +330,13 @@ func free_rats() -> int:
 func _is_busy(rat: Rat) -> bool:
 	return rat.state == Rat.State.STAY or rat.state == Rat.State.MOVE_TO
 
-# Builds only from real ground (not from on top of rats, or Stack could be spammed through
-# the ceiling), and a Stack also needs headroom for itself plus the Rat King.
+# Builds only while standing on something. A Stack must be on real ground (not on top of rats, or it
+# could be spammed through the ceiling) and needs headroom for itself plus the Rat King. A Bridge may
+# start from the end of another Bridge, which is how a long pit is crossed.
 func _can_build(structure: Rat_Structure.Structure, count: int) -> bool:
-	if not player.is_on_floor() or count > free_rats() or _standing_on_rats():
+	if not player.is_on_floor() or count > free_rats():
+		return false
+	if structure == Rat_Structure.Structure.STACK and _standing_on_rats():
 		return false
 	if structure == Rat_Structure.Structure.STACK:
 		var feet := _player_feet()
