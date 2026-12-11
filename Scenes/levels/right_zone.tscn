@@ -2512,7 +2512,7 @@ collision_layer = 0
 collision_mask = 2
 script = ExtResource("18_1uhb7")
 speaker = "Scientist"
-lines = PackedStringArray("it\'s learning faster than the others... FASCINATING. also a little terrifying. mostly fascinating.")
+lines = PackedStringArray("let\'s see how it handles my SPIKES. it\'s learning so fast... FASCINATING. also terrifying. mostly fascinating.")
 room = "start"
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Triggers/SayArrive" unique_id=662279677]

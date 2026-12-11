@@ -38,15 +38,14 @@ func _on_body_entered(body: Node3D) -> void:
 	if manager.last_rat_joined:
 		if not _gloated:
 			_gloated = true
-			# no voice clip for this line yet; the Rat King only speaks lines that are recorded
 			manager.hud.say("Scientist", [
-				"a HUNDRED?! that's... that's not possible! STAY BACK, K-1! nobody touches the cheese!"], true, "", "")
+				"where did you get ALL those?! STAY BACK, K-1! i'll call security! i'll call EVERYONE!"], true, "", "Final_Encounter_Return")
 		return
 	var ready_to_go := manager.final_cages_open() and is_instance_valid(last_rat)
 	if not _gloated:
 		_gloated = true
 		manager.hud.say("Scientist", [
-			"STOP right there, K-1! nobody gets past ME. nobody touches the cheese!"], true, "", "Final_Encounter_1")
+			"STOP, K-1! that cheese MADE you! you want MORE?!"], true, "", "Final_Encounter_1")
 	if ready_to_go:
 		_bring_out_last_rat(manager)
 
@@ -64,6 +63,7 @@ func _bring_out_last_rat(manager: Level_Manager) -> void:
 	manager.rat_manager.count_changed.connect(_on_count_changed)
 	manager.hud.say("Rat King", [
 		"huh? one of my guys was hidin back there the whole time. c'mere, kid. [E]"], false, "", "Final_Encounter_2")
+	manager.hud.say("Scientist", ["wh-- how long has THAT been back there?!"], false, "", "Final_Encounter_GiantRat")
 
 
 # Rat_Manager.recruit takes the rat out of "wild_rats" (or frees it when the line is full).

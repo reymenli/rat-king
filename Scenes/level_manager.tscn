@@ -5,7 +5,7 @@
 [ext_resource type="Script" uid="uid://cvdebv1imppoy" path="res://Scripts/level_manager.gd" id="3_uiwsf"]
 [ext_resource type="PackedScene" uid="uid://g3okvmks6pn4" path="res://Scenes/hud.tscn" id="4_oxcqb"]
 [ext_resource type="PackedScene" uid="uid://bgpj2shnyhout" path="res://Scenes/main_menu.tscn" id="5_7stwy"]
-[ext_resource type="AudioStream" uid="uid://bhdgy6j5x7h5k" path="res://assets/sfx/InteractableSFX/PipeSFX.mp3" id="6_pakjl"]
+[ext_resource type="AudioStream" uid="uid://b4b8vhuwwv6e3" path="res://assets/sfx/InteractableSFX/PipeSFX.wav" id="6_pakjl"]
 [ext_resource type="AudioStream" uid="uid://4d18devhf7ah" path="res://assets/sfx/BGM/BackgroundMusic1.mp3" id="7_xvh7w"]
 
 [node name="Level_Manager" type="Node" unique_id=1499788470 node_paths=PackedStringArray("player", "rat_manager", "hud")]
@@ -28,11 +28,9 @@ layer = 10
 [node name="PauseMenu" parent="PauseLayer" unique_id=616486183 instance=ExtResource("5_7stwy")]
 pause_menu = true
 
-[node name="PipeSFX" type="AudioStreamPlayer3D" parent="." unique_id=1538692639]
+[node name="PipeSFX" type="AudioStreamPlayer" parent="." unique_id=1538692639]
 stream = ExtResource("6_pakjl")
-volume_db = -5.0
-max_db = -2.0
-pitch_scale = 3.0
+volume_db = 3.0
 bus = &"SFX"
 
 [node name="MainBGM" type="AudioStreamPlayer" parent="." unique_id=205261410]

@@ -898,7 +898,7 @@ collision_layer = 0
 collision_mask = 2
 script = ExtResource("21_ho2mi")
 speaker = "Scientist"
-lines = PackedStringArray("subject K-1 is OUT of its cage. AGAIN. no no, leave it! i want to see what it does. heh heh heh.")
+lines = PackedStringArray("K-1 is OUT of its cage. AGAIN. ...and it found the other cages! no, let it. this is data.")
 room = "cages"
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Triggers/SayCage" unique_id=436607690]
@@ -965,7 +965,7 @@ collision_layer = 0
 collision_mask = 2
 script = ExtResource("21_ho2mi")
 speaker = "Scientist"
-lines = PackedStringArray("run along, little rat. the cheese stays with ME. ahahaha!")
+lines = PackedStringArray("run along, K-1. enjoy the sewers. the cheese stays with ME. ...good luck getting it.")
 room = "exit"
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Triggers/SayExit" unique_id=1327009624]

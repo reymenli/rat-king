@@ -255,7 +255,7 @@ func _ratazord() -> void:
 	mech.look_at(Vector3(target.x, start.y, target.z), Vector3.UP, true)
 	(mech.get_node("AnimationPlayer") as AnimationPlayer).play("Run")
 	if scientist:
-		_say("Scientist", "wait. WAIT. that's not... that's not POSSIBLE--", "Final_Ratazord_1")
+		_say("Scientist", "they're all ONE rat?! that wasn't supposed to happen--", "Final_Ratazord_1")
 	else:
 		_say("Rat King", "RATAZORD! ...yeah, i just like doin that.", "Ratazord_JustForFun")
 	var stop := target + (start - target).normalized() * 1.2  # charge right up to him
@@ -272,7 +272,7 @@ func _ratazord() -> void:
 			fly.tween_property(scientist, "global_position", scientist.global_position + away, 0.9)
 			fly.tween_property(scientist, "rotation:z", scientist.rotation.z - TAU * 2.0, 0.9)
 			fly.chain().tween_callback(scientist.queue_free)
-			_say("Scientist", "NOOOOooo...", "Final_Ratazord_2"))
+			_say("Scientist", "NOOOOooo... my RESEARCH...", "Final_Ratazord_2"))
 	tween.tween_interval(0.6)
 	tween.tween_property(mech, "scale", Vector3.ZERO, 0.4)
 	tween.tween_callback(mech.queue_free)

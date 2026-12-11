@@ -6,7 +6,7 @@ extends Node
 @export var rat_manager: Rat_Manager
 @export var hud: HUD
 @export_file("*.tscn") var start_level := "res://Scenes/levels/tutorial.tscn"
-@onready var pipe_sfx: AudioStreamPlayer3D = $PipeSFX 
+@onready var pipe_sfx: AudioStreamPlayer = $PipeSFX
 # https://pixabay.com/sound-effects/search/suction%20whoosh/ 
 
 @onready var main_bgm: AudioStreamPlayer = $MainBGM
