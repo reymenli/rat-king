@@ -52,6 +52,10 @@ func _ready() -> void:
 		spot.top_level = true
 		add_child(spot)
 		_spots.append(spot)
+	if player.has_signal("vehicle_changed"):
+		player.vehicle_changed.connect(_on_vehicle_changed)
+	if player.has_signal("got_hurt"):
+		player.got_hurt.connect(_trail.clear)  # the player was sent back: the old trail is a line through the hazard
 	var wheel := player.command_wheel as Command_Wheel
 	wheel.ability_chosen.connect(_on_ability_chosen)
 	wheel.hover_changed.connect(_show_ghost)
@@ -66,6 +70,14 @@ func _ready() -> void:
 	rat_available += debug_start_rats
 	_refill.call_deferred()
 	count_changed.emit(rat_total)
+
+# Following rats are the Rat Car while it is out: they hide, and come back when the player gets off.
+func _on_vehicle_changed(riding: bool) -> void:
+	_trail.clear()  # what was crossed on the Car is not a path the rats can walk
+	for rat in rats_out:
+		if is_instance_valid(rat) and (not riding or rat.state == Rat.State.FOLLOW or rat.riding):
+			rat.set_riding(riding)
+
 
 # Left click on a rat that follows you tags it, clicking again untags it.
 func toggle_selected(rat: Rat) -> void:
@@ -305,6 +317,7 @@ func recruit(rat: Rat) -> void:
 
 # Brings every rat to the player. Used when the player travels through a pipe.
 func gather() -> void:
+	_trail.clear()
 	_release_structures()
 	for rat in rats_out:
 		rat.global_position = _beside_player()

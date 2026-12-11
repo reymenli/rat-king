@@ -5,6 +5,7 @@ signal command_issued(point: Vector3, collider: Object)
 signal keys_changed(count: int)
 signal hover_changed(target: Interactable)
 signal got_hurt
+signal vehicle_changed(riding: bool)
 
 # node references added in inspector
 @export_group("Nodes")
@@ -297,9 +298,12 @@ func _animate(direction: Vector3) -> void:
 			_step_cooldown = step_interval
 
 # The pointing animation, played when a command is given.
-# Vehicle ability: a pack of rats under the player's feet. Faster, no jumping, floor hazards don't hurt.
+# Vehicle ability: a pack of rats under the player's feet. Faster, no jumping, electric floors don't hurt.
 func set_vehicle(value: bool) -> void:
+	var changed := in_vehicle != value
 	in_vehicle = value
+	if changed:
+		vehicle_changed.emit(value)
 	if _vehicle:
 		_vehicle.queue_free()
 		_vehicle = null
