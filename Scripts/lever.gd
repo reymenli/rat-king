@@ -6,7 +6,7 @@ signal turned_off
 
 @export_group("Nodes")
 @export var animation_player: AnimationPlayer
-@export var lever_sound: AudioStreamPlayer3D
+@onready var lever_sound: AudioStreamPlayer3D = $Flipped
 
 @export_group("Animations")
 @export var on_animation: StringName = &"On"

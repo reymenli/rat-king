@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://d26xw36qftyvk" path="res://Scripts/lever.gd" id="1_6kuia"]
 [ext_resource type="PackedScene" uid="uid://bj73l7i6e18sd" path="res://assets/models/environment/lab/interactables/SM_Lever.glb" id="2_fhlr4"]
+[ext_resource type="AudioStream" uid="uid://bk4361q2upmhp" path="res://assets/sfx/InteractableSFX/LeverFlickedSFX.mp3" id="3_fhlr4"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_fqme0"]
 size = Vector3(0.24975586, 0.4299469, 0.37634277)
@@ -9,15 +10,14 @@ size = Vector3(0.24975586, 0.4299469, 0.37634277)
 [sub_resource type="BoxShape3D" id="BoxShape3D_trig1"]
 size = Vector3(2.4, 3, 2)
 
-[node name="Lever" type="Node3D" unique_id=175247300 node_paths=PackedStringArray("animation_player", "lever_sound", "trigger")]
+[node name="Lever" type="Node3D" unique_id=175247300 node_paths=PackedStringArray("animation_player", "trigger")]
 script = ExtResource("1_6kuia")
 animation_player = NodePath("SM_Lever2/AnimationPlayer")
-lever_sound = NodePath("Flipped")
 trigger = NodePath("Trigger")
 
 [node name="SM_Lever2" parent="." unique_id=332854742 instance=ExtResource("2_fhlr4")]
 
-[node name="Lever_Arm" parent="SM_Lever2/SM_Lever" parent_id_path=PackedInt32Array(332854742, 989152273) index="0" unique_id=1076897903]
+[node name="Lever_Arm" parent="SM_Lever2/SM_Lever" parent_id_path=PackedInt32Array(332854742, 710787604) index="0" unique_id=698716242]
 transform = Transform3D(1, 0, 0, 0, 0.13917275, -0.9902681, 0, 0.9902681, 0.13917275, 0, 0.15, 0.07)
 
 [node name="Area3D" type="Area3D" parent="." unique_id=115614923]
@@ -35,6 +35,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1)
 shape = SubResource("BoxShape3D_trig1")
 
 [node name="Flipped" type="AudioStreamPlayer3D" parent="." unique_id=921563709]
+stream = ExtResource("3_fhlr4")
+volume_db = -15.0
+max_db = -10.0
 bus = &"SFX"
 
 [editable path="SM_Lever2"]
