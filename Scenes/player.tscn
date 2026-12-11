@@ -6,6 +6,7 @@
 [ext_resource type="AudioStream" uid="uid://bc1wl2vo3usnv" path="res://assets/sfx/PlayerSFX/JumpSFX.mp3" id="3_x3wgy"]
 [ext_resource type="AudioStream" uid="uid://censv1bih2oec" path="res://assets/sfx/PlayerSFX/WalkSFX.mp3" id="4_3smsa"]
 [ext_resource type="AudioStream" uid="uid://c164dxmgvl5em" path="res://assets/sfx/PlayerSFX/OwSFX.mp3" id="5_8erm5"]
+[ext_resource type="AudioStream" uid="uid://h8uptbr5bmjr" path="res://assets/sfx/InteractableSFX/KeyCollectionSFX.mp3" id="6_3smsa"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_3uw58"]
 radius = 0.35
@@ -64,6 +65,13 @@ bus = &"SFX"
 stream = ExtResource("5_8erm5")
 volume_db = -4.604
 pitch_scale = 0.5
+bus = &"SFX"
+
+[node name="KeySelectionSFX" type="AudioStreamPlayer3D" parent="." unique_id=1832064769]
+stream = ExtResource("6_3smsa")
+volume_db = -20.0
+max_db = -5.0
+pitch_scale = 0.8
 bus = &"SFX"
 
 [node name="Command_Wheel" parent="." unique_id=1619462906 instance=ExtResource("2_cvnsp")]

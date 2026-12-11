@@ -60,6 +60,7 @@ func _update() -> void:
 
 	is_open = should_open
 	animation_player.play(open_animation if is_open else close_animation)
+	open_close_sfx.pitch_scale = randf_range(1.0, 1.5)
 	open_close_sfx.play()
 
 func _all_satisfied() -> bool:

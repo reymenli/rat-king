@@ -11,5 +11,6 @@ func _process(delta: float) -> void:
 
 func _on_body_entered(body: Node3D) -> void:
 	if body.is_in_group("player"):
+		body.key_selection_sfx.play()
 		body.keys += 1
 		queue_free()

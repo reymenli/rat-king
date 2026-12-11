@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://240312mmvxpd"]
+[gd_scene format=3 uid="uid://s8fsqvjbx5rx"]
 
 [ext_resource type="PackedScene" uid="uid://c3fy4xgbxf8k" path="res://assets/models/props/SM_Key.glb" id="1_82874"]
 [ext_resource type="Script" uid="uid://diayo1v5os2d4" path="res://Scripts/key.gd" id="2_c1m1p"]

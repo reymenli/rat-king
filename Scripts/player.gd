@@ -74,6 +74,8 @@ const RAT_MODEL := preload("res://assets/models/characters/rats/SK_Rat_E.glb")
 var _step_cooldown := 0.0
 @export var step_interval := 0.45
 @onready var ow_sfx: AudioStreamPlayer3D = $OwSFX
+@onready var key_selection_sfx: AudioStreamPlayer3D = $KeySelectionSFX
+#https://pixabay.com/sound-effects/film-special-effects-clear-notification-355970/
 
 func _ready() -> void:
 	add_to_group("player")

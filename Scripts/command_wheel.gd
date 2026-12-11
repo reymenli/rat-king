@@ -11,6 +11,7 @@ const OUTER_RADIUS := 230.0
 const INNER_RADIUS := 80.0  # the cancel zone in the middle
 const GAP := 0.03  # radians of empty space between slices
 @onready var select_sfx: AudioStreamPlayer = $SelectSFX
+# https://pixabay.com/sound-effects/film-special-effects-soft-subtle-ui-pop-sfx-348820/
 
 # Clockwise from the top. [label, command (-1 = not in the game yet), rats needed]
 const SLICES := [
