@@ -6,6 +6,8 @@ extends Area3D
 # Also restores the room on a return visit (rat already joined, scientist already gone).
 
 @export var last_rat: Rat
+## The last rat is Ratazord, so he is much bigger than the others until he joins.
+@export var giant_scale := 3.0
 ## Where the last rat waits once it comes out from behind the scientist.
 @export var peek_spot: Marker3D
 
@@ -15,6 +17,8 @@ var _rat_out := false
 
 func _ready() -> void:
 	var manager := _manager()
+	if is_instance_valid(last_rat):
+		last_rat.set_giant(giant_scale)
 	if manager and manager.last_rat_joined and is_instance_valid(last_rat):
 		last_rat.queue_free()
 	if manager and manager.scientist_gone:
@@ -69,6 +73,8 @@ func _on_count_changed(_total: int) -> void:
 	var manager := _manager()
 	manager.rat_manager.count_changed.disconnect(_on_count_changed)
 	manager.last_rat_joined = true
+	if is_instance_valid(last_rat) and not last_rat.is_queued_for_deletion():
+		last_rat.set_giant(1.0)  # he joins the line at the size of everyone else
 	var short := Rat_Manager.RATAZORD_RATS - manager.rat_manager.rat_total
 	if short > 0:
 		manager.rat_manager.add_to_bank(short)  # a wing rat was missed: the last one makes up the difference

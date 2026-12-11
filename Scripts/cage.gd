@@ -62,7 +62,8 @@ func interact(player: CharacterBody3D) -> void:
 
 # The crowd is a child at the cage's own scale (undone per axis), so a tall or wide cage does not stretch
 # its rats. Rats are scattered through the whole inside, floor to roof, in random poses, so a tall cage
-# reads as packed full. They are frozen in an idle pose, which keeps a few hundred of them cheap.
+# reads as packed full. They are frozen in an idle pose and cast no shadows. Every rat is a skinned model,
+# so keep `crowd_rats` modest: a few dozen per cage.
 func _fill_crowd() -> void:
 	if crowd_rats <= 0:
 		return
@@ -89,6 +90,8 @@ func _fill_crowd() -> void:
 			anim.play("Idle")
 			anim.seek(randf() * anim.get_animation("Idle").length, true)
 			anim.pause()
+		for mesh in rat.find_children("*", "GeometryInstance3D", true, false):
+			(mesh as GeometryInstance3D).cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF  # shadows are the costly part
 
 
 func _scatter_crowd() -> void:

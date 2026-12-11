@@ -432,6 +432,7 @@ func _initialize() -> void:
 	await wait(5.0)
 	var last_rat := manager._level.get_node("Rats/LastRat") as Rat
 	check(last_rat.is_in_group("wild_rats") and not manager.last_rat_joined, "the last rat comes out from behind the scientist and waits")
+	check(last_rat.visuals.scale.x > 2.0, "the last rat is Ratazord, so he is big")
 	rat_manager.command(Rat_Manager.COMMAND.FOLLOW)
 	await wait(0.5)
 	check(rat_manager.rat_total >= 100 and manager.last_rat_joined, "Follow brings the last rat over: 100 rats")

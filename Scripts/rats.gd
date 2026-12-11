@@ -35,6 +35,8 @@ var recruit_spot: UseSpot
 var _hulls: Array[MeshInstance3D] = []  # outline copies of the rat's meshes, only while it is wild
 static var _smooth_meshes := {}  # source mesh -> copy with smoothed normals, shared by every rat  # the "[E] Recruit" prompt, only while the rat is wild
 
+var _giant := 1.0  # see set_giant
+
 var riding := false  # the player is on the Rat Car, so this rat is part of it and hidden
 
 var _steering := false  # true on frames where the rat is trying to get somewhere
@@ -45,6 +47,19 @@ var _still_time := IDLE_DELAY  # how long the rat has been standing still
 func _ready() -> void:
 	if is_in_group("wild_rats"):  # placed free in a level
 		make_wild()
+
+
+# Scales the whole rat: the model, the body that blocks the way and the Recruit prompt. Used for the rat
+# that turns out to be Ratazord. A scaled CharacterBody3D is unreliable, so only its parts are scaled.
+func set_giant(factor: float) -> void:
+	var ratio := factor / _giant
+	_giant = factor
+	visuals.scale = Vector3.ONE * factor
+	var body := $CollisionShape3D as CollisionShape3D
+	body.scale *= ratio
+	body.position *= ratio
+	if recruit_spot:
+		recruit_spot.scale = Vector3.ONE * factor
 
 
 # A wild rat gets a green cartoon outline and can be recruited with E. recruit() makes it tame again.
@@ -71,6 +86,7 @@ func make_wild() -> void:
 	recruit_spot.highlight_enabled = false  # the rat already has an outline, and hover would clear it
 	recruit_spot.on_use = func() -> void:
 		(get_tree().get_first_node_in_group("rat_manager") as Rat_Manager).recruit(self)
+	recruit_spot.scale = Vector3.ONE * _giant
 	add_child(recruit_spot)
 
 
