@@ -12,7 +12,7 @@
 [ext_resource type="PackedScene" uid="uid://dwcc2nhox7xa7" path="res://Scenes/electric_hazard.tscn" id="10_uvi8m"]
 [ext_resource type="Script" uid="uid://b2chiv6fqd24u" path="res://Scripts/hazard.gd" id="10_xw542"]
 [ext_resource type="PackedScene" uid="uid://b0o62d4rjq4el" path="res://assets/models/environment/lab/hazards/SM_ElectricFloor_2x2.glb" id="11_xocho"]
-[ext_resource type="PackedScene" uid="uid://240312mmvxpd" path="res://Scenes/key.tscn" id="13_kepru"]
+[ext_resource type="PackedScene" uid="uid://s8fsqvjbx5rx" path="res://Scenes/key.tscn" id="13_kepru"]
 [ext_resource type="PackedScene" uid="uid://dnxp5nkga6tk7" path="res://Scenes/cage.tscn" id="14_xkwru"]
 [ext_resource type="PackedScene" uid="uid://qpr767ijtdi1" path="res://Scenes/rats.tscn" id="15_du6fb"]
 [ext_resource type="PackedScene" uid="uid://dymy842i882st" path="res://Scenes/lever.tscn" id="16_xgr0i"]
@@ -1351,7 +1351,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.1783915, -1.8410404, -34.13
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.096838, -0.92452097, -27.73457)
 
 [node name="SM_Floor_2x67" parent="Geometry" unique_id=1632083186 instance=ExtResource("1_uvi8m")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.6516473, 0.0021749139, -30.218277)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.6516473, -0.20458469, -30.218277)
 
 [node name="SM_Floor_2x60" parent="Geometry" unique_id=437121431 instance=ExtResource("1_uvi8m")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.4529948, -0.025838375, -21.958464)
@@ -1375,7 +1375,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 3, -44.903885)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, -41.903885)
 
 [node name="SM_Floor_2x55" parent="Geometry" unique_id=583659469 instance=ExtResource("1_uvi8m")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.741511, 0.7031888, -26.009018)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.741511, 0.46853304, -26.009018)
 
 [node name="SM_Wall_2x91" parent="Geometry" unique_id=1731291481 instance=ExtResource("2_23v7o")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, -39.261234)
@@ -2115,7 +2115,7 @@ rats_needed = 2
 
 [node name="PressurePlate3" parent="Interactables" unique_id=608720439 instance=ExtResource("9_5jlkr")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.974635, 1.524, -47.808556)
-rats_needed = 3
+rats_needed = 2
 
 [node name="PressurePlate4" parent="Interactables" unique_id=2040998266 instance=ExtResource("9_5jlkr")]
 transform = Transform3D(-0.9999022, 0, -0.013993531, 0, 1, 0, 0.013993531, 0, -0.9999022, 3.3279395, 2.9289644, -38.171734)
@@ -2557,10 +2557,16 @@ transform = Transform3D(-0.021582924, 0, 0.99976707, 0, 1, 0, -0.99976707, 0, -0
 prompt_text = "Pull lever"
 
 [node name="Spikes" parent="Interactables" unique_id=156445551 instance=ExtResource("19_5pryq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.721176, 0.93650365, -25.989063)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.721176, 0.5676243, -25.989063)
+timed = true
+active_time = 3.0
+inactive_time = 3.0
 
 [node name="Spikes2" parent="Interactables" unique_id=1845230206 instance=ExtResource("19_5pryq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.512073, 0.2437765, -30.294727)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.6546146, -0.08926168, -30.20598)
+timed = true
+active_time = 3.0
+inactive_time = 3.0
 
 [node name="Rats" type="Node3D" parent="." unique_id=59183184]
 
