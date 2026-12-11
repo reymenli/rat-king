@@ -52,14 +52,11 @@ fov = 70.0
 
 [node name="JumpSFX" type="AudioStreamPlayer3D" parent="." unique_id=384327185]
 stream = ExtResource("3_x3wgy")
-volume_db = -10.0
-max_db = 0.0
+volume_db = 1.0
 bus = &"SFX"
 
 [node name="WalkSFX" type="AudioStreamPlayer3D" parent="." unique_id=1227297968]
 stream = ExtResource("4_3smsa")
-volume_db = -15.0
-max_db = 0.0
 pitch_scale = 4.0
 bus = &"SFX"
 
