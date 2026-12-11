@@ -221,24 +221,27 @@ func _interactable_of(node: Node) -> Interactable:
 	return null
 
 func _update_safe_spot(delta: float) -> void:
-	if in_vehicle:
-		_safe_timer = 0.0  # the Rat Car rides over hazards, so none of that ground counts as safe
-		return
 	_safe_timer += delta
 	if _safe_timer < 0.3 or not is_on_floor():
 		return
 	for i in get_slide_collision_count():
 		if get_slide_collision(i).get_collider() is Rat_Structure:
 			return # a bridge can vanish, so it is not a safe place to return to
+	# A timed hazard is harmless while retracted, but it would hurt again when it extends,
+	# and sending the player back onto it would loop.
+	for hazard in get_tree().get_nodes_in_group("hazards"):
+		if hazard.overlaps_body(self):
+			return
 	_safe_timer = 0.0
 	_safe_before = _safe_now
 	_safe_now = global_position
 
 # Called by hazards. The Rat King cannot faint, so they are put back on safe ground.
 # shortcut: a teleport instead of a physics knockback, so pits and flat hazards share one path.
-func hurt() -> void:
-	if in_vehicle:
-		return  # the Rat Car rolls over floor hazards
+# vehicle_protects: the Rat Car rolls over this hazard (electric floor). Spikes pass false.
+func hurt(vehicle_protects := true) -> void:
+	if in_vehicle and vehicle_protects:
+		return
 	global_position = _safe_before
 	_safe_now = _safe_before
 	velocity = Vector3(0, 3.0, 0)

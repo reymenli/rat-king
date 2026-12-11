@@ -13,6 +13,7 @@ size = Vector3(2, 0.22, 2)
 collision_layer = 0
 collision_mask = 6
 script = ExtResource("2_ypxli")
+vehicle_immune = false
 animation_player = NodePath("SM_Spikes_Anim/AnimationPlayer")
 
 [node name="SM_Spikes_Anim" parent="." unique_id=1311236674 instance=ExtResource("1_l803v")]
