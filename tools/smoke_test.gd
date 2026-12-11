@@ -383,9 +383,9 @@ func _initialize() -> void:
 	rat_manager.command(Rat_Manager.COMMAND.FOLLOW)
 	await wait(1.0)
 
-	# the staircase: three steps, each one reached with a Stack
+	# the staircase: two steps, each one reached with a Stack
 	player.camera_pivot.rotation = Vector3(0, PI, 0)  # facing south, up the corridor
-	var steps := [[-44.6, 1.2], [-38.6, 2.4], [-32.6, 3.6]]  # where to stack, and how high the step is
+	var steps := [[-44.6, 1.5], [-38.6, 3.0]]  # where to stack, and how high the step is
 	var base := 0.0
 	for st in steps:
 		var ray := PhysicsRayQueryParameters3D.create(Vector3(-14, 8, st[0] + 1.2), Vector3(-14, -2, st[0] + 1.2), 1)
@@ -399,7 +399,7 @@ func _initialize() -> void:
 		rat_manager.command(Rat_Manager.COMMAND.FOLLOW)
 		await wait(0.8)
 		base = st[1]
-	move_player(Vector3(-14, 3.6 + 0.9, -28))
+	move_player(Vector3(-14, 3.0 + 0.9, -28))
 	await wait(0.4)
 	await pit_cage.interact(player)
 	await wait(1.5)
@@ -408,34 +408,34 @@ func _initialize() -> void:
 
 	# four Bridges in a row cross the gap and the spike hallway
 	player.camera_pivot.rotation = Vector3(0, -PI / 2.0, 0)  # facing east
-	move_player(Vector3(-12.4, 3.6 + 0.9, -19))
+	move_player(Vector3(-12.4, 3.0 + 0.9, -19))
 	await wait(0.4)
 	hurt_count = hurts[0]
 	for g in 4:
 		var at_x := -12.4 + 6.8 * g
 		if g > 0:
-			move_player(Vector3(at_x, 3.6 + 0.9, -19), false)  # the far end of the last Bridge
+			move_player(Vector3(at_x, 3.0 + 0.9, -19), false)  # the far end of the last Bridge
 			await wait(0.4)
 		rat_manager.command(Rat_Manager.COMMAND.BRIDGE)
 		await wait(1.2)
 		check(rat_manager.structures.size() == g + 1, "Bridge %d of 4 is built" % (g + 1))
-		move_player(Vector3(at_x + 3.5, 3.6 + 0.9, -19), false)  # mid bridge
+		move_player(Vector3(at_x + 3.5, 3.0 + 0.9, -19), false)  # mid bridge
 		await wait(0.6)
-		check(hurts[0] == hurt_count and player.global_position.y > 3.5, "Bridge %d holds the Rat King over the spikes" % (g + 1))
-	move_player(Vector3(-12.4 + 6.8 * 4 - 0.3, 3.6 + 0.9, -19), false)
+		check(hurts[0] == hurt_count and player.global_position.y > 2.9, "Bridge %d holds the Rat King over the spikes" % (g + 1))
+	move_player(Vector3(-12.4 + 6.8 * 4 - 0.3, 3.0 + 0.9, -19), false)
 	await wait(0.5)
 	check(player.global_position.x > 13.5 and player.is_on_floor(), "four Bridges reach the east platform")
 
 	# the scientist blocks the way, the last rat comes out from behind him and waits for Follow
 	rat_manager.command(Rat_Manager.COMMAND.FOLLOW)
-	move_player(Vector3(17, 3.6 + 0.9, -19))
+	move_player(Vector3(17, 3.0 + 0.9, -19))
 	await wait(5.0)
 	var last_rat := manager._level.get_node("Rats/LastRat") as Rat
 	check(last_rat.is_in_group("wild_rats") and not manager.last_rat_joined, "the last rat comes out from behind the scientist and waits")
 	rat_manager.command(Rat_Manager.COMMAND.FOLLOW)
 	await wait(0.5)
 	check(rat_manager.rat_total >= 100 and manager.last_rat_joined, "Follow brings the last rat over: 100 rats")
-	move_player(Vector3(18.4, 3.6 + 0.9, -19), false)
+	move_player(Vector3(18.4, 3.0 + 0.9, -19), false)
 	await wait(0.5)
 	check(player.global_position.x < 19.2, "the scientist blocks the way to the cheese")
 
@@ -449,7 +449,7 @@ func _initialize() -> void:
 	await wait(2.0)
 
 	# take the cheese, bring it home, win (every time it's touched)
-	move_player(Vector3(22.1, 3.6 + 0.9, -19))  # next to the glass case, inside the pickup area
+	move_player(Vector3(22.1, 3.0 + 0.9, -19))  # next to the glass case, inside the pickup area
 	await wait(0.3)
 	check(not manager.has_cheese, "the glass case keeps the cheese out of reach")
 	var glass := manager._level.get_node("Geometry/CheeseCase/GlassCase") as Node3D
