@@ -119,3 +119,4 @@ func _show_settings(value: bool) -> void:
 	main_buttons.visible = not value
 	$Center/Rows/Title.visible = not value  # the controls list needs the room
 	(volumes.get_child(0).get_node("Slider") if value else play).grab_focus()
+	$TextureRect.self_modulate = Color(0.4, 0.4, 0.4) if value else Color.WHITE  # dim behind settings
