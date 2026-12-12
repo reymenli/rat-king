@@ -46,7 +46,7 @@ theme_override_constants/separation = 28
 
 [node name="Title" type="Label" parent="Center/Rows" unique_id=448721121]
 layout_mode = 2
-theme_override_colors/font_color = Color(1, 0.82, 0.25, 1)
+theme_override_colors/font_color = Color(0.6641231, 0.52763873, 0, 1)
 theme_override_font_sizes/font_size = 84
 text = "RAT KING"
 horizontal_alignment = 1
