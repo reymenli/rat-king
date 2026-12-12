@@ -97,7 +97,6 @@ The assignment requires crediting any generative AI assistance.
 
 An AI coding assistant (Claude, by Anthropic, used through Claude Code) helped with parts of this project under the team's direction and review:
 
-- **Code:**
-- **Art:**
-- **Writing:**
-- **Testing:**
+- **Code:**  Used a level-building script used to lay out the first versions of the levels which the team then edited by hand. Also helped in editing the codebase in manager scripts, command wheel, dialogue scripts, fixes with interactable objects like the glass case, and minor bug fixes during testing
+- **Art:** Blender scripts that help iterate Rat King and Scientist models. The portrait render script. 
+- **Writing:** Used in creating this README
