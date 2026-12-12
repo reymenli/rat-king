@@ -84,6 +84,7 @@ func _unhandled_input(event: InputEvent) -> void:
 func _set_paused(value: bool) -> void:
 	visible = value
 	get_tree().paused = value
+	$TextureRect.visible = not value # hides bg texture in game
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE if value else Input.MOUSE_MODE_CAPTURED
 	if value:
 		_show_settings(false)
