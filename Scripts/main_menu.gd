@@ -14,7 +14,10 @@ E  interact        V  first person
 Hold Q  command wheel: move onto a slice and let go to pick it.
 Let go in the middle, or right click, to cancel.
 Aim at one rat to command only that rat, or left click rats to tag a group.
-Esc  pause menu        F11  fullscreen"""
+Esc  pause menu        F11  fullscreen
+
+Made by The Muckslinger Gang:
+Raven Jaime, Maximus Fernandez, and Carlos Mendoza"""
 
 @export var pause_menu := false
 
